@@ -4,29 +4,29 @@ background = "#271F2E"
 foreground = "#E4D9ED"
 
 [colors.cursor]
-cursor = "#65CCBF"
+cursor = "#7FC7BD"
 text = "#271F2E"
 
 [colors.selection]
-background = "#3C4B53"
+background = "#404953"
 text = "CellForeground"
 
 [colors.normal]
 black = "#392D42"
-red = "#E68B81"
-green = "#8CC187"
-yellow = "#E8C67E"
-blue = "#90B1F0"
-magenta = "#D093CD"
-cyan = "#65CCBF"
+red = "#F48276"
+green = "#08D600"
+yellow = "#FDC000"
+blue = "#88B0FF"
+magenta = "#CE94CB"
+cyan = "#7FC7BD"
 white = "#A69CAF"
 
 [colors.bright]
 black = "#83728F"
-red = "#FFA096"
-green = "#9ED999"
+red = "#FFA196"
+green = "#18F00F"
 yellow = "#FFDD95"
-blue = "#AAC8FF"
-magenta = "#EAA7E7"
-cyan = "#73E5D6"
+blue = "#ABC8FF"
+magenta = "#E8A8E4"
+cyan = "#90DFD4"
 white = "#E4D9ED"

@@ -90,6 +90,23 @@ def oklch2hex(L, C, H):
         C = lo
     return oklab2hex(L, C * cos_h, C * sin_h)
 
+def max_chroma(L, H):
+    """Largest OKLCH chroma that stays inside the sRGB gamut at lightness L and hue H."""
+    cos_h, sin_h = math.cos(math.radians(H)), math.sin(math.radians(H))
+    lo, hi = 0.0, 0.4
+    for _ in range(25):
+        mid = (lo + hi) / 2
+        ok = all(-1e-5 <= x <= 1 + 1e-5 for x in oklab2lin(L, mid * cos_h, mid * sin_h))
+        lo, hi = (mid, hi) if ok else (lo, mid)
+    return lo
+
+
+def relative_chroma(h):
+    """Chroma of '#RRGGBB' as a fraction (0..1) of the most the gamut allows at its lightness and hue."""
+    L, C, H = hex2oklch(h)
+    return min(1.0, C / max(max_chroma(L, H), 1e-6))
+
+
 def luminance(h):
     """WCAG relative luminance of '#RRGGBB'."""
     r, g, b = (_lin(c) for c in hex2rgb(h))
@@ -197,7 +214,8 @@ SEASONS = {
     s: dict(ja=ja, en=en, tint=_hue(TINT_COLORS[s][1]), tint_c=tc, chroma=ch, sig=sig,
             names={k: v[0] for k, v in TRADITIONAL[s].items()},
             names_ja={k: v[1] for k, v in TRADITIONAL[s].items()},
-            base_hues={k: _hue(v[2]) for k, v in TRADITIONAL[s].items()})
+            base_hues={k: _hue(v[2]) for k, v in TRADITIONAL[s].items()},
+            rel_chroma={k: relative_chroma(v[2]) for k, v in TRADITIONAL[s].items()})
     for s, ja, en, tc, ch, sig in [('haru', '春', 'Spring', 1.25, 0.80, 'pink'),
                                    ('natsu', '夏', 'Summer', 1.10, 1.05, 'blue'),
                                    ('aki', '秋', 'Autumn', 1.20, 0.90, 'red'),
@@ -215,6 +233,11 @@ TIMES = {
     'yoru': dict(ja='夜', en='Night', light=False, bg_L=0.185, bg_C=0.020, bg_hue_to=(_hue(TIME_COLORS['yoru'][1]), 0.55),
                  fg_L=0.88, acc_L=0.75, acc_C=0.100, acc_hue_to=(260, 0.06), fg_C=0.016),
 }
+
+# Accent chroma keeps each traditional color's *relative* chroma (its share of the most the gamut
+# allows at its lightness and hue), so vivid colors stay vivid and pale ones stay soft after their
+# lightness changes. ACC_SAT scales it per time of day.
+ACC_SAT = {'asa': 1.0, 'hiru': 1.0, 'yuu': 1.0, 'yoru': 1.0}
 
 # Accents must stay distinguishable: if two accents of a season are closer than this (ΔE_OK) in
 # any time of day, their hues are pushed apart 1° at a time (see separated_hues()).
@@ -275,11 +298,8 @@ def build(season, time, hues=None):
         h = hues[k]
         if T['acc_hue_to']:
             h = hue_toward(h, *T['acc_hue_to'])
-        C = T['acc_C'] * S['chroma']
-        if k == 'yellow' and light:
-            C *= 1.05   # light-mode yellow gets darker, so make up for it with chroma
         L0 = T['acc_L'] + ACC_L_OFFSET[k][0 if light else 1]
-        C *= ACC_C_SCALE.get(k, 1.0)
+        C = S['rel_chroma'][k] * ACC_SAT[time] * max_chroma(L0, h)
         L = solve_L(C, h, bg, ACCENT_MIN_CONTRAST, light, L0)
         acc[k] = oklch2hex(L, C, h)
     sig = acc[S['sig']]

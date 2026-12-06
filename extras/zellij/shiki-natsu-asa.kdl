@@ -6,101 +6,101 @@ themes {
         text_unselected {
             base 47 59 53
             background 239 252 245
-            emphasis_0 157 96 0
+            emphasis_0 151 97 30
             emphasis_1 0 121 127
-            emphasis_2 71 122 40
-            emphasis_3 129 87 174
+            emphasis_2 70 122 38
+            emphasis_3 126 91 167
         }
         text_selected {
             base 47 59 53
-            background 188 216 222
-            emphasis_0 157 96 0
+            background 188 216 221
+            emphasis_0 151 97 30
             emphasis_1 0 121 127
-            emphasis_2 71 122 40
-            emphasis_3 129 87 174
+            emphasis_2 70 122 38
+            emphasis_3 126 91 167
         }
         ribbon_selected {
             base 232 244 237
-            background 0 117 164
-            emphasis_0 175 64 81
-            emphasis_1 157 96 0
-            emphasis_2 129 87 174
-            emphasis_3 0 117 164
+            background 2 117 163
+            emphasis_0 194 32 71
+            emphasis_1 151 97 30
+            emphasis_2 126 91 167
+            emphasis_3 2 117 163
         }
         ribbon_unselected {
             base 81 94 87
             background 208 223 215
-            emphasis_0 175 64 81
+            emphasis_0 194 32 71
             emphasis_1 47 59 53
-            emphasis_2 0 117 164
-            emphasis_3 129 87 174
+            emphasis_2 2 117 163
+            emphasis_3 126 91 167
         }
         table_title {
-            base 0 117 164
+            base 2 117 163
             background 232 244 237
-            emphasis_0 157 96 0
+            emphasis_0 151 97 30
             emphasis_1 0 121 127
-            emphasis_2 71 122 40
-            emphasis_3 129 87 174
+            emphasis_2 70 122 38
+            emphasis_3 126 91 167
         }
         table_cell_selected {
             base 47 59 53
-            background 188 216 222
-            emphasis_0 157 96 0
+            background 188 216 221
+            emphasis_0 151 97 30
             emphasis_1 0 121 127
-            emphasis_2 71 122 40
-            emphasis_3 129 87 174
+            emphasis_2 70 122 38
+            emphasis_3 126 91 167
         }
         table_cell_unselected {
             base 47 59 53
             background 239 252 245
-            emphasis_0 157 96 0
+            emphasis_0 151 97 30
             emphasis_1 0 121 127
-            emphasis_2 71 122 40
-            emphasis_3 129 87 174
+            emphasis_2 70 122 38
+            emphasis_3 126 91 167
         }
         list_selected {
             base 47 59 53
-            background 188 216 222
-            emphasis_0 157 96 0
+            background 188 216 221
+            emphasis_0 151 97 30
             emphasis_1 0 121 127
-            emphasis_2 71 122 40
-            emphasis_3 129 87 174
+            emphasis_2 70 122 38
+            emphasis_3 126 91 167
         }
         list_unselected {
             base 47 59 53
             background 239 252 245
-            emphasis_0 157 96 0
+            emphasis_0 151 97 30
             emphasis_1 0 121 127
-            emphasis_2 71 122 40
-            emphasis_3 129 87 174
+            emphasis_2 70 122 38
+            emphasis_3 126 91 167
         }
         frame_selected {
-            base 0 117 164
+            base 2 117 163
             background 232 244 237
-            emphasis_0 157 96 0
+            emphasis_0 151 97 30
             emphasis_1 0 121 127
-            emphasis_2 129 87 174
+            emphasis_2 126 91 167
             emphasis_3 232 244 237
         }
         frame_highlight {
-            base 157 96 0
+            base 151 97 30
             background 232 244 237
-            emphasis_0 129 87 174
-            emphasis_1 157 96 0
-            emphasis_2 157 96 0
-            emphasis_3 157 96 0
+            emphasis_0 126 91 167
+            emphasis_1 151 97 30
+            emphasis_2 151 97 30
+            emphasis_3 151 97 30
         }
         exit_code_success {
-            base 71 122 40
+            base 70 122 38
             background 232 244 237
             emphasis_0 0 121 127
             emphasis_1 232 244 237
-            emphasis_2 129 87 174
-            emphasis_3 0 117 164
+            emphasis_2 126 91 167
+            emphasis_3 2 117 163
         }
         exit_code_error {
-            base 175 64 81
+            base 194 32 71
             background 232 244 237
             emphasis_0 130 107 0
             emphasis_1 232 244 237
@@ -108,14 +108,14 @@ themes {
             emphasis_3 232 244 237
         }
         multiplayer_user_colors {
-            player_1 129 87 174
-            player_2 0 117 164
+            player_1 126 91 167
+            player_2 2 117 163
             player_3 0 121 127
             player_4 130 107 0
-            player_5 71 122 40
-            player_6 157 96 0
-            player_7 175 64 81
-            player_8 162 85 114
+            player_5 70 122 38
+            player_6 151 97 30
+            player_7 194 32 71
+            player_8 203 39 120
             player_9 81 94 87
             player_10 117 140 127
         }

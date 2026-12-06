@@ -198,63 +198,71 @@
 <circle cx="450.0" cy="450.0" r="127.0" fill="#15101C"/>
 <circle cx="450.0" cy="450.0" r="83.0" fill="#F4F2EE"/>
 <circle cx="450.0" cy="450.0" r="300" fill="none" stroke="#CFCAC2" stroke-dasharray="2 4"/>
-<path d="M575.4,177.4 A300,300 0 0,0 546.2,165.8" stroke="#8A8781" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+<path d="M575.4,177.4 A300,300 0 0,0 556.0,169.4" stroke="#8A8781" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
 <circle cx="575.4" cy="177.4" r="4" fill="none" stroke="#8A8781"/>
-<circle cx="546.2" cy="165.8" r="11" fill="#E54848" stroke="#FFFFFF" stroke-width="2"/>
-<text x="551.6" y="148.1" font-size="13" fill="#3A3835" text-anchor="middle">緋色 -6°</text>
-<path d="M633.0,212.3 A300,300 0 0,1 664.3,240.1" stroke="#8A8781" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+<circle cx="556.0" cy="169.4" r="11" fill="#E54848" stroke="#FFFFFF" stroke-width="2"/>
+<text x="562.1" y="157.5" font-size="13" fill="#3A3835" text-anchor="start">緋色 -4°</text>
+<path d="M633.0,212.3 A300,300 0 0,1 649.2,225.7" stroke="#8A8781" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
 <circle cx="633.0" cy="212.3" r="4" fill="none" stroke="#8A8781"/>
-<circle cx="664.3" cy="240.1" r="11" fill="#F47A55" stroke="#FFFFFF" stroke-width="2"/>
-<text x="676.5" y="232.2" font-size="13" fill="#3A3835" text-anchor="start">黄丹 +8°</text>
+<circle cx="649.2" cy="225.7" r="11" fill="#F47A55" stroke="#FFFFFF" stroke-width="2"/>
+<text x="660.5" y="216.9" font-size="13" fill="#3A3835" text-anchor="start">黄丹 +4°</text>
 <circle cx="747.6" cy="488.1" r="11" fill="#FCD900" stroke="#FFFFFF" stroke-width="2"/>
 <text x="764.4" y="494.3" font-size="13" fill="#3A3835" text-anchor="start">菜の花色</text>
-<circle cx="669.4" cy="654.6" r="11" fill="#A5CD89" stroke="#FFFFFF" stroke-width="2"/>
-<text x="681.8" y="670.2" font-size="13" fill="#3A3835" text-anchor="start">若緑</text>
-<circle cx="488.6" cy="747.5" r="11" fill="#8CD2BC" stroke="#FFFFFF" stroke-width="2"/>
-<text x="490.8" y="774.3" font-size="13" fill="#3A3835" text-anchor="middle">水浅葱</text>
-<circle cx="182.9" cy="586.7" r="11" fill="#9CC5E6" stroke="#FFFFFF" stroke-width="2"/>
-<text x="167.8" y="598.4" font-size="13" fill="#3A3835" text-anchor="end">勿忘草色</text>
-<circle cx="153.9" cy="401.5" r="11" fill="#AFB4DB" stroke="#FFFFFF" stroke-width="2"/>
-<text x="137.2" y="402.8" font-size="13" fill="#3A3835" text-anchor="end">藤色</text>
+<path d="M669.4,654.6 A300,300 0 0,0 698.7,617.8" stroke="#8A8781" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+<circle cx="669.4" cy="654.6" r="4" fill="none" stroke="#8A8781"/>
+<circle cx="698.7" cy="617.8" r="11" fill="#A5CD89" stroke="#FFFFFF" stroke-width="2"/>
+<text x="712.8" y="631.3" font-size="13" fill="#3A3835" text-anchor="start">若緑 -9°</text>
+<path d="M488.6,747.5 A300,300 0 0,1 441.6,749.9" stroke="#8A8781" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+<circle cx="488.6" cy="747.5" r="4" fill="none" stroke="#8A8781"/>
+<circle cx="441.6" cy="749.9" r="11" fill="#8CD2BC" stroke="#FFFFFF" stroke-width="2"/>
+<text x="441.1" y="776.9" font-size="13" fill="#3A3835" text-anchor="middle">水浅葱 +9°</text>
+<path d="M182.9,586.7 A300,300 0 0,0 187.9,595.9" stroke="#8A8781" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+<circle cx="182.9" cy="586.7" r="4" fill="none" stroke="#8A8781"/>
+<circle cx="187.9" cy="595.9" r="11" fill="#9CC5E6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="173.0" y="608.2" font-size="13" fill="#3A3835" text-anchor="end">勿忘草色 -2°</text>
+<path d="M153.9,401.5 A300,300 0 0,1 155.8,391.2" stroke="#8A8781" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+<circle cx="153.9" cy="401.5" r="4" fill="none" stroke="#8A8781"/>
+<circle cx="155.8" cy="391.2" r="11" fill="#AFB4DB" stroke="#FFFFFF" stroke-width="2"/>
+<text x="139.1" y="391.9" font-size="13" fill="#3A3835" text-anchor="end">藤色 +2°</text>
 <circle cx="429.1" cy="150.7" r="15" fill="#E02C87" stroke="#2A2A2A" stroke-width="2.5"/>
 <text x="427.6" y="127.8" font-size="13" fill="#3A3835" text-anchor="middle">躑躅色</text>
-<circle cx="526.9" cy="222.7" r="8" fill="#A24E52" stroke="#FCECED" stroke-width="1.5"/>
-<circle cx="621.5" cy="282.1" r="8" fill="#A35A37" stroke="#FCECED" stroke-width="1.5"/>
-<circle cx="688.1" cy="480.5" r="8" fill="#7C6B17" stroke="#FCECED" stroke-width="1.5"/>
-<circle cx="625.5" cy="613.7" r="8" fill="#54763A" stroke="#FCECED" stroke-width="1.5"/>
-<circle cx="480.9" cy="688.0" r="8" fill="#117A63" stroke="#FCECED" stroke-width="1.5"/>
-<circle cx="236.3" cy="559.3" r="8" fill="#33729F" stroke="#FCECED" stroke-width="1.5"/>
-<circle cx="213.2" cy="411.2" r="8" fill="#6267AA" stroke="#FCECED" stroke-width="1.5"/>
-<circle cx="433.3" cy="210.6" r="10" fill="#965C72" stroke="#FCECED" stroke-width="1.5"/>
-<circle cx="512.5" cy="265.3" r="8" fill="#A03741" stroke="#FFF8F9" stroke-width="1.5"/>
-<circle cx="589.3" cy="313.6" r="8" fill="#A24713" stroke="#FFF8F9" stroke-width="1.5"/>
+<circle cx="534.8" cy="225.5" r="8" fill="#B73841" stroke="#FCECED" stroke-width="1.5"/>
+<circle cx="609.3" cy="270.5" r="8" fill="#B44E22" stroke="#FCECED" stroke-width="1.5"/>
+<circle cx="688.1" cy="480.5" r="8" fill="#7E6B00" stroke="#FCECED" stroke-width="1.5"/>
+<circle cx="649.0" cy="584.2" r="8" fill="#64724A" stroke="#FCECED" stroke-width="1.5"/>
+<circle cx="443.3" cy="689.9" r="8" fill="#4A756E" stroke="#FCECED" stroke-width="1.5"/>
+<circle cx="240.3" cy="566.7" r="8" fill="#3F7195" stroke="#FCECED" stroke-width="1.5"/>
+<circle cx="214.7" cy="403.0" r="8" fill="#6363B7" stroke="#FCECED" stroke-width="1.5"/>
+<circle cx="433.3" cy="210.6" r="10" fill="#D0137A" stroke="#FCECED" stroke-width="1.5"/>
+<circle cx="518.9" cy="267.6" r="8" fill="#A5313A" stroke="#FFF8F9" stroke-width="1.5"/>
+<circle cx="579.5" cy="304.2" r="8" fill="#A3461E" stroke="#FFF8F9" stroke-width="1.5"/>
 <circle cx="643.4" cy="474.8" r="8" fill="#816E00" stroke="#FFF8F9" stroke-width="1.5"/>
-<circle cx="592.6" cy="583.0" r="8" fill="#4C7727" stroke="#FFF8F9" stroke-width="1.5"/>
-<circle cx="475.1" cy="643.4" r="8" fill="#007B63" stroke="#FFF8F9" stroke-width="1.5"/>
-<circle cx="276.4" cy="538.8" r="8" fill="#106FA8" stroke="#FFF8F9" stroke-width="1.5"/>
-<circle cx="257.6" cy="418.5" r="8" fill="#5558AB" stroke="#FFF8F9" stroke-width="1.5"/>
-<circle cx="436.4" cy="255.5" r="10" fill="#A65C79" stroke="#FFF8F9" stroke-width="1.5"/>
-<circle cx="498.1" cy="307.9" r="8" fill="#E58B87" stroke="#321B1E" stroke-width="1.5"/>
-<circle cx="557.2" cy="345.1" r="8" fill="#EA9B75" stroke="#321B1E" stroke-width="1.5"/>
-<circle cx="598.8" cy="469.1" r="8" fill="#E1C980" stroke="#321B1E" stroke-width="1.5"/>
-<circle cx="559.7" cy="552.3" r="8" fill="#A5BC77" stroke="#321B1E" stroke-width="1.5"/>
-<circle cx="469.3" cy="598.8" r="8" fill="#80CAA1" stroke="#321B1E" stroke-width="1.5"/>
-<circle cx="316.5" cy="518.3" r="8" fill="#92B1EF" stroke="#321B1E" stroke-width="1.5"/>
-<circle cx="302.0" cy="425.8" r="8" fill="#B09DE5" stroke="#321B1E" stroke-width="1.5"/>
-<circle cx="439.5" cy="300.4" r="10" fill="#F2AEBF" stroke="#321B1E" stroke-width="1.5"/>
-<circle cx="483.7" cy="350.5" r="8" fill="#D78C96" stroke="#15101C" stroke-width="1.5"/>
-<circle cx="525.0" cy="376.5" r="8" fill="#E09A86" stroke="#15101C" stroke-width="1.5"/>
-<circle cx="554.1" cy="463.3" r="8" fill="#CDCB8E" stroke="#15101C" stroke-width="1.5"/>
-<circle cx="526.8" cy="521.6" r="8" fill="#93BB8B" stroke="#15101C" stroke-width="1.5"/>
-<circle cx="463.5" cy="554.1" r="8" fill="#79C5B4" stroke="#15101C" stroke-width="1.5"/>
-<circle cx="356.5" cy="497.8" r="8" fill="#82B4DD" stroke="#15101C" stroke-width="1.5"/>
-<circle cx="346.4" cy="433.0" r="8" fill="#9BA3DE" stroke="#15101C" stroke-width="1.5"/>
-<circle cx="442.7" cy="345.3" r="10" fill="#E4AFC7" stroke="#15101C" stroke-width="1.5"/>
-<text x="288.3" y="276.6" font-size="12" font-weight="600" fill="#665758" text-anchor="middle">朝</text>
-<text x="318.6" y="309.9" font-size="12" font-weight="600" fill="#6A5D5F" text-anchor="middle">昼</text>
-<text x="349.0" y="343.1" font-size="12" font-weight="600" fill="#B2999B" text-anchor="middle">夕</text>
-<text x="379.3" y="376.4" font-size="12" font-weight="600" fill="#94909B" text-anchor="middle">夜</text>
-<text x="247.9" y="232.3" font-size="11" fill="#6B6964" text-anchor="middle">伝統色</text>
+<circle cx="611.7" cy="559.0" r="8" fill="#626F4A" stroke="#FFF8F9" stroke-width="1.5"/>
+<circle cx="444.6" cy="644.9" r="8" fill="#4A726B" stroke="#FFF8F9" stroke-width="1.5"/>
+<circle cx="279.6" cy="544.8" r="8" fill="#406E8F" stroke="#FFF8F9" stroke-width="1.5"/>
+<circle cx="258.8" cy="411.8" r="8" fill="#5855B1" stroke="#FFF8F9" stroke-width="1.5"/>
+<circle cx="436.4" cy="255.5" r="10" fill="#CD277B" stroke="#FFF8F9" stroke-width="1.5"/>
+<circle cx="503.0" cy="309.7" r="8" fill="#ED867F" stroke="#321B1E" stroke-width="1.5"/>
+<circle cx="549.6" cy="337.8" r="8" fill="#F6946B" stroke="#321B1E" stroke-width="1.5"/>
+<circle cx="598.8" cy="469.1" r="8" fill="#F2C600" stroke="#321B1E" stroke-width="1.5"/>
+<circle cx="574.4" cy="533.9" r="8" fill="#AEB87F" stroke="#321B1E" stroke-width="1.5"/>
+<circle cx="445.8" cy="599.9" r="8" fill="#85C8AC" stroke="#321B1E" stroke-width="1.5"/>
+<circle cx="318.9" cy="523.0" r="8" fill="#98B2E1" stroke="#321B1E" stroke-width="1.5"/>
+<circle cx="302.9" cy="420.6" r="8" fill="#B0A1D5" stroke="#321B1E" stroke-width="1.5"/>
+<circle cx="439.5" cy="300.4" r="10" fill="#FAAABE" stroke="#321B1E" stroke-width="1.5"/>
+<circle cx="487.1" cy="351.8" r="8" fill="#ED7E8B" stroke="#15101C" stroke-width="1.5"/>
+<circle cx="519.7" cy="371.5" r="8" fill="#F58D77" stroke="#15101C" stroke-width="1.5"/>
+<circle cx="554.1" cy="463.3" r="8" fill="#D5CE00" stroke="#15101C" stroke-width="1.5"/>
+<circle cx="537.0" cy="508.7" r="8" fill="#98BB7D" stroke="#15101C" stroke-width="1.5"/>
+<circle cx="447.1" cy="555.0" r="8" fill="#82C3BB" stroke="#15101C" stroke-width="1.5"/>
+<circle cx="358.3" cy="501.1" r="8" fill="#7DB5DF" stroke="#15101C" stroke-width="1.5"/>
+<circle cx="347.0" cy="429.4" r="8" fill="#9FA3D3" stroke="#15101C" stroke-width="1.5"/>
+<circle cx="442.7" cy="345.3" r="10" fill="#F9A2CB" stroke="#15101C" stroke-width="1.5"/>
+<text x="291.4" y="273.8" font-size="12" font-weight="600" fill="#665758" text-anchor="middle">朝</text>
+<text x="321.2" y="307.6" font-size="12" font-weight="600" fill="#6A5D5F" text-anchor="middle">昼</text>
+<text x="350.9" y="341.4" font-size="12" font-weight="600" fill="#B2999B" text-anchor="middle">夕</text>
+<text x="380.6" y="375.2" font-size="12" font-weight="600" fill="#94909B" text-anchor="middle">夜</text>
+<text x="251.8" y="228.8" font-size="11" fill="#6B6964" text-anchor="middle">伝統色</text>
 <text x="450.0" y="444.0" font-size="30" font-weight="600" fill="#2A2A2A" text-anchor="middle">春</text>
 <text x="450.0" y="468.0" font-size="12" fill="#6B6964" text-anchor="middle">Spring · haru</text>
 </svg>

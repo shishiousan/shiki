@@ -8,13 +8,13 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color fg:#556465 \
   --color fg+:#152223 \
   --color gutter:#F4FCFC \
-  --color header:#0072A0 \
-  --color hl:#905700 \
-  --color hl+:#905700 \
+  --color header:#14719C \
+  --color hl:#8B5A1D \
+  --color hl+:#8B5A1D \
   --color info:#836D00 \
-  --color marker:#0072A0 \
-  --color pointer:#0072A0 \
-  --color prompt:#0072A0 \
+  --color marker:#14719C \
+  --color pointer:#14719C \
+  --color prompt:#14719C \
   --color spinner:#00787E \
   --color query:#152223 \
 "
