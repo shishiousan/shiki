@@ -1,18 +1,18 @@
 [colors]
-foreground = "#3F362D"
-background = "#F8EEE5"
-cursor_bg = "#A84C3E"
-cursor_fg = "#F8EEE5"
-cursor_border = "#A84C3E"
-selection_bg = "#E9CABE"
-selection_fg = "#3F362D"
-scrollbar_thumb = "#C7BAAD"
-split = "#C7BAAD"
-ansi = ["#3F362D", "#A84C3E", "#647422", "#866900", "#2D72A7", "#745FAB", "#007B71", "#D1C3B5"]
-brights = ["#948372", "#983629", "#536300", "#725900", "#086098", "#644C9C", "#00685F", "#FFF7EF"]
+foreground = "#40352E"
+background = "#FAEEE6"
+cursor_bg = "#A74D39"
+cursor_fg = "#FAEEE6"
+cursor_border = "#A74D39"
+selection_bg = "#EACABE"
+selection_fg = "#40352E"
+scrollbar_thumb = "#C9B9AE"
+split = "#C9B9AE"
+ansi = ["#40352E", "#A74D39", "#227B50", "#816C00", "#3C6FAA", "#6764B0", "#007B76", "#D3C2B6"]
+brights = ["#968275", "#973722", "#00693F", "#6D5B00", "#255D9C", "#5651A2", "#006863", "#FFF7F1"]
 
 [colors.tab_bar]
-background = "#FFF7EF"
+background = "#FFF7F1"
 
 [metadata]
 name = "shiki-aki-asa"

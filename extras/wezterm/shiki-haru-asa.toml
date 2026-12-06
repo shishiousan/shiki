@@ -1,18 +1,18 @@
 [colors]
-foreground = "#423433"
-background = "#FCECEA"
-cursor_bg = "#925C7B"
-cursor_fg = "#FCECEA"
-cursor_border = "#925C7B"
-selection_bg = "#E5CBD1"
-selection_fg = "#423433"
-scrollbar_thumb = "#CCB6B4"
-split = "#CCB6B4"
-ansi = ["#423433", "#A25049", "#5A7535", "#7F6A16", "#3671A0", "#7860A2", "#007B71", "#D6C0BD"]
-brights = ["#997F7D", "#923B35", "#48641C", "#6D5900", "#1B5F91", "#684D93", "#00685F", "#FFF6F5"]
+foreground = "#423435"
+background = "#FCECED"
+cursor_bg = "#965C72"
+cursor_fg = "#FCECED"
+cursor_border = "#965C72"
+selection_bg = "#E6CBD1"
+selection_fg = "#423435"
+scrollbar_thumb = "#CBB6B8"
+split = "#CBB6B8"
+ansi = ["#423435", "#A24E52", "#54763A", "#7C6B17", "#33729F", "#6267AA", "#117A63", "#D6BFC1"]
+brights = ["#997F82", "#92393F", "#416523", "#6A5A00", "#156190", "#51559B", "#006753", "#FFF6F7"]
 
 [colors.tab_bar]
-background = "#FFF6F5"
+background = "#FFF6F7"
 
 [metadata]
 name = "shiki-haru-asa"

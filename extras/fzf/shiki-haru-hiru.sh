@@ -3,18 +3,18 @@
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color bg:#FFF8F9 \
-  --color bg+:#F5ECED \
-  --color border:#CDC3C4 \
-  --color fg:#6A5C5F \
+  --color bg+:#F5ECEE \
+  --color border:#CDC3C5 \
+  --color fg:#6A5D5F \
   --color fg+:#271C1E \
   --color gutter:#FFF8F9 \
-  --color header:#196EA9 \
-  --color hl:#945400 \
-  --color hl+:#945400 \
-  --color info:#846D00 \
-  --color marker:#A05C84 \
-  --color pointer:#A05C84 \
-  --color prompt:#196EA9 \
-  --color spinner:#007A70 \
+  --color header:#106FA8 \
+  --color hl:#A24713 \
+  --color hl+:#A24713 \
+  --color info:#816E00 \
+  --color marker:#A65C79 \
+  --color pointer:#A65C79 \
+  --color prompt:#106FA8 \
+  --color spinner:#007B63 \
   --color query:#271C1E \
 "

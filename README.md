@@ -16,7 +16,8 @@ Each variant is named `shiki-<season>-<time>` (e.g. `shiki-aki-yuu`).
 - All eight accent (text) colors have at least 4.5:1 contrast against the background (WCAG AA)
 - Comments are deliberately subdued: 3.2:1 (light) or 3.6:1 (dark)
 - Color roles are the same in all 16 variants: purple = keywords, blue = functions, green = strings, orange = numbers and constants, teal = types, pink = decorators and specials, yellow = parameters, red = `self` and errors
-- Each season's signature color (spring = sakura, summer = ruri lapis, autumn = momiji maple, winter = kamenozoki pale blue) is used for the cursor, line numbers, mode indicator and selection
+- Each accent takes its hue from a traditional color listed for that season's months (e.g. autumn: momiji, kaki, kogane, tokusa, misora, rindo, hagi), adjusted only as far as needed to keep the eight accents distinguishable
+- Each season's signature color (spring = tsutsuji azalea, summer = tsuyukusa dayflower, autumn = momiji maple leaves, winter = byakugun pale blue) is used for the cursor, line numbers, mode indicator and selection
 
 ![All 16 Shiki variants](misc/preview.png)
 
@@ -97,9 +98,11 @@ After installing, choose "Shiki …" in "Preferences: Color Theme". To follow th
 
 Every color is generated from the design parameters in `misc/palette.py`:
 
-- `SEASONS`: each season's accent hue (OKLCH), saturation multiplier, background tint and traditional color name
+- `TRADITIONAL`: the traditional color behind each accent of each season (name, hex and source); accents use its OKLCH hue
+- `TINT_COLORS`, `TIME_COLORS`: traditional colors for each season's background tint and each time of day's color temperature (東雲色, 茜色, 冥色)
+- `SEASONS`: saturation multiplier, background tint strength and signature accent of each season
 - `TIMES`: each time of day's background lightness, saturation, color temperature (the hue it leans toward) and light/dark
-- `ACCENT_MIN_CONTRAST` and friends: the contrast ratios that are guaranteed
+- `ACCENT_MIN_CONTRAST`, `MIN_ACCENT_DELTA_E` and friends: the contrast ratios and accent separation that are guaranteed. If two accents come out too similar, their hues are pushed apart; `python3 misc/palette.py` shows how far each one moved
 
 ```sh
 python3 misc/palette.py   # print contrast ratios and color differences (ΔE_OK)

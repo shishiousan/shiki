@@ -1,18 +1,18 @@
 [colors]
-foreground = "#2D3B39"
-background = "#E6F4F1"
-cursor_bg = "#3D6EB7"
-cursor_fg = "#E6F4F1"
-cursor_border = "#3D6EB7"
-selection_bg = "#BFD6E6"
-selection_fg = "#2D3B39"
-scrollbar_thumb = "#AEC1BD"
-split = "#AEC1BD"
-ansi = ["#2D3B39", "#B04240", "#007E55", "#896A00", "#3D6EB7", "#7E58B0", "#007887", "#B6CBC7"]
-brights = ["#718C87", "#A0282B", "#006A47", "#745A00", "#265BA9", "#6E44A2", "#006572", "#EDFCF9"]
+foreground = "#2F3B35"
+background = "#E8F4ED"
+cursor_bg = "#0075A4"
+cursor_fg = "#E8F4ED"
+cursor_border = "#0075A4"
+selection_bg = "#BCD8DE"
+selection_fg = "#2F3B35"
+scrollbar_thumb = "#B1C1B8"
+split = "#B1C1B8"
+ansi = ["#2F3B35", "#AF4051", "#477A28", "#826B00", "#0075A4", "#8157AE", "#00797F", "#B9CBC1"]
+brights = ["#758C7F", "#9F263E", "#326902", "#6E5A00", "#00638B", "#71429F", "#00666B", "#EFFCF5"]
 
 [colors.tab_bar]
-background = "#EDFCF9"
+background = "#EFFCF5"
 
 [metadata]
 name = "shiki-natsu-asa"

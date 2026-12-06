@@ -2,21 +2,21 @@
 
 *background: #FFF8F9
 *foreground: #271C1E
-*cursorColor: #A05C84
+*cursorColor: #A65C79
 
 *color0: #271C1E
-*color1: #A03934
-*color2: #55751D
-*color3: #846D00
-*color4: #196EA9
-*color5: #6F4FA1
-*color6: #007A70
+*color1: #A03741
+*color2: #4C7727
+*color3: #816E00
+*color4: #106FA8
+*color5: #5558AB
+*color6: #007B63
 *color7: #D7CCCE
-*color8: #9E878B
-*color9: #901F1F
-*color10: #456300
-*color11: #705C00
-*color12: #005C94
-*color13: #5F3B93
-*color14: #00675E
+*color8: #9D878C
+*color9: #901C2E
+*color10: #396601
+*color11: #6D5D00
+*color12: #005D91
+*color13: #45459D
+*color14: #006853
 *color15: #FFFFFF

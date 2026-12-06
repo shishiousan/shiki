@@ -1,22 +1,22 @@
 ! Shiki theme for Xresources: Shiki Fuyu Yoru — https://github.com/shishiousan/shiki
 
-*background: #0D131C
-*foreground: #D1D8E2
-*cursorColor: #70C4CC
+*background: #0B141B
+*foreground: #CFD9E1
+*cursorColor: #71C4CE
 
-*color0: #1A222E
-*color1: #D98C92
-*color2: #84BE97
-*color3: #CCCC8D
-*color4: #87B2E1
-*color5: #B59AD5
-*color6: #70C4CC
-*color7: #8C929C
-*color8: #646D7C
-*color9: #F59FA6
-*color10: #96D6AB
-*color11: #E3E39E
-*color12: #99C9FD
-*color13: #CCAFF0
-*color14: #7FDCE5
-*color15: #D1D8E2
+*color0: #16232D
+*color1: #D98C91
+*color2: #7EBE9D
+*color3: #D4C98B
+*color4: #80B4DE
+*color5: #BB98D0
+*color6: #71C4CE
+*color7: #8A949B
+*color8: #616F7B
+*color9: #F59FA5
+*color10: #8FD6B1
+*color11: #ECE09C
+*color12: #91CBF9
+*color13: #D3ACEA
+*color14: #81DCE7
+*color15: #CFD9E1

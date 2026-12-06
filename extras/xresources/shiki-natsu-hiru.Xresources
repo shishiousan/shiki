@@ -1,22 +1,22 @@
 ! Shiki theme for Xresources: Shiki Natsu Hiru — https://github.com/shishiousan/shiki
 
-*background: #F5FCFD
-*foreground: #152225
-*cursorColor: #2566C1
+*background: #F4FCFC
+*foreground: #152223
+*cursorColor: #0072A0
 
-*color0: #152225
-*color1: #B01C28
-*color2: #007D54
-*color3: #896A00
-*color4: #2566C1
-*color5: #7743B2
-*color6: #007785
-*color7: #C7D1D4
-*color8: #799298
-*color9: #990019
-*color10: #006946
-*color11: #745A00
-*color12: #0052B4
-*color13: #682AA4
-*color14: #006470
+*color0: #152223
+*color1: #AF193E
+*color2: #3B7B00
+*color3: #836D00
+*color4: #0072A0
+*color5: #7A42B0
+*color6: #00787E
+*color7: #C7D2D3
+*color8: #789194
+*color9: #970030
+*color10: #316800
+*color11: #6F5C00
+*color12: #006087
+*color13: #6B29A2
+*color14: #00656A
 *color15: #FFFFFF

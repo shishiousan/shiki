@@ -1,18 +1,18 @@
 [colors]
-foreground = "#CFD9E2"
-background = "#0A141C"
-cursor_bg = "#84B0F0"
-cursor_fg = "#0A141C"
-cursor_border = "#84B0F0"
-selection_bg = "#283A50"
-selection_fg = "#CFD9E2"
-scrollbar_thumb = "#2C3B48"
-split = "#2C3B48"
-ansi = ["#16232E", "#E6848A", "#63C3A1", "#D9C876", "#84B0F0", "#B297E5", "#57C6DC", "#8A939C"]
-brights = ["#616F7B", "#FF999F", "#72DBB6", "#F2DF85", "#A0C7FF", "#C9ACFF", "#64DEF6", "#CFD9E2"]
+foreground = "#CDDAE0"
+background = "#08151B"
+cursor_bg = "#68B8E8"
+cursor_fg = "#08151B"
+cursor_border = "#68B8E8"
+selection_bg = "#203D4D"
+selection_fg = "#CDDAE0"
+scrollbar_thumb = "#283C46"
+split = "#283C46"
+ansi = ["#12242D", "#E48396", "#85BF82", "#D2CB78", "#68B8E8", "#B596E3", "#53C8D3", "#89949A"]
+brights = ["#5E7079", "#FF97AB", "#97D794", "#EAE287", "#7FCFFF", "#CCAAFF", "#60E0EC", "#CDDAE0"]
 
 [colors.tab_bar]
-background = "#050E17"
+background = "#030F16"
 
 [metadata]
 name = "shiki-natsu-yoru"

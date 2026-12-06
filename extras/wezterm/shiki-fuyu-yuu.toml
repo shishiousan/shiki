@@ -1,18 +1,18 @@
 [colors]
-foreground = "#EBD7E6"
-background = "#2C1D29"
-cursor_bg = "#66CCBD"
-cursor_fg = "#2C1D29"
-cursor_border = "#66CCBD"
-selection_bg = "#42494F"
-selection_fg = "#EBD7E6"
-scrollbar_thumb = "#5A4355"
-split = "#5A4355"
-ansi = ["#3F2B3B", "#E68B82", "#94C081", "#E1C97E", "#98AEF0", "#C994D4", "#66CCBD", "#AC99A7"]
-brights = ["#8C6F85", "#FFA097", "#A7D892", "#FAE08D", "#B1C5FF", "#E2A8EE", "#74E5D4", "#EBD7E6"]
+foreground = "#E4D9ED"
+background = "#271F2E"
+cursor_bg = "#65CCBF"
+cursor_fg = "#271F2E"
+cursor_border = "#65CCBF"
+selection_bg = "#3C4B53"
+selection_fg = "#E4D9ED"
+scrollbar_thumb = "#53455D"
+split = "#53455D"
+ansi = ["#392D42", "#E68B81", "#8CC187", "#E8C67E", "#90B1F0", "#D093CD", "#65CCBF", "#A69CAF"]
+brights = ["#83728F", "#FFA096", "#9ED999", "#FFDD95", "#AAC8FF", "#EAA7E7", "#73E5D6", "#E4D9ED"]
 
 [colors.tab_bar]
-background = "#271723"
+background = "#221828"
 
 [metadata]
 name = "shiki-fuyu-yuu"

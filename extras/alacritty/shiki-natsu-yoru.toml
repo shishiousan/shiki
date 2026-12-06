@@ -1,32 +1,32 @@
 # Shiki Natsu Yoru — https://github.com/shishiousan/shiki
 [colors.primary]
-background = "#0A141C"
-foreground = "#CFD9E2"
+background = "#08151B"
+foreground = "#CDDAE0"
 
 [colors.cursor]
-cursor = "#84B0F0"
-text = "#0A141C"
+cursor = "#68B8E8"
+text = "#08151B"
 
 [colors.selection]
-background = "#283A50"
+background = "#203D4D"
 text = "CellForeground"
 
 [colors.normal]
-black = "#16232E"
-red = "#E6848A"
-green = "#63C3A1"
-yellow = "#D9C876"
-blue = "#84B0F0"
-magenta = "#B297E5"
-cyan = "#57C6DC"
-white = "#8A939C"
+black = "#12242D"
+red = "#E48396"
+green = "#85BF82"
+yellow = "#D2CB78"
+blue = "#68B8E8"
+magenta = "#B596E3"
+cyan = "#53C8D3"
+white = "#89949A"
 
 [colors.bright]
-black = "#616F7B"
-red = "#FF999F"
-green = "#72DBB6"
-yellow = "#F2DF85"
-blue = "#A0C7FF"
-magenta = "#C9ACFF"
-cyan = "#64DEF6"
-white = "#CFD9E2"
+black = "#5E7079"
+red = "#FF97AB"
+green = "#97D794"
+yellow = "#EAE287"
+blue = "#7FCFFF"
+magenta = "#CCAAFF"
+cyan = "#60E0EC"
+white = "#CDDAE0"

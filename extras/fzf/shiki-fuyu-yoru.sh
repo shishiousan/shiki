@@ -2,19 +2,19 @@
 # Usage: source this file from .bashrc / .zshrc
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
-  --color bg:#0D131C \
-  --color bg+:#141B26 \
-  --color border:#313A48 \
-  --color fg:#8C929C \
-  --color fg+:#D1D8E2 \
-  --color gutter:#0D131C \
-  --color header:#87B2E1 \
-  --color hl:#DE9D7A \
-  --color hl+:#DE9D7A \
-  --color info:#CCCC8D \
-  --color marker:#70C4CC \
-  --color pointer:#70C4CC \
-  --color prompt:#87B2E1 \
-  --color spinner:#70C4CC \
-  --color query:#D1D8E2 \
+  --color bg:#0B141B \
+  --color bg+:#101C25 \
+  --color border:#2C3B47 \
+  --color fg:#8A949B \
+  --color fg+:#CFD9E1 \
+  --color gutter:#0B141B \
+  --color header:#80B4DE \
+  --color hl:#E09B80 \
+  --color hl+:#E09B80 \
+  --color info:#D4C98B \
+  --color marker:#71C4CE \
+  --color pointer:#71C4CE \
+  --color prompt:#80B4DE \
+  --color spinner:#71C4CE \
+  --color query:#CFD9E1 \
 "

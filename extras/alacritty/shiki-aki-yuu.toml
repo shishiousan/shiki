@@ -1,32 +1,32 @@
 # Shiki Aki Yuu — https://github.com/shishiousan/shiki
 [colors.primary]
-background = "#311E12"
-foreground = "#EFD9CC"
+background = "#321D16"
+foreground = "#F1D8D0"
 
 [colors.cursor]
-cursor = "#EB8974"
-text = "#311E12"
+cursor = "#EA8A70"
+text = "#321D16"
 
 [colors.selection]
-background = "#60392B"
+background = "#60392D"
 text = "CellForeground"
 
 [colors.normal]
-black = "#462C1C"
-red = "#EB8974"
-green = "#B2B864"
-yellow = "#EAC675"
-blue = "#90B0F6"
-magenta = "#C196E2"
-cyan = "#68CEAC"
-white = "#B09C8F"
+black = "#472A21"
+red = "#EA8A70"
+green = "#84C487"
+yellow = "#E5C875"
+blue = "#9AADF6"
+magenta = "#B59AEA"
+cyan = "#63CEB2"
+white = "#B29A93"
 
 [colors.bright]
-black = "#91725F"
-red = "#FFA28D"
-green = "#C8CF72"
-yellow = "#FFDD93"
-blue = "#ADC7FF"
-magenta = "#D9AAFE"
-cyan = "#77E7C1"
-white = "#EFD9CC"
+black = "#947066"
+red = "#FFA289"
+green = "#96DC99"
+yellow = "#FEDF83"
+blue = "#B5C5FF"
+magenta = "#CBB1FF"
+cyan = "#71E7C8"
+white = "#F1D8D0"

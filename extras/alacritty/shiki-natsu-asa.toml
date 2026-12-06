@@ -1,32 +1,32 @@
 # Shiki Natsu Asa — https://github.com/shishiousan/shiki
 [colors.primary]
-background = "#E6F4F1"
-foreground = "#2D3B39"
+background = "#E8F4ED"
+foreground = "#2F3B35"
 
 [colors.cursor]
-cursor = "#3D6EB7"
-text = "#E6F4F1"
+cursor = "#0075A4"
+text = "#E8F4ED"
 
 [colors.selection]
-background = "#BFD6E6"
+background = "#BCD8DE"
 text = "CellForeground"
 
 [colors.normal]
-black = "#2D3B39"
-red = "#B04240"
-green = "#007E55"
-yellow = "#896A00"
-blue = "#3D6EB7"
-magenta = "#7E58B0"
-cyan = "#007887"
-white = "#B6CBC7"
+black = "#2F3B35"
+red = "#AF4051"
+green = "#477A28"
+yellow = "#826B00"
+blue = "#0075A4"
+magenta = "#8157AE"
+cyan = "#00797F"
+white = "#B9CBC1"
 
 [colors.bright]
-black = "#718C87"
-red = "#A0282B"
-green = "#006A47"
-yellow = "#745A00"
-blue = "#265BA9"
-magenta = "#6E44A2"
-cyan = "#006572"
-white = "#EDFCF9"
+black = "#758C7F"
+red = "#9F263E"
+green = "#326902"
+yellow = "#6E5A00"
+blue = "#00638B"
+magenta = "#71429F"
+cyan = "#00666B"
+white = "#EFFCF5"

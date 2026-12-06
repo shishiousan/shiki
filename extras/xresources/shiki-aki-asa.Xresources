@@ -1,22 +1,22 @@
 ! Shiki theme for Xresources: Shiki Aki Asa — https://github.com/shishiousan/shiki
 
-*background: #F8EEE5
-*foreground: #3F362D
-*cursorColor: #A84C3E
+*background: #FAEEE6
+*foreground: #40352E
+*cursorColor: #A74D39
 
-*color0: #3F362D
-*color1: #A84C3E
-*color2: #647422
-*color3: #866900
-*color4: #2D72A7
-*color5: #745FAB
-*color6: #007B71
-*color7: #D1C3B5
-*color8: #948372
-*color9: #983629
-*color10: #536300
-*color11: #725900
-*color12: #086098
-*color13: #644C9C
-*color14: #00685F
-*color15: #FFF7EF
+*color0: #40352E
+*color1: #A74D39
+*color2: #227B50
+*color3: #816C00
+*color4: #3C6FAA
+*color5: #6764B0
+*color6: #007B76
+*color7: #D3C2B6
+*color8: #968275
+*color9: #973722
+*color10: #00693F
+*color11: #6D5B00
+*color12: #255D9C
+*color13: #5651A2
+*color14: #006863
+*color15: #FFF7F1

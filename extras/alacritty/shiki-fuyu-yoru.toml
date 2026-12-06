@@ -1,32 +1,32 @@
 # Shiki Fuyu Yoru — https://github.com/shishiousan/shiki
 [colors.primary]
-background = "#0D131C"
-foreground = "#D1D8E2"
+background = "#0B141B"
+foreground = "#CFD9E1"
 
 [colors.cursor]
-cursor = "#70C4CC"
-text = "#0D131C"
+cursor = "#71C4CE"
+text = "#0B141B"
 
 [colors.selection]
-background = "#263E48"
+background = "#243F47"
 text = "CellForeground"
 
 [colors.normal]
-black = "#1A222E"
-red = "#D98C92"
-green = "#84BE97"
-yellow = "#CCCC8D"
-blue = "#87B2E1"
-magenta = "#B59AD5"
-cyan = "#70C4CC"
-white = "#8C929C"
+black = "#16232D"
+red = "#D98C91"
+green = "#7EBE9D"
+yellow = "#D4C98B"
+blue = "#80B4DE"
+magenta = "#BB98D0"
+cyan = "#71C4CE"
+white = "#8A949B"
 
 [colors.bright]
-black = "#646D7C"
-red = "#F59FA6"
-green = "#96D6AB"
-yellow = "#E3E39E"
-blue = "#99C9FD"
-magenta = "#CCAFF0"
-cyan = "#7FDCE5"
-white = "#D1D8E2"
+black = "#616F7B"
+red = "#F59FA5"
+green = "#8FD6B1"
+yellow = "#ECE09C"
+blue = "#91CBF9"
+magenta = "#D3ACEA"
+cyan = "#81DCE7"
+white = "#CFD9E1"

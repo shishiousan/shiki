@@ -1,32 +1,32 @@
 # Shiki Aki Asa — https://github.com/shishiousan/shiki
 [colors.primary]
-background = "#F8EEE5"
-foreground = "#3F362D"
+background = "#FAEEE6"
+foreground = "#40352E"
 
 [colors.cursor]
-cursor = "#A84C3E"
-text = "#F8EEE5"
+cursor = "#A74D39"
+text = "#FAEEE6"
 
 [colors.selection]
-background = "#E9CABE"
+background = "#EACABE"
 text = "CellForeground"
 
 [colors.normal]
-black = "#3F362D"
-red = "#A84C3E"
-green = "#647422"
-yellow = "#866900"
-blue = "#2D72A7"
-magenta = "#745FAB"
-cyan = "#007B71"
-white = "#D1C3B5"
+black = "#40352E"
+red = "#A74D39"
+green = "#227B50"
+yellow = "#816C00"
+blue = "#3C6FAA"
+magenta = "#6764B0"
+cyan = "#007B76"
+white = "#D3C2B6"
 
 [colors.bright]
-black = "#948372"
-red = "#983629"
-green = "#536300"
-yellow = "#725900"
-blue = "#086098"
-magenta = "#644C9C"
-cyan = "#00685F"
-white = "#FFF7EF"
+black = "#968275"
+red = "#973722"
+green = "#00693F"
+yellow = "#6D5B00"
+blue = "#255D9C"
+magenta = "#5651A2"
+cyan = "#006863"
+white = "#FFF7F1"

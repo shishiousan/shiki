@@ -1,15 +1,15 @@
 [colors]
 foreground = "#F1D6D9"
 background = "#311C1F"
-cursor_bg = "#9DA9FF"
+cursor_bg = "#7DB3FF"
 cursor_fg = "#311C1F"
-cursor_border = "#9DA9FF"
-selection_bg = "#4E4057"
+cursor_border = "#7DB3FF"
+selection_bg = "#494357"
 selection_fg = "#F1D6D9"
 scrollbar_thumb = "#624145"
 split = "#624145"
-ansi = ["#462A2D", "#F58174", "#74C784", "#F1C363", "#9DA9FF", "#CC8FE5", "#2ED1CB", "#B2989B"]
-brights = ["#946F72", "#FFA195", "#84E096", "#FFDC98", "#B8C3FF", "#E4A4FF", "#38EAE3", "#F1D6D9"]
+ansi = ["#462A2D", "#F57F82", "#9DBF63", "#EBC762", "#7DB3FF", "#CE8EE3", "#39D1BF", "#B2989B"]
+brights = ["#946F72", "#FF9FA0", "#B1D771", "#FFDF87", "#A4CAFF", "#E8A1FF", "#44EAD6", "#F1D6D9"]
 
 [colors.tab_bar]
 background = "#2C1518"

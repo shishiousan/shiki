@@ -4,120 +4,120 @@
 themes {
     shiki-natsu-asa {
         text_unselected {
-            base 45 59 57
-            background 237 252 249
-            emphasis_0 165 91 0
-            emphasis_1 0 120 135
-            emphasis_2 0 126 85
-            emphasis_3 126 88 176
+            base 47 59 53
+            background 239 252 245
+            emphasis_0 157 96 0
+            emphasis_1 0 121 127
+            emphasis_2 71 122 40
+            emphasis_3 129 87 174
         }
         text_selected {
-            base 45 59 57
-            background 191 214 230
-            emphasis_0 165 91 0
-            emphasis_1 0 120 135
-            emphasis_2 0 126 85
-            emphasis_3 126 88 176
+            base 47 59 53
+            background 188 216 222
+            emphasis_0 157 96 0
+            emphasis_1 0 121 127
+            emphasis_2 71 122 40
+            emphasis_3 129 87 174
         }
         ribbon_selected {
-            base 230 244 241
-            background 61 110 183
-            emphasis_0 176 66 64
-            emphasis_1 165 91 0
-            emphasis_2 126 88 176
-            emphasis_3 61 110 183
+            base 232 244 237
+            background 0 117 164
+            emphasis_0 175 64 81
+            emphasis_1 157 96 0
+            emphasis_2 129 87 174
+            emphasis_3 0 117 164
         }
         ribbon_unselected {
-            base 79 94 91
-            background 205 223 220
-            emphasis_0 176 66 64
-            emphasis_1 45 59 57
-            emphasis_2 61 110 183
-            emphasis_3 126 88 176
+            base 81 94 87
+            background 208 223 215
+            emphasis_0 175 64 81
+            emphasis_1 47 59 53
+            emphasis_2 0 117 164
+            emphasis_3 129 87 174
         }
         table_title {
-            base 61 110 183
-            background 230 244 241
-            emphasis_0 165 91 0
-            emphasis_1 0 120 135
-            emphasis_2 0 126 85
-            emphasis_3 126 88 176
+            base 0 117 164
+            background 232 244 237
+            emphasis_0 157 96 0
+            emphasis_1 0 121 127
+            emphasis_2 71 122 40
+            emphasis_3 129 87 174
         }
         table_cell_selected {
-            base 45 59 57
-            background 191 214 230
-            emphasis_0 165 91 0
-            emphasis_1 0 120 135
-            emphasis_2 0 126 85
-            emphasis_3 126 88 176
+            base 47 59 53
+            background 188 216 222
+            emphasis_0 157 96 0
+            emphasis_1 0 121 127
+            emphasis_2 71 122 40
+            emphasis_3 129 87 174
         }
         table_cell_unselected {
-            base 45 59 57
-            background 237 252 249
-            emphasis_0 165 91 0
-            emphasis_1 0 120 135
-            emphasis_2 0 126 85
-            emphasis_3 126 88 176
+            base 47 59 53
+            background 239 252 245
+            emphasis_0 157 96 0
+            emphasis_1 0 121 127
+            emphasis_2 71 122 40
+            emphasis_3 129 87 174
         }
         list_selected {
-            base 45 59 57
-            background 191 214 230
-            emphasis_0 165 91 0
-            emphasis_1 0 120 135
-            emphasis_2 0 126 85
-            emphasis_3 126 88 176
+            base 47 59 53
+            background 188 216 222
+            emphasis_0 157 96 0
+            emphasis_1 0 121 127
+            emphasis_2 71 122 40
+            emphasis_3 129 87 174
         }
         list_unselected {
-            base 45 59 57
-            background 237 252 249
-            emphasis_0 165 91 0
-            emphasis_1 0 120 135
-            emphasis_2 0 126 85
-            emphasis_3 126 88 176
+            base 47 59 53
+            background 239 252 245
+            emphasis_0 157 96 0
+            emphasis_1 0 121 127
+            emphasis_2 71 122 40
+            emphasis_3 129 87 174
         }
         frame_selected {
-            base 61 110 183
-            background 230 244 241
-            emphasis_0 165 91 0
-            emphasis_1 0 120 135
-            emphasis_2 126 88 176
-            emphasis_3 230 244 241
+            base 0 117 164
+            background 232 244 237
+            emphasis_0 157 96 0
+            emphasis_1 0 121 127
+            emphasis_2 129 87 174
+            emphasis_3 232 244 237
         }
         frame_highlight {
-            base 165 91 0
-            background 230 244 241
-            emphasis_0 126 88 176
-            emphasis_1 165 91 0
-            emphasis_2 165 91 0
-            emphasis_3 165 91 0
+            base 157 96 0
+            background 232 244 237
+            emphasis_0 129 87 174
+            emphasis_1 157 96 0
+            emphasis_2 157 96 0
+            emphasis_3 157 96 0
         }
         exit_code_success {
-            base 0 126 85
-            background 230 244 241
-            emphasis_0 0 120 135
-            emphasis_1 230 244 241
-            emphasis_2 126 88 176
-            emphasis_3 61 110 183
+            base 71 122 40
+            background 232 244 237
+            emphasis_0 0 121 127
+            emphasis_1 232 244 237
+            emphasis_2 129 87 174
+            emphasis_3 0 117 164
         }
         exit_code_error {
-            base 176 66 64
-            background 230 244 241
-            emphasis_0 137 106 0
-            emphasis_1 230 244 241
-            emphasis_2 230 244 241
-            emphasis_3 230 244 241
+            base 175 64 81
+            background 232 244 237
+            emphasis_0 130 107 0
+            emphasis_1 232 244 237
+            emphasis_2 232 244 237
+            emphasis_3 232 244 237
         }
         multiplayer_user_colors {
-            player_1 126 88 176
-            player_2 61 110 183
-            player_3 0 120 135
-            player_4 137 106 0
-            player_5 0 126 85
-            player_6 165 91 0
-            player_7 176 66 64
-            player_8 155 87 131
-            player_9 79 94 91
-            player_10 113 140 135
+            player_1 129 87 174
+            player_2 0 117 164
+            player_3 0 121 127
+            player_4 130 107 0
+            player_5 71 122 40
+            player_6 157 96 0
+            player_7 175 64 81
+            player_8 162 85 114
+            player_9 81 94 87
+            player_10 117 140 127
         }
     }
 }
