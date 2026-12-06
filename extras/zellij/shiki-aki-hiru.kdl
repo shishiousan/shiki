@@ -1,4 +1,4 @@
-// Shiki theme for Zellij: Shiki Aki Hiru — github.com/shishiousan/shiki
+// Shiki theme for Zellij: Shiki Aki Hiru — https://github.com/shishiousan/shiki
 // Usage: put this file in ~/.config/zellij/themes/ and set theme "shiki-aki-hiru" in config.kdl
 
 themes {

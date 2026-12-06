@@ -2,7 +2,9 @@
 # Print the Shiki variant name for the current date and time (e.g. shiki-fuyu-asa)
 # Months: 3-5 haru / 6-8 natsu / 9-11 aki / 12-2 fuyu
 # Hours:  5- asa / 10- hiru / 16- yuu / 19- yoru
-m=$(date +%-m); h=$(date +%-H)
+# date +%m / %H are zero-padded; strip the zero so the values are plain decimals
+m=$(date +%m); m=${m#0}
+h=$(date +%H); h=${h#0}
 case $m in 3|4|5) s=haru;; 6|7|8) s=natsu;; 9|10|11) s=aki;; *) s=fuyu;; esac
 if   [ "$h" -ge 19 ] || [ "$h" -lt 5 ]; then t=yoru
 elif [ "$h" -ge 16 ]; then t=yuu

@@ -1,47 +1,99 @@
--- shiki — 16 color schemes: four seasons × four times of day
+--- shiki — 16 color schemes: four seasons × four times of day.
+---
+--- `:colorscheme shiki` picks the variant for the current date and time and keeps it up to
+--- date; `:colorscheme shiki-<season>-<time>` pins one variant. See `:help shiki`.
 local M = {}
+
+---@alias shiki.Season "haru"|"natsu"|"aki"|"fuyu"
+---@alias shiki.Time "asa"|"hiru"|"yuu"|"yoru"
+
+---@class shiki.Palette
+---@field season shiki.Season
+---@field time shiki.Time
+---@field appearance "light"|"dark"
+---@field bg string  @ editor background (other UI colors: bg_dim, bg_line, bg_alt, border, sel, search, diff_*)
+---@field fg string  @ default text (also fg_dim, comment, linenr)
+---@field sig string @ the season's signature accent (cursor, line number, mode, selection tint)
+---@field ansi string[] @ the 16 terminal colors
+---@field [string] string
+
+---@class shiki.Config
+---@field seasons table<shiki.Season, integer[]> months (1–12) belonging to each season
+---@field times table<shiki.Time, number> hour each time of day starts; must satisfy asa < hiru < yuu < yoru
+---@field auto_update boolean with `:colorscheme shiki`, switch variants when the season or time of day changes
+---@field update_interval number maximum minutes between checks (a safety net after sleep or clock changes)
+---@field italic_comments boolean
+---@field transparent boolean leave the background unset so the terminal's shows through
+---@field overrides? fun(p: shiki.Palette): table<string, vim.api.keyset.highlight>
 
 local SEASONS = { "haru", "natsu", "aki", "fuyu" }
 local TIMES = { "asa", "hiru", "yuu", "yoru" }
 
+---@type shiki.Config
 M.config = {
-  -- month -> season
   seasons = { haru = { 3, 4, 5 }, natsu = { 6, 7, 8 }, aki = { 9, 10, 11 }, fuyu = { 12, 1, 2 } },
-  -- start hour of each time of day; yoru lasts until asa the next morning
   times = { asa = 5, hiru = 10, yuu = 16, yoru = 19 },
-  auto_update = true,      -- with :colorscheme shiki, switch automatically as the time of day changes
-  update_interval = 10,    -- minutes
+  auto_update = true,
+  update_interval = 10,
   italic_comments = true,
-  transparent = false,     -- transparent background (use the terminal's)
-  overrides = nil,         -- function(p) return { GroupName = { fg = p.red } } end
+  transparent = false,
+  overrides = nil,
 }
 
+--- Merge `opts` into the configuration. If a Shiki variant is already loaded, it is
+--- reloaded so the new options take effect immediately.
+---@param opts? shiki.Config|table
 function M.setup(opts)
   M.config = vim.tbl_deep_extend("force", M.config, opts or {})
+  local name = vim.g.colors_name
+  if name == "shiki" or (type(name) == "string" and name:find("^shiki%-")) then
+    vim.cmd.colorscheme(name)
+  end
 end
 
---- Return the season and time of day for now (or for time t)
+--- Season and time of day for now, or for the Unix time `t`.
+---@param t? integer
+---@return shiki.Season season
+---@return shiki.Time time
 function M.current(t)
-  local d = os.date("*t", t)
+  local d = os.date("*t", t) --[[@as osdate]]
   local season = "haru"
-  for s, months in pairs(M.config.seasons) do
-    if vim.tbl_contains(months, d.month) then season = s end
+  for _, s in ipairs(SEASONS) do -- fixed order, so overlapping month lists resolve predictably
+    if vim.tbl_contains(M.config.seasons[s] or {}, d.month) then
+      season = s
+      break
+    end
   end
   local ts = M.config.times
-  local h = d.hour + d.min / 60
+  local h = d.hour + d.min / 60 + d.sec / 3600 -- same clock as seconds_to_next_change()
   local time
-  if h >= ts.yoru or h < ts.asa then time = "yoru"
-  elseif h >= ts.yuu then time = "yuu"
-  elseif h >= ts.hiru then time = "hiru"
-  else time = "asa" end
+  if h >= ts.yoru or h < ts.asa then
+    time = "yoru"
+  elseif h >= ts.yuu then
+    time = "yuu"
+  elseif h >= ts.hiru then
+    time = "hiru"
+  else
+    time = "asa"
+  end
   return season, time
 end
 
+--- Palette for the given variant, or for the current date and time if omitted.
+---@param season? shiki.Season
+---@param time? shiki.Time
+---@return shiki.Palette?
 function M.palette(season, time)
-  if not season then season, time = M.current() end
-  return require("shiki.palettes")[season .. "-" .. time]
+  if not season then
+    season, time = M.current()
+  end
+  return require("shiki.palettes")[season .. "-" .. tostring(time)]
 end
 
+--- Highlight groups for palette `p`.
+---@param p shiki.Palette
+---@param cfg shiki.Config
+---@return table<string, vim.api.keyset.highlight>
 local function highlights(p, cfg)
   local bg = cfg.transparent and "NONE" or p.bg
   local it = cfg.italic_comments
@@ -165,7 +217,8 @@ local function highlights(p, cfg)
     ["@lsp.type.class"] = { link = "@type" }, ["@lsp.type.enum"] = { link = "@type" },
     ["@lsp.type.interface"] = { link = "@type" }, ["@lsp.type.struct"] = { link = "@type" },
     ["@lsp.type.parameter"] = { link = "@variable.parameter" },
-    ["@lsp.type.variable"] = { link = "@variable" }, ["@lsp.type.property"] = { link = "@property" },
+    -- empty: let Treesitter's more specific captures (@variable.builtin, ...) show through
+    ["@lsp.type.variable"] = {}, ["@lsp.type.property"] = { link = "@property" },
     ["@lsp.type.enumMember"] = { link = "@constant" }, ["@lsp.type.function"] = { link = "@function" },
     ["@lsp.type.method"] = { link = "@function.method" }, ["@lsp.type.macro"] = { link = "@function.macro" },
     ["@lsp.type.decorator"] = { link = "@attribute" },
@@ -235,23 +288,96 @@ local function highlights(p, cfg)
   return h
 end
 
-local timer
+local uv = vim.uv or vim.loop
+local timer ---@type uv.uv_timer_t?
+local augroup = vim.api.nvim_create_augroup("shiki", { clear = true })
 
---- Load a color scheme. With no arguments, pick one from the current date and time.
+--- Seconds until the variant may next change: the next time-of-day boundary, or midnight
+--- (seasons change on the 1st of a month), whichever comes first.
+---@param now? integer Unix time
+---@return number
+local function seconds_to_next_change(now)
+  local d = os.date("*t", now) --[[@as osdate]]
+  local h = d.hour + d.min / 60 + d.sec / 3600
+  local hours = 24 - h -- midnight
+  for _, start in pairs(M.config.times) do
+    local diff = (start - h) % 24
+    if diff > 0 and diff < hours then
+      hours = diff
+    end
+  end
+  return hours * 3600
+end
+
+local function stop_timer()
+  if timer then
+    timer:stop()
+    timer:close()
+    timer = nil
+  end
+end
+
+--- In automatic mode, reload if the season or time of day has changed.
+local function refresh()
+  if vim.g.colors_name ~= "shiki" then
+    return stop_timer()
+  end
+  local s, t = M.current()
+  if s .. "-" .. t ~= vim.g.shiki_variant then
+    vim.cmd.colorscheme("shiki") -- fires ColorScheme, so statuslines etc. update too
+  else
+    M._schedule()
+  end
+end
+
+--- Arm a one-shot timer for the next possible change. The wait is capped at
+--- `update_interval` so that sleep, suspend or clock changes are caught up quickly.
+function M._schedule()
+  stop_timer()
+  if vim.g.colors_name ~= "shiki" or not M.config.auto_update then
+    return
+  end
+  local secs = math.min(seconds_to_next_change(), M.config.update_interval * 60)
+  timer = uv.new_timer()
+  timer:start(math.ceil(secs * 1000) + 500, 0, vim.schedule_wrap(refresh))
+end
+
+-- Catch up immediately when returning from suspend or switching back to Neovim.
+vim.api.nvim_create_autocmd({ "VimResume", "FocusGained" }, { group = augroup, callback = refresh })
+-- Stop the timer as soon as another color scheme is loaded.
+vim.api.nvim_create_autocmd("ColorScheme", {
+  group = augroup,
+  callback = function()
+    if vim.g.colors_name ~= "shiki" then
+      stop_timer()
+    end
+  end,
+})
+
+--- Load a variant. With no arguments, pick one from the current date and time and keep it
+--- up to date (automatic mode). Called from the files in `colors/`.
+---@param season? shiki.Season
+---@param time? shiki.Time
 function M.load(season, time)
   local auto = season == nil
-  if auto then season, time = M.current() end
-  local key = season .. "-" .. time
+  if auto then
+    season, time = M.current()
+  end
+  local key = season .. "-" .. tostring(time)
   local p = require("shiki.palettes")[key]
   if not p then
     vim.notify("shiki: unknown variant " .. key, vim.log.levels.ERROR)
     return
   end
 
-  vim.g.colors_name = nil   -- avoid a reload loop when 'background' changes
-  if vim.o.background ~= p.appearance then vim.o.background = p.appearance end
+  vim.g.colors_name = nil -- setting 'background' below must not reload the previous scheme
+  if vim.o.background ~= p.appearance then
+    vim.o.background = p.appearance
+  end
   vim.cmd("highlight clear")
-  if vim.fn.exists("syntax_on") == 1 then vim.cmd("syntax reset") end
+  if vim.fn.exists("syntax_on") == 1 then
+    vim.cmd("syntax reset")
+  end
   vim.o.termguicolors = true
 
   for group, spec in pairs(highlights(p, M.config)) do
@@ -263,35 +389,47 @@ function M.load(season, time)
 
   vim.g.colors_name = auto and "shiki" or ("shiki-" .. key)
   vim.g.shiki_variant = key
-  M._start_timer(auto)
+  package.loaded["lualine.themes.shiki"] = nil -- lualine re-reads the theme with the new colors
+  M._schedule()
 end
 
-function M._start_timer(auto)
-  local uv = vim.uv or vim.loop
-  if timer then timer:stop(); timer:close(); timer = nil end
-  if not (auto and M.config.auto_update) then return end
-  local ms = M.config.update_interval * 60 * 1000
-  timer = uv.new_timer()
-  timer:start(ms, ms, vim.schedule_wrap(function()
-    if vim.g.colors_name ~= "shiki" then return end
-    local s, t = M.current()
-    if s .. "-" .. t ~= vim.g.shiki_variant then vim.cmd.colorscheme("shiki") end
-  end))
+--- Items from `list` that start with `lead`.
+---@param list string[]
+---@param lead string
+---@return string[]
+local function starting_with(list, lead)
+  return vim.tbl_filter(function(x)
+    return vim.startswith(x, lead)
+  end, list)
 end
 
 -- :Shiki               follow the current date and time (automatic mode)
 -- :Shiki aki yuu       pin the given variant
 vim.api.nvim_create_user_command("Shiki", function(o)
   local a = o.fargs
-  if #a == 0 then vim.cmd.colorscheme("shiki")
-  elseif #a == 2 then vim.cmd.colorscheme("shiki-" .. a[1] .. "-" .. a[2])
-  else vim.notify("usage: :Shiki [season time]", vim.log.levels.WARN) end
-  vim.notify("shiki: " .. (vim.g.shiki_variant or "?") .. (vim.g.colors_name == "shiki" and " (auto)" or ""))
+  if #a == 0 then
+    vim.cmd.colorscheme("shiki")
+  elseif #a == 2 and vim.tbl_contains(SEASONS, a[1]) and vim.tbl_contains(TIMES, a[2]) then
+    vim.cmd.colorscheme("shiki-" .. a[1] .. "-" .. a[2])
+  else
+    vim.notify(
+      ("shiki: usage: :Shiki [{%s} {%s}]"):format(table.concat(SEASONS, "|"), table.concat(TIMES, "|")),
+      vim.log.levels.WARN
+    )
+    return
+  end
+  vim.notify("shiki: " .. vim.g.shiki_variant .. (vim.g.colors_name == "shiki" and " (auto)" or ""))
 end, {
   nargs = "*",
-  complete = function(_, line)
-    local n = #vim.split(line, "%s+") - 1
-    return n == 1 and SEASONS or (n == 2 and TIMES or {})
+  desc = "Shiki: follow the date and time, or pin a variant",
+  complete = function(lead, line)
+    local n = #vim.split(line, "%s+") - 1 -- index of the argument being completed
+    if n == 1 then
+      return starting_with(SEASONS, lead)
+    elseif n == 2 then
+      return starting_with(TIMES, lead)
+    end
+    return {}
   end,
 })
 

@@ -1,4 +1,4 @@
-// Shiki theme for Zellij: Shiki Fuyu Yuu — github.com/shishiousan/shiki
+// Shiki theme for Zellij: Shiki Fuyu Yuu — https://github.com/shishiousan/shiki
 // Usage: put this file in ~/.config/zellij/themes/ and set theme "shiki-fuyu-yuu" in config.kdl
 
 themes {

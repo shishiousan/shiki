@@ -1,4 +1,4 @@
-# Shiki theme for the Fish shell: Shiki Fuyu Hiru — github.com/shishiousan/shiki
+# Shiki theme for the Fish shell: Shiki Fuyu Hiru — https://github.com/shishiousan/shiki
 # Usage: source this file from config.fish
 
 set -g fish_color_normal 192028

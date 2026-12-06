@@ -50,7 +50,8 @@ lazy.nvim の例: >lua
 ==============================================================================
 3. 設定                                                         *shiki-config*
 
-`require("shiki").setup(opts)` を `:colorscheme` より前に呼びます。
+`require("shiki").setup(opts)` は通常 `:colorscheme` より前に呼びます。後から
+呼ぶと、読み込み中の Shiki のテーマが新しい設定で読み込み直されます。
 既定値: >lua
     require("shiki").setup({
       seasons = { haru = { 3, 4, 5 }, natsu = { 6, 7, 8 },
@@ -67,13 +68,18 @@ lazy.nvim の例: >lua
 seasons         季節ごとの月のリスト。
 
                                                          *shiki-config-times*
-times           各時間帯の開始時刻（時）。yoru は翌朝の asa まで続きます。
+times           各時間帯の開始時刻（時）。5.5 のような小数も使えます。
+                asa < hiru < yuu < yoru の順である必要があります。yoru は翌朝の
+                asa まで続きます。
 
                                                    *shiki-config-auto_update*
-auto_update     `:colorscheme shiki` のとき、時間帯が変わったら自動で切り替えます。
+auto_update     `:colorscheme shiki` のとき、季節や時間帯が変わったら自動で切り
+                替えます。切り替えは境目の時刻ちょうどに行われ、Neovim にフォー
+                カスが戻ったときやサスペンドから復帰したときにも確認します。
 
                                                *shiki-config-update_interval*
-update_interval 自動切替を確認する間隔（分）。
+update_interval 確認と確認の間の最長の間隔（分）。スリープや時計の変更への備え
+                で、通常の切り替えはこの間隔を待ちません。
 
                                                *shiki-config-italic_comments*
 italic_comments コメントを斜体にします。

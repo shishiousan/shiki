@@ -51,7 +51,8 @@ lazy.nvim example: >lua
 ==============================================================================
 3. Configuration                                                *shiki-config*
 
-Call `require("shiki").setup(opts)` before `:colorscheme`.
+Call `require("shiki").setup(opts)`, usually before `:colorscheme`. Calling it
+later reloads the current Shiki variant with the new options.
 Defaults: >lua
     require("shiki").setup({
       seasons = { haru = { 3, 4, 5 }, natsu = { 6, 7, 8 },
@@ -68,15 +69,19 @@ Defaults: >lua
 seasons         The list of months in each season.
 
                                                          *shiki-config-times*
-times           The hour at which each time of day starts. yoru lasts until
-                asa the next morning.
+times           The hour at which each time of day starts (fractions such as
+                5.5 are allowed). Must satisfy asa < hiru < yuu < yoru; yoru
+                lasts until asa the next morning.
 
                                                    *shiki-config-auto_update*
 auto_update     With `:colorscheme shiki`, switch variants automatically when
-                the time of day changes.
+                the season or time of day changes. The switch happens right at
+                the boundary, and is also checked when Neovim regains focus or
+                resumes from suspend.
 
                                                *shiki-config-update_interval*
-update_interval How often to check for a switch, in minutes.
+update_interval The longest time between checks, in minutes. A safety net
+                for sleep or clock changes; normal switches don't wait for it.
 
                                                *shiki-config-italic_comments*
 italic_comments Render comments in italics.

@@ -1,4 +1,4 @@
-# Shiki theme for tmux: Shiki Natsu Yuu — github.com/shishiousan/shiki
+# Shiki theme for tmux: Shiki Natsu Yuu — https://github.com/shishiousan/shiki
 # Usage: add source-file ~/path/to/this/file to tmux.conf
 
 set -g status-style "bg=#2C1518,fg=#B2989B"

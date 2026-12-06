@@ -37,7 +37,8 @@
       -- 省略時は既定値。季節の区切りや時刻は好みで変更可
       -- times = { asa = 5, hiru = 10, yuu = 16, yoru = 19 },
       -- seasons = { haru = {3,4,5}, natsu = {6,7,8}, aki = {9,10,11}, fuyu = {12,1,2} },
-      -- auto_update = true, update_interval = 10,  -- 分
+      -- auto_update = true,      -- 季節や時間帯の境目ちょうどに切り替える
+      -- update_interval = 10,    -- 確認の最長間隔（分）。スリープ後などへの備え
       -- transparent = false, italic_comments = true,
       -- overrides = function(p) return { Comment = { fg = p.comment } } end,
     })

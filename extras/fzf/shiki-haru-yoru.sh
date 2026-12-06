@@ -1,4 +1,4 @@
-# Shiki theme for fzf: Shiki Haru Yoru — github.com/shishiousan/shiki
+# Shiki theme for fzf: Shiki Haru Yoru — https://github.com/shishiousan/shiki
 # Usage: source this file from .bashrc / .zshrc
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \

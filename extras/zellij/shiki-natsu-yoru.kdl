@@ -1,4 +1,4 @@
-// Shiki theme for Zellij: Shiki Natsu Yoru — github.com/shishiousan/shiki
+// Shiki theme for Zellij: Shiki Natsu Yoru — https://github.com/shishiousan/shiki
 // Usage: put this file in ~/.config/zellij/themes/ and set theme "shiki-natsu-yoru" in config.kdl
 
 themes {

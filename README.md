@@ -37,7 +37,8 @@ This repository is itself a Neovim plugin (lazy.nvim example):
       -- Defaults shown; adjust season boundaries and times as you like
       -- times = { asa = 5, hiru = 10, yuu = 16, yoru = 19 },
       -- seasons = { haru = {3,4,5}, natsu = {6,7,8}, aki = {9,10,11}, fuyu = {12,1,2} },
-      -- auto_update = true, update_interval = 10,  -- minutes
+      -- auto_update = true,      -- switch exactly when the season or time of day changes
+      -- update_interval = 10,    -- max minutes between checks (safety net after sleep)
       -- transparent = false, italic_comments = true,
       -- overrides = function(p) return { Comment = { fg = p.comment } } end,
     })
