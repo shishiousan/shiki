@@ -13,7 +13,7 @@ text = "CellForeground"
 
 [colors.normal]
 black = "#343843"
-red = "#BE2D35"
+red = "#AA4656"
 green = "#007E45"
 yellow = "#866900"
 blue = "#0072AF"
@@ -23,7 +23,7 @@ white = "#C0C5D4"
 
 [colors.bright]
 black = "#7F859A"
-red = "#AC0020"
+red = "#9A2F44"
 green = "#006A39"
 yellow = "#725900"
 blue = "#006095"

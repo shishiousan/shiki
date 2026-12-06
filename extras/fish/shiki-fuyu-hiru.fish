@@ -8,19 +8,19 @@ set -g fish_color_quote 007E45
 set -g fish_color_param 162126
 set -g fish_color_option 886B00
 set -g fish_color_redirection 477175
-set -g fish_color_operator C54162
-set -g fish_color_escape C54162
+set -g fish_color_operator C64156
+set -g fish_color_escape C64156
 set -g fish_color_end 566369
 set -g fish_color_comment 7B909A --italics
 set -g fish_color_autosuggestion 7B909A
-set -g fish_color_error AB272F
+set -g fish_color_error 993E4D
 set -g fish_color_cancel 7B909A
 set -g fish_color_cwd 477175
-set -g fish_color_cwd_root AB272F
+set -g fish_color_cwd_root 993E4D
 set -g fish_color_user 477175
 set -g fish_color_host 162126
-set -g fish_color_host_remote A04922
-set -g fish_color_status AB272F
+set -g fish_color_host_remote A64222
+set -g fish_color_status 993E4D
 set -g fish_color_valid_path --underline
 set -g fish_color_match --background=CEDBDE
 set -g fish_color_selection --background=CEDBDE

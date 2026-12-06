@@ -8,8 +8,8 @@ selection_bg = "#643F46"
 selection_fg = "#F1D6D9"
 scrollbar_thumb = "#654045"
 split = "#654045"
-ansi = ["#48282D", "#ED867F", "#ADB87E", "#EDC743", "#98B2E1", "#B0A1D5", "#85C8AA", "#B2999B"]
-brights = ["#946E73", "#FFA099", "#C3CF8F", "#FFDF79", "#ACC8FC", "#C7B6F0", "#96E0BF", "#F1D6D9"]
+ansi = ["#48282D", "#DD8F8F", "#A8BE41", "#EDC743", "#98B2E1", "#B0A1D5", "#85C9A2", "#B2999B"]
+brights = ["#946E73", "#F9A3A2", "#BDD64C", "#FFDF79", "#ACC8FC", "#C7B6F0", "#96E1B6", "#F1D6D9"]
 
 [colors.tab_bar]
 background = "#2D1418"

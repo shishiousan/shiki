@@ -6,7 +6,7 @@ themes {
         text_unselected {
             base 47 59 53
             background 239 252 245
-            emphasis_0 151 97 30
+            emphasis_0 161 92 39
             emphasis_1 0 121 127
             emphasis_2 70 122 38
             emphasis_3 127 89 169
@@ -14,7 +14,7 @@ themes {
         text_selected {
             base 47 59 53
             background 188 216 221
-            emphasis_0 151 97 30
+            emphasis_0 161 92 39
             emphasis_1 0 121 127
             emphasis_2 70 122 38
             emphasis_3 127 89 169
@@ -23,7 +23,7 @@ themes {
             base 232 244 237
             background 2 117 163
             emphasis_0 194 32 71
-            emphasis_1 151 97 30
+            emphasis_1 161 92 39
             emphasis_2 127 89 169
             emphasis_3 2 117 163
         }
@@ -38,7 +38,7 @@ themes {
         table_title {
             base 2 117 163
             background 232 244 237
-            emphasis_0 151 97 30
+            emphasis_0 161 92 39
             emphasis_1 0 121 127
             emphasis_2 70 122 38
             emphasis_3 127 89 169
@@ -46,7 +46,7 @@ themes {
         table_cell_selected {
             base 47 59 53
             background 188 216 221
-            emphasis_0 151 97 30
+            emphasis_0 161 92 39
             emphasis_1 0 121 127
             emphasis_2 70 122 38
             emphasis_3 127 89 169
@@ -54,7 +54,7 @@ themes {
         table_cell_unselected {
             base 47 59 53
             background 239 252 245
-            emphasis_0 151 97 30
+            emphasis_0 161 92 39
             emphasis_1 0 121 127
             emphasis_2 70 122 38
             emphasis_3 127 89 169
@@ -62,7 +62,7 @@ themes {
         list_selected {
             base 47 59 53
             background 188 216 221
-            emphasis_0 151 97 30
+            emphasis_0 161 92 39
             emphasis_1 0 121 127
             emphasis_2 70 122 38
             emphasis_3 127 89 169
@@ -70,7 +70,7 @@ themes {
         list_unselected {
             base 47 59 53
             background 239 252 245
-            emphasis_0 151 97 30
+            emphasis_0 161 92 39
             emphasis_1 0 121 127
             emphasis_2 70 122 38
             emphasis_3 127 89 169
@@ -78,18 +78,18 @@ themes {
         frame_selected {
             base 2 117 163
             background 232 244 237
-            emphasis_0 151 97 30
+            emphasis_0 161 92 39
             emphasis_1 0 121 127
             emphasis_2 127 89 169
             emphasis_3 232 244 237
         }
         frame_highlight {
-            base 151 97 30
+            base 161 92 39
             background 232 244 237
             emphasis_0 127 89 169
-            emphasis_1 151 97 30
-            emphasis_2 151 97 30
-            emphasis_3 151 97 30
+            emphasis_1 161 92 39
+            emphasis_2 161 92 39
+            emphasis_3 161 92 39
         }
         exit_code_success {
             base 70 122 38
@@ -102,7 +102,7 @@ themes {
         exit_code_error {
             base 194 32 71
             background 232 244 237
-            emphasis_0 130 107 0
+            emphasis_0 134 105 0
             emphasis_1 232 244 237
             emphasis_2 232 244 237
             emphasis_3 232 244 237
@@ -111,9 +111,9 @@ themes {
             player_1 127 89 169
             player_2 2 117 163
             player_3 0 121 127
-            player_4 130 107 0
+            player_4 134 105 0
             player_5 70 122 38
-            player_6 151 97 30
+            player_6 161 92 39
             player_7 194 32 71
             player_8 203 39 120
             player_9 81 94 87

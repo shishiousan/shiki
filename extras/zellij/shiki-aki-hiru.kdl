@@ -7,86 +7,86 @@ themes {
             base 38 29 23
             background 255 255 255
             emphasis_0 144 86 34
-            emphasis_1 66 114 121
+            emphasis_1 65 113 124
             emphasis_2 32 123 88
-            emphasis_3 102 83 164
+            emphasis_3 91 86 171
         }
         text_selected {
             base 38 29 23
             background 240 206 195
             emphasis_0 144 86 34
-            emphasis_1 66 114 121
+            emphasis_1 65 113 124
             emphasis_2 32 123 88
-            emphasis_3 102 83 164
+            emphasis_3 91 86 171
         }
         ribbon_selected {
             base 255 249 245
             background 169 47 20
             emphasis_0 169 47 20
             emphasis_1 144 86 34
-            emphasis_2 102 83 164
-            emphasis_3 67 108 149
+            emphasis_2 91 86 171
+            emphasis_3 0 112 165
         }
         ribbon_unselected {
             base 105 95 87
             background 234 227 221
             emphasis_0 169 47 20
             emphasis_1 38 29 23
-            emphasis_2 67 108 149
-            emphasis_3 102 83 164
+            emphasis_2 0 112 165
+            emphasis_3 91 86 171
         }
         table_title {
             base 169 47 20
             background 255 249 245
             emphasis_0 144 86 34
-            emphasis_1 66 114 121
+            emphasis_1 65 113 124
             emphasis_2 32 123 88
-            emphasis_3 102 83 164
+            emphasis_3 91 86 171
         }
         table_cell_selected {
             base 38 29 23
             background 240 206 195
             emphasis_0 144 86 34
-            emphasis_1 66 114 121
+            emphasis_1 65 113 124
             emphasis_2 32 123 88
-            emphasis_3 102 83 164
+            emphasis_3 91 86 171
         }
         table_cell_unselected {
             base 38 29 23
             background 255 255 255
             emphasis_0 144 86 34
-            emphasis_1 66 114 121
+            emphasis_1 65 113 124
             emphasis_2 32 123 88
-            emphasis_3 102 83 164
+            emphasis_3 91 86 171
         }
         list_selected {
             base 38 29 23
             background 240 206 195
             emphasis_0 144 86 34
-            emphasis_1 66 114 121
+            emphasis_1 65 113 124
             emphasis_2 32 123 88
-            emphasis_3 102 83 164
+            emphasis_3 91 86 171
         }
         list_unselected {
             base 38 29 23
             background 255 255 255
             emphasis_0 144 86 34
-            emphasis_1 66 114 121
+            emphasis_1 65 113 124
             emphasis_2 32 123 88
-            emphasis_3 102 83 164
+            emphasis_3 91 86 171
         }
         frame_selected {
             base 169 47 20
             background 255 249 245
             emphasis_0 144 86 34
-            emphasis_1 66 114 121
-            emphasis_2 102 83 164
+            emphasis_1 65 113 124
+            emphasis_2 91 86 171
             emphasis_3 255 249 245
         }
         frame_highlight {
             base 144 86 34
             background 255 249 245
-            emphasis_0 102 83 164
+            emphasis_0 91 86 171
             emphasis_1 144 86 34
             emphasis_2 144 86 34
             emphasis_3 144 86 34
@@ -94,10 +94,10 @@ themes {
         exit_code_success {
             base 32 123 88
             background 255 249 245
-            emphasis_0 66 114 121
+            emphasis_0 65 113 124
             emphasis_1 255 249 245
-            emphasis_2 102 83 164
-            emphasis_3 67 108 149
+            emphasis_2 91 86 171
+            emphasis_3 0 112 165
         }
         exit_code_error {
             base 169 47 20
@@ -108,9 +108,9 @@ themes {
             emphasis_3 255 249 245
         }
         multiplayer_user_colors {
-            player_1 102 83 164
-            player_2 67 108 149
-            player_3 66 114 121
+            player_1 91 86 171
+            player_2 0 112 165
+            player_3 65 113 124
             player_4 131 109 0
             player_5 32 123 88
             player_6 144 86 34

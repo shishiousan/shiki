@@ -6,7 +6,7 @@ set -g fish_color_command 80B3FB
 set -g fish_color_keyword C498D2
 set -g fish_color_quote 99C24F
 set -g fish_color_param F1D6D9
-set -g fish_color_option F1C543
+set -g fish_color_option F7C243
 set -g fish_color_redirection 00D4C0
 set -g fish_color_operator F6ACBD
 set -g fish_color_escape F6ACBD
@@ -19,7 +19,7 @@ set -g fish_color_cwd 80B3FB
 set -g fish_color_cwd_root F77D81
 set -g fish_color_user 00D4C0
 set -g fish_color_host F1D6D9
-set -g fish_color_host_remote EF9C3A
+set -g fish_color_host_remote F29858
 set -g fish_color_status F77D81
 set -g fish_color_valid_path --underline
 set -g fish_color_match --background=494356

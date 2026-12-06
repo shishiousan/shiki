@@ -6,7 +6,7 @@ themes {
         text_unselected {
             base 22 33 38
             background 255 255 255
-            emphasis_0 160 73 34
+            emphasis_0 166 66 34
             emphasis_1 71 113 117
             emphasis_2 0 126 69
             emphasis_3 124 78 141
@@ -14,7 +14,7 @@ themes {
         text_selected {
             base 22 33 38
             background 206 219 222
-            emphasis_0 160 73 34
+            emphasis_0 166 66 34
             emphasis_1 71 113 117
             emphasis_2 0 126 69
             emphasis_3 124 78 141
@@ -22,15 +22,15 @@ themes {
         ribbon_selected {
             base 246 251 254
             background 71 113 117
-            emphasis_0 171 39 47
-            emphasis_1 160 73 34
+            emphasis_0 153 62 77
+            emphasis_1 166 66 34
             emphasis_2 124 78 141
             emphasis_3 0 111 170
         }
         ribbon_unselected {
             base 86 99 105
             background 223 230 233
-            emphasis_0 171 39 47
+            emphasis_0 153 62 77
             emphasis_1 22 33 38
             emphasis_2 0 111 170
             emphasis_3 124 78 141
@@ -38,7 +38,7 @@ themes {
         table_title {
             base 71 113 117
             background 246 251 254
-            emphasis_0 160 73 34
+            emphasis_0 166 66 34
             emphasis_1 71 113 117
             emphasis_2 0 126 69
             emphasis_3 124 78 141
@@ -46,7 +46,7 @@ themes {
         table_cell_selected {
             base 22 33 38
             background 206 219 222
-            emphasis_0 160 73 34
+            emphasis_0 166 66 34
             emphasis_1 71 113 117
             emphasis_2 0 126 69
             emphasis_3 124 78 141
@@ -54,7 +54,7 @@ themes {
         table_cell_unselected {
             base 22 33 38
             background 255 255 255
-            emphasis_0 160 73 34
+            emphasis_0 166 66 34
             emphasis_1 71 113 117
             emphasis_2 0 126 69
             emphasis_3 124 78 141
@@ -62,7 +62,7 @@ themes {
         list_selected {
             base 22 33 38
             background 206 219 222
-            emphasis_0 160 73 34
+            emphasis_0 166 66 34
             emphasis_1 71 113 117
             emphasis_2 0 126 69
             emphasis_3 124 78 141
@@ -70,7 +70,7 @@ themes {
         list_unselected {
             base 22 33 38
             background 255 255 255
-            emphasis_0 160 73 34
+            emphasis_0 166 66 34
             emphasis_1 71 113 117
             emphasis_2 0 126 69
             emphasis_3 124 78 141
@@ -78,18 +78,18 @@ themes {
         frame_selected {
             base 71 113 117
             background 246 251 254
-            emphasis_0 160 73 34
+            emphasis_0 166 66 34
             emphasis_1 71 113 117
             emphasis_2 124 78 141
             emphasis_3 246 251 254
         }
         frame_highlight {
-            base 160 73 34
+            base 166 66 34
             background 246 251 254
             emphasis_0 124 78 141
-            emphasis_1 160 73 34
-            emphasis_2 160 73 34
-            emphasis_3 160 73 34
+            emphasis_1 166 66 34
+            emphasis_2 166 66 34
+            emphasis_3 166 66 34
         }
         exit_code_success {
             base 0 126 69
@@ -100,7 +100,7 @@ themes {
             emphasis_3 0 111 170
         }
         exit_code_error {
-            base 171 39 47
+            base 153 62 77
             background 246 251 254
             emphasis_0 136 107 0
             emphasis_1 246 251 254
@@ -113,9 +113,9 @@ themes {
             player_3 71 113 117
             player_4 136 107 0
             player_5 0 126 69
-            player_6 160 73 34
-            player_7 171 39 47
-            player_8 197 65 98
+            player_6 166 66 34
+            player_7 153 62 77
+            player_8 198 65 86
             player_9 86 99 105
             player_10 123 144 154
         }

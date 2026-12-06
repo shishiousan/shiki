@@ -6,7 +6,7 @@ set -g fish_color_command 43BAFA
 set -g fish_color_keyword B09DD0
 set -g fish_color_quote 6FC66C
 set -g fish_color_param CDDAE0
-set -g fish_color_option D7CC47
+set -g fish_color_option DFC943
 set -g fish_color_redirection 00CCDB
 set -g fish_color_operator F5A5C9
 set -g fish_color_escape F5A5C9
@@ -19,7 +19,7 @@ set -g fish_color_cwd 43BAFA
 set -g fish_color_cwd_root F17993
 set -g fish_color_user 00CCDB
 set -g fish_color_host CDDAE0
-set -g fish_color_host_remote F39341
+set -g fish_color_host_remote F29164
 set -g fish_color_status F17993
 set -g fish_color_valid_path --underline
 set -g fish_color_match --background=183E51

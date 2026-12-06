@@ -50,9 +50,9 @@
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.419608</real>
+		<real>0.411765</real>
 		<key>Red Component</key>
-		<real>0.509804</real>
+		<real>0.525490</real>
 	</dict>
 	<key>Ansi 4 Color</key>
 	<dict>
@@ -154,9 +154,9 @@
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.352941</real>
+		<real>0.349020</real>
 		<key>Red Component</key>
-		<real>0.431373</real>
+		<real>0.447059</real>
 	</dict>
 	<key>Ansi 12 Color</key>
 	<dict>

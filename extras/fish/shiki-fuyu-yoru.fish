@@ -8,19 +8,19 @@ set -g fish_color_quote 3ACA8E
 set -g fish_color_param CFD9E1
 set -g fish_color_option DFC943
 set -g fish_color_redirection 7CC2CA
-set -g fish_color_operator F0AABC
-set -g fish_color_escape F0AABC
+set -g fish_color_operator F0ABB6
+set -g fish_color_escape F0ABB6
 set -g fish_color_end 8A949B
 set -g fish_color_comment 616F7B --italics
 set -g fish_color_autosuggestion 616F7B
-set -g fish_color_error F37984
+set -g fish_color_error E1859A
 set -g fish_color_cancel 616F7B
 set -g fish_color_cwd 7CC2CA
-set -g fish_color_cwd_root F37984
+set -g fish_color_cwd_root E1859A
 set -g fish_color_user 7CC2CA
 set -g fish_color_host CFD9E1
-set -g fish_color_host_remote F38F76
-set -g fish_color_status F37984
+set -g fish_color_host_remote F38E7E
+set -g fish_color_status E1859A
 set -g fish_color_valid_path --underline
 set -g fish_color_match --background=273F46
 set -g fish_color_selection --background=273F46

@@ -170,16 +170,17 @@ ACCENTS = ['red', 'orange', 'yellow', 'green', 'cyan', 'blue', 'purple', 'pink']
 # lightness and chroma are then set by the time of day so the contrast targets always hold.
 # Each season's colors come from the monthly lists of 543life.com "日本の色 配色パレット"
 # (month in parentheses). Hex sources: W = ja.wikipedia.org "日本の色の一覧",
-# cd = colordic.org 和色大辞典, u = supplied by the project owner.
+# cd = colordic.org 和色大辞典, ic = irocore.com 伝統色のいろは (chosen where its 誕辰色 date or the
+# month lists fit the season and the hue needs no adjustment), u = supplied by the project owner.
 #   (romanized name, Japanese name, hex, source)
 TRADITIONAL = {
     'haru': dict(  # Mar–May
-        red=('Hiiro', '緋色', '#E54848', 'W, Apr'), orange=('Ouni', '黄丹', '#F47A55', 'W, Apr'),
-        yellow=('Nanohana', '菜の花色', '#FCD900', 'W, Mar'), green=('Wakamidori', '若緑', '#A5CD89', 'W, Mar'),
+        red=('Ichigo', '苺色', '#BB5561', 'ic, May'), orange=('Ouni', '黄丹', '#F47A55', 'W, Apr'),
+        yellow=('Nanohana', '菜の花色', '#FCD900', 'W, Mar'), green=('Aoyagi', '青柳', '#7BAA17', 'ic, Apr'),
         cyan=('Mizuasagi', '水浅葱', '#8CD2BC', 'W, May'), blue=('Wasurenagusa', '勿忘草色', '#9CC5E6', 'W, May'),
         purple=('Fuji', '藤色', '#AFB4DB', 'W, May'), pink=('Tsutsuji', '躑躅色', '#E02C87', 'u, Apr')),
     'natsu': dict(  # Jun–Aug
-        red=('Beni', '紅色', '#C22047', 'W, Jul'), orange=('Kanzo', '萱草色', '#F8B862', 'W, Jul'),
+        red=('Beni', '紅色', '#C22047', 'W, Jul'), orange=('Akakuchinashi', '赤支子', '#F2934E', 'ic, Jun'),
         yellow=('Himawari', '向日葵色', '#FCC800', 'W, Aug'), green=('Sasa', '笹色', '#396122', 'u, Jul'),
         cyan=('Asagi', '浅葱色', '#00A4AC', 'W, Jun'), blue=('Tsuyukusa', '露草色', '#21A0DB', 'W, Aug'),
         purple=('Edomurasaki', '江戸紫', '#745399', 'W, Aug'), pink=('Nadeshiko', '撫子色', '#F6ADC6', 'W, Aug')),
@@ -187,10 +188,10 @@ TRADITIONAL = {
         red=('Momiji', '紅葉色', '#E2421F', 'u, Nov'), orange=('Sharegaki', '洒落柿', '#F7BD8F', 'cd, Oct'),
         yellow=('Kogane', '黄金色', '#FFD700', 'W, Sep'), green=('Tokusa', '木賊色', '#22825D', 'W, Sep'),
         cyan=('Sabinando', '錆納戸色', '#406F79', 'u'),
-        blue=('Misora', 'み空色', '#6C9BD2', 'u, Sep'),
+        blue=('Gosu', '呉須色', '#00496D', 'ic, Sep'),
         purple=('Rindo', '竜胆色', '#6967AB', 'W, Oct'), pink=('Hagi', '萩色', '#E24F93', 'u, Sep')),
     'fuyu': dict(  # Dec–Feb
-        red=('Shojohi', '猩々緋', '#CE313D', 'W, Feb'), orange=('Ni', '丹色', '#E45E32', 'W, Jan'),
+        red=('Imayo', '今様色', '#D0576B', 'ic, Feb'), orange=('Ni', '丹色', '#E45E32', 'W, Jan'),
         yellow=('Kuchinashi', '支子色', '#FFD768', 'W, Dec'), green=('Tokiwa', '常盤色', '#007B43', 'W, Jan'),
         cyan=('Byakugun', '白群', '#83CCD2', 'W, Dec'), blue=('Tenran', '天藍', '#0086CC', 'u, Jan'),
         purple=('Futaai', '二藍', '#6B4978', 'W, Feb'), pink=('Kobai', '紅梅色', '#E86B79', 'W, Feb')),
