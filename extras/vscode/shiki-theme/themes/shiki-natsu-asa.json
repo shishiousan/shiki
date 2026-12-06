@@ -37,7 +37,7 @@
     "editorRuler.foreground": "#D0DFD7",
     "editorBracketMatch.background": "#0275A32E",
     "editorBracketMatch.border": "#0275A3B2",
-    "editorBracketHighlight.foreground1": "#7E5BA7",
+    "editorBracketHighlight.foreground1": "#7F59A9",
     "editorBracketHighlight.foreground2": "#0275A3",
     "editorBracketHighlight.foreground3": "#00797F",
     "editorBracketHighlight.foreground4": "#97611E",
@@ -201,8 +201,8 @@
     "terminal.ansiBrightYellow": "#6E5A00",
     "terminal.ansiBlue": "#0275A3",
     "terminal.ansiBrightBlue": "#00638B",
-    "terminal.ansiMagenta": "#7E5BA7",
-    "terminal.ansiBrightMagenta": "#6E4798",
+    "terminal.ansiMagenta": "#7F59A9",
+    "terminal.ansiBrightMagenta": "#6F459A",
     "terminal.ansiCyan": "#00797F",
     "terminal.ansiBrightCyan": "#00666B",
     "terminal.ansiWhite": "#B9CBC1",
@@ -229,7 +229,7 @@
         "keyword.control"
       ],
       "settings": {
-        "foreground": "#7E5BA7"
+        "foreground": "#7F59A9"
       }
     },
     {
@@ -254,7 +254,7 @@
         "keyword.operator.word"
       ],
       "settings": {
-        "foreground": "#7E5BA7"
+        "foreground": "#7F59A9"
       }
     },
     {
@@ -502,7 +502,7 @@
         "support.function.section.latex"
       ],
       "settings": {
-        "foreground": "#7E5BA7"
+        "foreground": "#7F59A9"
       }
     },
     {
@@ -548,7 +548,7 @@
     "method": "#0275A3",
     "macro": "#CB2778",
     "decorator": "#CB2778",
-    "keyword": "#7E5BA7",
+    "keyword": "#7F59A9",
     "comment": {
       "foreground": "#758C7F",
       "italic": true

@@ -9,9 +9,9 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color fg+:#CDDAE0 \
   --color gutter:#08151B \
   --color header:#43BAFA \
-  --color hl:#F6923B \
-  --color hl+:#F6923B \
-  --color info:#DACC00 \
+  --color hl:#F39341 \
+  --color hl+:#F39341 \
+  --color info:#D7CC47 \
   --color marker:#43BAFA \
   --color pointer:#43BAFA \
   --color prompt:#43BAFA \

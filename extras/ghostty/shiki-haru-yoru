@@ -1,19 +1,19 @@
 # Shiki Haru Yoru — https://github.com/shishiousan/shiki
 palette = 0=#241E2F
 palette = 1=#ED7E8B
-palette = 2=#98BB7D
-palette = 3=#D5CE00
+palette = 2=#95BC7C
+palette = 3=#D3CD4A
 palette = 4=#7DB5DF
 palette = 5=#9FA3D3
-palette = 6=#82C3BB
+palette = 6=#82C3B9
 palette = 7=#94909B
 palette = 8=#706B7B
 palette = 9=#FF99A3
-palette = 10=#ACD38E
-palette = 11=#EDE507
+palette = 10=#A9D48D
+palette = 11=#EBE454
 palette = 12=#8ECCFA
 palette = 13=#B4B9EE
-palette = 14=#93DBD2
+palette = 14=#93DBD0
 palette = 15=#D9D5E1
 background = #15101C
 foreground = #D9D5E1

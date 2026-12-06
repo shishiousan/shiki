@@ -35,9 +35,9 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 |---|---|---|---|---|---|---|
 | red | 緋色 Hiiro | `#E54848` | 25° | -4° | `#A5313A` | `#ED7E8B` |
 | orange | 黄丹 Ouni | `#F47A55` | 38° | +4° | `#A3461E` | `#F58D77` |
-| yellow | 菜の花色 Nanohana | `#FCD900` | 97° | — | `#816E00` | `#D5CE00` |
-| green | 若緑 Wakamidori | `#A5CD89` | 133° | -9° | `#626F4A` | `#98BB7D` |
-| teal | 水浅葱 Mizuasagi | `#8CD2BC` | 173° | +9° | `#4A726B` | `#82C3BB` |
+| yellow | 菜の花色 Nanohana | `#FCD900` | 97° | — | `#816E00` | `#D3CD4A` |
+| green | 若緑 Wakamidori | `#A5CD89` | 133° | -7° | `#606F49` | `#95BC7C` |
+| teal | 水浅葱 Mizuasagi | `#8CD2BC` | 173° | +7° | `#4A726A` | `#82C3B9` |
 | blue | 勿忘草色 Wasurenagusa | `#9CC5E6` | 243° | -2° | `#406E8F` | `#7DB5DF` |
 | purple | 藤色 Fuji | `#AFB4DB` | 279° | +2° | `#5855B1` | `#9FA3D3` |
 | ★ pink | 躑躅色 Tsutsuji | `#E02C87` | 356° | — | `#CD277B` | `#F9A2CB` |
@@ -48,13 +48,13 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
-| red | 紅色 Beni | `#C22047` | 15° | — | `#AE1C3F` | `#F87291` |
-| orange | 萱草色 Kanzo | `#F8B862` | 73° | -5° | `#8B5A1D` | `#F6923B` |
-| yellow | 向日葵色 Himawari | `#FCC800` | 90° | +5° | `#836D00` | `#DACC00` |
-| green | 笹色 Sasa | `#396122` | 136° | — | `#48782C` | `#54CC54` |
+| red | 紅色 Beni | `#C22047` | 15° | — | `#AE1C3F` | `#F17993` |
+| orange | 萱草色 Kanzo | `#F8B862` | 73° | -5° | `#8B5A1D` | `#F39341` |
+| yellow | 向日葵色 Himawari | `#FCC800` | 90° | +5° | `#836D00` | `#D7CC47` |
+| green | 笹色 Sasa | `#396122` | 136° | — | `#48782C` | `#6FC66C` |
 | teal | 浅葱色 Asagi | `#00A4AC` | 201° | — | `#00787E` | `#00CCDB` |
 | ★ blue | 露草色 Tsuyukusa | `#21A0DB` | 236° | — | `#14719C` | `#43BAFA` |
-| purple | 江戸紫 Edomurasaki | `#745399` | 304° | — | `#725196` | `#B09DCE` |
+| purple | 江戸紫 Edomurasaki | `#745399` | 304° | — | `#725099` | `#B09DD0` |
 | pink | 撫子色 Nadeshiko | `#F6ADC6` | 357° | — | `#C83479` | `#F5A5C9` |
 
 **Autumn (秋)**
@@ -63,13 +63,13 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
-| ★ red | 紅葉色 Momiji | `#E2421F` | 34° | — | `#A92F14` | `#F8786F` |
-| orange | 柿色 Kaki | `#ED6D3D` | 40° | +6° | `#9A4E26` | `#F09174` |
-| yellow | 黄金色 Kogane | `#FFD700` | 95° | — | `#836D00` | `#D9CC00` |
+| ★ red | 紅葉色 Momiji | `#E2421F` | 34° | — | `#A92F14` | `#F47B73` |
+| orange | 洒落柿 Sharegaki | `#F7BD8F` | 60° | — | `#905622` | `#F39258` |
+| yellow | 黄金色 Kogane | `#FFD700` | 95° | — | `#836D00` | `#D6CC48` |
 | green | 木賊色 Tokusa | `#22825D` | 163° | — | `#207B58` | `#3AC99E` |
-| teal | 錆納戸色 Sabinando | `#406F79` | 213° | -5° | `#427279` | `#74C2D1` |
-| blue | み空色 Misora | `#6C9BD2` | 253° | -5° | `#436D94` | `#89B2DC` |
-| purple | 竜胆色 Rindo | `#6967AB` | 284° | +10° | `#67559C` | `#A8A1CC` |
+| teal | 錆納戸色 Sabinando | `#406F79` | 213° | -4° | `#427279` | `#74C2D2` |
+| blue | み空色 Misora | `#6C9BD2` | 253° | -4° | `#436C95` | `#8AB2DC` |
+| purple | 竜胆色 Rindo | `#6967AB` | 284° | +8° | `#6653A4` | `#A6A1D0` |
 | pink | 萩色 Hagi | `#E24F93` | 355° | — | `#BF427C` | `#F0A8CA` |
 
 **Winter (冬)**
@@ -80,11 +80,11 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 |---|---|---|---|---|---|---|
 | red | 猩々緋 Shojohi | `#CE313D` | 22° | +1° | `#AB272F` | `#F37984` |
 | orange | 丹色 Ni | `#E45E32` | 38° | +5° | `#A04922` | `#F38F76` |
-| yellow | 支子色 Kuchinashi | `#FFD768` | 90° | — | `#886B00` | `#E2C800` |
-| green | 常盤色 Tokiwa | `#007B43` | 154° | — | `#007E45` | `#00CD8A` |
+| yellow | 支子色 Kuchinashi | `#FFD768` | 90° | — | `#886B00` | `#DFC943` |
+| green | 常盤色 Tokiwa | `#007B43` | 154° | — | `#007E45` | `#3ACA8E` |
 | ★ teal | 白群 Byakugun | `#83CCD2` | 202° | — | `#477175` | `#7CC2CA` |
 | blue | 天藍 Tenran | `#0086CC` | 243° | — | `#006FAA` | `#54B7FF` |
-| purple | 二藍 Futaai | `#6B4978` | 316° | — | `#785286` | `#B89AC9` |
+| purple | 二藍 Futaai | `#6B4978` | 316° | — | `#7C4E8D` | `#BB97D0` |
 | pink | 紅梅色 Kobai | `#E86B79` | 15° | -6° | `#C54162` | `#F0AABC` |
 
 **Background tint and time-of-day color temperature**

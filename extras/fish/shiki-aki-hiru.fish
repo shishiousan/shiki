@@ -2,8 +2,8 @@
 # Usage: source this file from config.fish
 
 set -g fish_color_normal 261D17
-set -g fish_color_command 436D94
-set -g fish_color_keyword 67559C
+set -g fish_color_command 436C95
+set -g fish_color_keyword 6653A4
 set -g fish_color_quote 207B58
 set -g fish_color_param 261D17
 set -g fish_color_option 836D00
@@ -19,7 +19,7 @@ set -g fish_color_cwd A92F14
 set -g fish_color_cwd_root A92F14
 set -g fish_color_user 427279
 set -g fish_color_host 261D17
-set -g fish_color_host_remote 9A4E26
+set -g fish_color_host_remote 905622
 set -g fish_color_status A92F14
 set -g fish_color_valid_path --underline
 set -g fish_color_match --background=F0CEC3

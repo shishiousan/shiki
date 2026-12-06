@@ -3,7 +3,7 @@
 
 set -g fish_color_normal 2F3B35
 set -g fish_color_command 0275A3
-set -g fish_color_keyword 7E5BA7
+set -g fish_color_keyword 7F59A9
 set -g fish_color_quote 467A26
 set -g fish_color_param 2F3B35
 set -g fish_color_option 826B00

@@ -11,7 +11,7 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color header:#80B3FB \
   --color hl:#EF9C3A \
   --color hl+:#EF9C3A \
-  --color info:#F6C400 \
+  --color info:#F1C543 \
   --color marker:#80B3FB \
   --color pointer:#80B3FB \
   --color prompt:#80B3FB \

@@ -11,10 +11,10 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color header:#7DB5DF \
   --color hl:#F58D77 \
   --color hl+:#F58D77 \
-  --color info:#D5CE00 \
+  --color info:#D3CD4A \
   --color marker:#F9A2CB \
   --color pointer:#F9A2CB \
   --color prompt:#7DB5DF \
-  --color spinner:#82C3BB \
+  --color spinner:#82C3B9 \
   --color query:#D9D5E1 \
 "

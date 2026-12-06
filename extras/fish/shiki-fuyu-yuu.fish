@@ -3,10 +3,10 @@
 
 set -g fish_color_normal E4D9ED
 set -g fish_color_command 88B0FF
-set -g fish_color_keyword CE94CB
-set -g fish_color_quote 08D600
+set -g fish_color_keyword D48ED1
+set -g fish_color_quote 75C96E
 set -g fish_color_param E4D9ED
-set -g fish_color_option FDC000
+set -g fish_color_option F7C243
 set -g fish_color_redirection 7FC7BD
 set -g fish_color_operator F1B1B5
 set -g fish_color_escape F1B1B5

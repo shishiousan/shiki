@@ -184,7 +184,7 @@ TRADITIONAL = {
         cyan=('Asagi', '浅葱色', '#00A4AC', 'W, Jun'), blue=('Tsuyukusa', '露草色', '#21A0DB', 'W, Aug'),
         purple=('Edomurasaki', '江戸紫', '#745399', 'W, Aug'), pink=('Nadeshiko', '撫子色', '#F6ADC6', 'W, Aug')),
     'aki': dict(  # Sep–Nov
-        red=('Momiji', '紅葉色', '#E2421F', 'u, Nov'), orange=('Kaki', '柿色', '#ED6D3D', 'W, Oct'),
+        red=('Momiji', '紅葉色', '#E2421F', 'u, Nov'), orange=('Sharegaki', '洒落柿', '#F7BD8F', 'cd, Oct'),
         yellow=('Kogane', '黄金色', '#FFD700', 'W, Sep'), green=('Tokusa', '木賊色', '#22825D', 'W, Sep'),
         cyan=('Sabinando', '錆納戸色', '#406F79', 'u'),
         blue=('Misora', 'み空色', '#6C9BD2', 'u, Sep'),
@@ -236,8 +236,12 @@ TIMES = {
 
 # Accent chroma keeps each traditional color's *relative* chroma (its share of the most the gamut
 # allows at its lightness and hue), so vivid colors stay vivid and pale ones stay soft after their
-# lightness changes. ACC_SAT scales it per time of day.
+# lightness changes. REL_CHROMA_MIN keeps pale colors from turning grey, and on dark backgrounds
+# chroma is capped at DARK_MAX_CHROMA so the most vivid colors don't glare. ACC_SAT scales it all
+# per time of day.
 ACC_SAT = {'asa': 1.0, 'hiru': 1.0, 'yuu': 1.0, 'yoru': 1.0}
+REL_CHROMA_MIN = 0.45
+DARK_MAX_CHROMA = 0.15
 
 # Accents must stay distinguishable: if two accents of a season are closer than this (ΔE_OK) in
 # any time of day, their hues are pushed apart 1° at a time (see separated_hues()).
@@ -299,7 +303,9 @@ def build(season, time, hues=None):
         if T['acc_hue_to']:
             h = hue_toward(h, *T['acc_hue_to'])
         L0 = T['acc_L'] + ACC_L_OFFSET[k][0 if light else 1]
-        C = S['rel_chroma'][k] * ACC_SAT[time] * max_chroma(L0, h)
+        C = max(S['rel_chroma'][k], REL_CHROMA_MIN) * ACC_SAT[time] * max_chroma(L0, h)
+        if not light:
+            C = min(C, DARK_MAX_CHROMA)
         L = solve_L(C, h, bg, ACCENT_MIN_CONTRAST, light, L0)
         acc[k] = oklch2hex(L, C, h)
     sig = acc[S['sig']]

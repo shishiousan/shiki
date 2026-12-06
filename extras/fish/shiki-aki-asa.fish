@@ -2,12 +2,12 @@
 # Usage: source this file from config.fish
 
 set -g fish_color_normal 40352E
-set -g fish_color_command 42709A
-set -g fish_color_keyword 7360AA
+set -g fish_color_command 426F9B
+set -g fish_color_keyword 715FB1
 set -g fish_color_quote 0F7C56
 set -g fish_color_param 40352E
 set -g fish_color_option 7F6A00
-set -g fish_color_redirection 41757D
+set -g fish_color_redirection 40757E
 set -g fish_color_operator BE3678
 set -g fish_color_escape BE3678
 set -g fish_color_end 645850
@@ -17,9 +17,9 @@ set -g fish_color_error BC3518
 set -g fish_color_cancel 968174
 set -g fish_color_cwd BC3518
 set -g fish_color_cwd_root BC3518
-set -g fish_color_user 41757D
+set -g fish_color_user 40757E
 set -g fish_color_host 40352E
-set -g fish_color_host_remote A9562A
+set -g fish_color_host_remote 9C5D23
 set -g fish_color_status BC3518
 set -g fish_color_valid_path --underline
 set -g fish_color_match --background=F1C6B9

@@ -33,26 +33,26 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.541176</real>
+		<real>0.556863</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.803922</real>
+		<real>0.792157</real>
 		<key>Red Component</key>
-		<real>0.000000</real>
+		<real>0.227451</real>
 	</dict>
 	<key>Ansi 3 Color</key>
 	<dict>
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.000000</real>
+		<real>0.262745</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.784314</real>
+		<real>0.788235</real>
 		<key>Red Component</key>
-		<real>0.886275</real>
+		<real>0.874510</real>
 	</dict>
 	<key>Ansi 4 Color</key>
 	<dict>
@@ -72,13 +72,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.788235</real>
+		<real>0.815686</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.603922</real>
+		<real>0.592157</real>
 		<key>Red Component</key>
-		<real>0.721569</real>
+		<real>0.733333</real>
 	</dict>
 	<key>Ansi 6 Color</key>
 	<dict>
@@ -137,26 +137,26 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.611765</real>
+		<real>0.631373</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.905882</real>
+		<real>0.890196</real>
 		<key>Red Component</key>
-		<real>0.074510</real>
+		<real>0.274510</real>
 	</dict>
 	<key>Ansi 11 Color</key>
 	<dict>
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.027451</real>
+		<real>0.301961</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.874510</real>
+		<real>0.878431</real>
 		<key>Red Component</key>
-		<real>0.984314</real>
+		<real>0.972549</real>
 	</dict>
 	<key>Ansi 12 Color</key>
 	<dict>
@@ -176,13 +176,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.890196</real>
+		<real>0.917647</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.686275</real>
+		<real>0.670588</real>
 		<key>Red Component</key>
-		<real>0.815686</real>
+		<real>0.827451</real>
 	</dict>
 	<key>Ansi 14 Color</key>
 	<dict>

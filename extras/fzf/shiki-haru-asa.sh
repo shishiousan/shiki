@@ -15,6 +15,6 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color marker:#D0137A \
   --color pointer:#D0137A \
   --color prompt:#3F7195 \
-  --color spinner:#4A756E \
+  --color spinner:#49746B \
   --color query:#423435 \
 "
