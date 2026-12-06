@@ -21,6 +21,79 @@ Each variant is named `shiki-<season>-<time>` (e.g. `shiki-aki-yuu`).
 - Each accent takes its hue from a traditional color listed for that season's months (e.g. autumn: momiji, kaki, kogane, tokusa, misora, rindo, hagi), adjusted only as far as needed to keep the eight accents distinguishable
 - Each season's signature color (spring = tsutsuji azalea, summer = tsuyukusa dayflower, autumn = momiji maple leaves, winter = byakugun pale blue) is used for the cursor, line numbers, mode indicator and selection
 
+<!-- traditional-colors:start -->
+<details>
+<summary>Traditional colors used, and how much each was adjusted</summary>
+
+Accents borrow only the **hue** of each traditional color; lightness and chroma are then set per time of day so every accent keeps 4.5:1 contrast. "Shift" is how far the hue was moved to keep the eight accents distinguishable (ΔE ≥ 5); ★ marks the season's signature color, which never moves. Day and Night show the resulting colors. Sources: W = Wikipedia 日本の色の一覧, cd = 和色大辞典 (colordic.org), u = supplied by the project owner. Months refer to the 543life.com 日本の色 monthly lists.
+
+**Spring (春)**
+
+| Role | Traditional color | Hex | Source | Hue | Shift | Day | Night |
+|---|---|---|---|---|---|---|---|
+| red | 緋色 Hiiro | `#E54848` | W · Apr | 25° | -6° | `#A03741` | `#D78C96` |
+| orange | 黄丹 Ouni | `#F47A55` | W · Apr | 38° | +8° | `#A24713` | `#E09A86` |
+| yellow | 菜の花色 Nanohana | `#FCD900` | W · Mar | 97° | — | `#816E00` | `#CDCB8E` |
+| green | 若緑 Wakamidori | `#A5CD89` | W · Mar | 133° | — | `#4C7727` | `#93BB8B` |
+| teal | 水浅葱 Mizuasagi | `#8CD2BC` | W · May | 173° | — | `#007B63` | `#79C5B4` |
+| blue | 勿忘草色 Wasurenagusa | `#9CC5E6` | W · May | 243° | — | `#106FA8` | `#82B4DD` |
+| purple | 藤色 Fuji | `#AFB4DB` | W · May | 279° | — | `#5558AB` | `#9BA3DE` |
+| ★ pink | 躑躅色 Tsutsuji | `#E02C87` | u · Apr | 356° | — | `#A65C79` | `#E4AFC7` |
+
+**Summer (夏)**
+
+| Role | Traditional color | Hex | Source | Hue | Shift | Day | Night |
+|---|---|---|---|---|---|---|---|
+| red | 紅色 Beni | `#C22047` | W · Jul | 15° | — | `#AF193E` | `#E48396` |
+| orange | 萱草色 Kanzo | `#F8B862` | W · Jul | 73° | -5° | `#905700` | `#E69A60` |
+| yellow | 向日葵色 Himawari | `#FCC800` | W · Aug | 90° | +5° | `#836D00` | `#D2CB78` |
+| green | 笹色 Sasa | `#396122` | u · Jul | 136° | — | `#3B7B00` | `#85BF82` |
+| teal | 浅葱色 Asagi | `#00A4AC` | W · Jun | 201° | — | `#00787E` | `#53C8D3` |
+| ★ blue | 露草色 Tsuyukusa | `#21A0DB` | W · Aug | 236° | — | `#0072A0` | `#68B8E8` |
+| purple | 江戸紫 Edomurasaki | `#745399` | W · Aug | 304° | — | `#7A42B0` | `#B596E3` |
+| pink | 撫子色 Nadeshiko | `#F6ADC6` | W · Aug | 357° | — | `#B35178` | `#EEA9C8` |
+
+**Autumn (秋)**
+
+| Role | Traditional color | Hex | Source | Hue | Shift | Day | Night |
+|---|---|---|---|---|---|---|---|
+| ★ red | 紅葉色 Momiji | `#E2421F` | u · Nov | 34° | — | `#A6331A` | `#DE8B83` |
+| orange | 柿色 Kaki | `#ED6D3D` | W · Oct | 40° | +18° | `#985100` | `#E29B74` |
+| yellow | 黄金色 Kogane | `#FFD700` | W · Sep | 95° | — | `#836D00` | `#CFCB86` |
+| green | 木賊色 Tokusa | `#22825D` | W · Sep | 163° | -5° | `#007D4C` | `#75C09F` |
+| teal | 青磁 Seiji | — | kept (previous hue) | 185° | +5° | `#007974` | `#68C6C5` |
+| blue | み空色 Misora | `#6C9BD2` | u · Sep | 253° | — | `#246AB4` | `#85B1E6` |
+| purple | 竜胆色 Rindo | `#6967AB` | W · Oct | 284° | — | `#5B53B2` | `#9EA0E4` |
+| pink | 萩色 Hagi | `#E24F93` | u · Sep | 355° | — | `#AB587A` | `#E8ADC8` |
+
+**Winter (冬)**
+
+| Role | Traditional color | Hex | Source | Hue | Shift | Day | Night |
+|---|---|---|---|---|---|---|---|
+| red | 猩々緋 Shojohi | `#CE313D` | W · Feb | 22° | +1° | `#A13738` | `#D98C91` |
+| orange | 丹色 Ni | `#E45E32` | W · Jan | 38° | +13° | `#9F4A00` | `#E09B80` |
+| yellow | 支子色 Kuchinashi | `#FFD768` | W · Dec | 90° | — | `#886B00` | `#D4C98B` |
+| green | 常盤色 Tokiwa | `#007B43` | W · Jan | 154° | — | `#157D47` | `#7EBE9D` |
+| ★ teal | 白群 Byakugun | `#83CCD2` | W · Dec | 202° | — | `#00787F` | `#71C4CE` |
+| blue | 天藍 Tenran | `#0086CC` | u · Jan | 243° | — | `#066FA9` | `#80B4DE` |
+| purple | 二藍 Futaai | `#6B4978` | W · Feb | 316° | — | `#804895` | `#BB98D0` |
+| pink | 紅梅色 Kobai | `#E86B79` | W · Feb | 15° | -14° | `#A95B73` | `#E6AFC3` |
+
+**Background tint and time-of-day color temperature**
+
+| Used for | Traditional color | Hex | Source | Hue |
+|---|---|---|---|---|
+| Spring background tint | 薄桜 | `#FDEFF2` | cd | 3° |
+| Summer background tint | 白藍色 | `#D4ECEE` | u | 203° |
+| Autumn background tint | — | — | kept warm (hue 62) | 62° |
+| Winter background tint | 雪色 | `#E1EBF0` | u | 229° |
+| Morning color temperature | 東雲色 | `#F19072` | W | 38° |
+| Evening color temperature | 茜色 | `#B13546` | W | 17° |
+| Night color temperature | 冥色 | `#355273` | u | 252° |
+
+</details>
+<!-- traditional-colors:end -->
+
 ![All 16 Shiki variants](misc/preview.png)
 
 For an interactive version (hover to see color codes; today's variant is outlined), download `misc/preview.html` and open it in a browser.
