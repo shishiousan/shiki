@@ -33,13 +33,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.623529</real>
+		<real>0.643137</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.752941</real>
+		<real>0.756863</real>
 		<key>Red Component</key>
-		<real>0.458824</real>
+		<real>0.443137</real>
 	</dict>
 	<key>Ansi 3 Color</key>
 	<dict>
@@ -85,13 +85,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.772549</real>
+		<real>0.850980</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.776471</real>
+		<real>0.764706</real>
 		<key>Red Component</key>
-		<real>0.407843</real>
+		<real>0.419608</real>
 	</dict>
 	<key>Ansi 7 Color</key>
 	<dict>
@@ -102,9 +102,9 @@
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.560784</real>
+		<real>0.564706</real>
 		<key>Red Component</key>
-		<real>0.600000</real>
+		<real>0.596078</real>
 	</dict>
 	<key>Ansi 8 Color</key>
 	<dict>
@@ -115,7 +115,7 @@
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.407843</real>
+		<real>0.411765</real>
 		<key>Red Component</key>
 		<real>0.462745</real>
 	</dict>
@@ -137,13 +137,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.705882</real>
+		<real>0.725490</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.847059</real>
+		<real>0.850980</real>
 		<key>Red Component</key>
-		<real>0.521569</real>
+		<real>0.505882</real>
 	</dict>
 	<key>Ansi 11 Color</key>
 	<dict>
@@ -189,13 +189,13 @@
 		<key>Alpha Component</key>
 		<real>1</real>
 		<key>Blue Component</key>
-		<real>0.866667</real>
+		<real>0.952941</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.870588</real>
+		<real>0.858824</real>
 		<key>Red Component</key>
-		<real>0.466667</real>
+		<real>0.478431</real>
 	</dict>
 	<key>Ansi 15 Color</key>
 	<dict>

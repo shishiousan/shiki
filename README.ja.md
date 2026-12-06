@@ -60,8 +60,8 @@
 | ★ 赤 | 紅葉色 Momiji | `#E2421F` | 34° | — | `#A6331A` | `#DE8B83` |
 | 橙 | 柿色 Kaki | `#ED6D3D` | 40° | +18° | `#985100` | `#E29B74` |
 | 黄 | 黄金色 Kogane | `#FFD700` | 95° | — | `#836D00` | `#CFCB86` |
-| 緑 | 木賊色 Tokusa | `#22825D` | 163° | -5° | `#007D4C` | `#75C09F` |
-| 青緑 | 青磁 Seiji | — | 185° | +5° | `#007974` | `#68C6C5` |
+| 緑 | 木賊色 Tokusa | `#22825D` | 163° | — | `#007C55` | `#71C1A4` |
+| 青緑 | 錆納戸色 Sabinando | `#406F79` | 213° | — | `#007688` | `#6BC3D9` |
 | 青 | み空色 Misora | `#6C9BD2` | 253° | — | `#246AB4` | `#85B1E6` |
 | 紫 | 竜胆色 Rindo | `#6967AB` | 284° | — | `#5B53B2` | `#9EA0E4` |
 | 桃 | 萩色 Hagi | `#E24F93` | 355° | — | `#AB587A` | `#E8ADC8` |
@@ -85,7 +85,7 @@
 |---|---|---|---|
 | 春の背景の色味 | 薄桜 | `#FDEFF2` | 3° |
 | 夏の背景の色味 | 白藍色 | `#D4ECEE` | 203° |
-| 秋の背景の色味 | 暖色のまま | — | 62° |
+| 秋の背景の色味 | 洒落柿 | `#F7BD8F` | 60° |
 | 冬の背景の色味 | 雪色 | `#E1EBF0` | 229° |
 | 朝の色温度 | 東雲色 | `#F19072` | 38° |
 | 夕の色温度 | 茜色 | `#B13546` | 17° |
@@ -94,9 +94,7 @@
 </details>
 <!-- traditional-colors:end -->
 
-![Shiki の16種のバリエーション](misc/preview.png)
-
-カラーコードの表示や、いまの季節・時間帯の枠付きで見るには、`misc/preview.html` をダウンロードしてブラウザで開いてください。
+![Shiki の16種のバリエーション](assets/preview.png)
 
 ---
 
@@ -167,28 +165,6 @@ code --install-extension extras/vscode/shiki-theme-0.1.0.vsix
 
 `extras/shiki-now` は、現在の日時に対応するテーマ名を出力する小さなスクリプトです。kitty などを cron や launchd から切り替えるときに使えます（使用例はスクリプト内のコメントにあります）。
 
----
-
-## 色を調整する（`misc/`）
-
-すべての色は `misc/palette.py` の設計パラメータから生成しています。
-
-- `TRADITIONAL`: 季節ごとのアクセントの元になる伝統色（名前、カラーコード、出典）。この色の OKLCH 色相を使います
-- `TINT_COLORS`、`TIME_COLORS`: 背景の色味と、時間帯の色温度（東雲色・茜色・冥色）の元になる伝統色
-- `SEASONS`: 季節ごとの彩度の倍率、背景の色味の強さ、象徴する色
-- `TIMES`: 時間帯ごとの背景の明度、彩度、色温度（色相を寄せる先）、ライト／ダーク
-- `ACCENT_MIN_CONTRAST`、`MIN_ACCENT_DELTA_E` など: 保証するコントラスト比と色の差。似すぎたアクセントは色相を離します。どれだけ動かしたかは `python3 misc/palette.py` で表示されます
-
-```sh
-python3 misc/palette.py   # コントラスト比と色差 (ΔE_OK) の一覧を表示
-python3 misc/gen.py       # colors/, lua/shiki/palettes.lua, extras/ を生成し直す
-python3 misc/preview.py   # misc/preview.html を生成し直す
-misc/screenshot.sh        # misc/preview.png を生成し直す (chromium と ImageMagick が必要)
-(cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)
-```
-
-`lua/shiki/init.lua`（ハイライトの定義）と `lua/lualine/themes/shiki.lua` は手で編集するファイルです。パラメータを変えて `gen.py` を実行すると、コントラスト比の条件を保ったまま、全エディタ・全ターミナル用のファイルが作り直されます。
-
 ## リポジトリの構成
 
 ```
@@ -197,5 +173,5 @@ lua/shiki/       Neovim プラグイン本体 (init.lua) とパレット (palett
 lua/lualine/     lualine 用テーマ
 doc/             :help shiki (英語: shiki.txt、日本語: shiki.jax)
 extras/          ターミナル・シェル・VS Code 用のテーマ (生成)
-misc/            パレット設計と生成スクリプト、プレビュー
+assets/          プレビュー画像
 ```

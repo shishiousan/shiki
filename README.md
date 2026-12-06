@@ -60,8 +60,8 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 | ★ red | 紅葉色 Momiji | `#E2421F` | 34° | — | `#A6331A` | `#DE8B83` |
 | orange | 柿色 Kaki | `#ED6D3D` | 40° | +18° | `#985100` | `#E29B74` |
 | yellow | 黄金色 Kogane | `#FFD700` | 95° | — | `#836D00` | `#CFCB86` |
-| green | 木賊色 Tokusa | `#22825D` | 163° | -5° | `#007D4C` | `#75C09F` |
-| teal | 青磁 Seiji | — | 185° | +5° | `#007974` | `#68C6C5` |
+| green | 木賊色 Tokusa | `#22825D` | 163° | — | `#007C55` | `#71C1A4` |
+| teal | 錆納戸色 Sabinando | `#406F79` | 213° | — | `#007688` | `#6BC3D9` |
 | blue | み空色 Misora | `#6C9BD2` | 253° | — | `#246AB4` | `#85B1E6` |
 | purple | 竜胆色 Rindo | `#6967AB` | 284° | — | `#5B53B2` | `#9EA0E4` |
 | pink | 萩色 Hagi | `#E24F93` | 355° | — | `#AB587A` | `#E8ADC8` |
@@ -85,7 +85,7 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 |---|---|---|---|
 | Spring background tint | 薄桜 | `#FDEFF2` | 3° |
 | Summer background tint | 白藍色 | `#D4ECEE` | 203° |
-| Autumn background tint | kept warm | — | 62° |
+| Autumn background tint | 洒落柿 | `#F7BD8F` | 60° |
 | Winter background tint | 雪色 | `#E1EBF0` | 229° |
 | Morning color temperature | 東雲色 | `#F19072` | 38° |
 | Evening color temperature | 茜色 | `#B13546` | 17° |
@@ -94,9 +94,7 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 </details>
 <!-- traditional-colors:end -->
 
-![All 16 Shiki variants](misc/preview.png)
-
-For an interactive version (hover to see color codes; today's variant is outlined), download `misc/preview.html` and open it in a browser.
+![All 16 Shiki variants](assets/preview.png)
 
 ---
 
@@ -167,28 +165,6 @@ After installing, choose "Shiki …" in "Preferences: Color Theme". To follow th
 
 `extras/shiki-now` is a small script that prints the variant name for the current date and time. Use it to switch kitty and other terminals from cron or launchd (examples are in the script's comments).
 
----
-
-## Tuning the colors (`misc/`)
-
-Every color is generated from the design parameters in `misc/palette.py`:
-
-- `TRADITIONAL`: the traditional color behind each accent of each season (name, hex and source); accents use its OKLCH hue
-- `TINT_COLORS`, `TIME_COLORS`: traditional colors for each season's background tint and each time of day's color temperature (東雲色, 茜色, 冥色)
-- `SEASONS`: saturation multiplier, background tint strength and signature accent of each season
-- `TIMES`: each time of day's background lightness, saturation, color temperature (the hue it leans toward) and light/dark
-- `ACCENT_MIN_CONTRAST`, `MIN_ACCENT_DELTA_E` and friends: the contrast ratios and accent separation that are guaranteed. If two accents come out too similar, their hues are pushed apart; `python3 misc/palette.py` shows how far each one moved
-
-```sh
-python3 misc/palette.py   # print contrast ratios and color differences (ΔE_OK)
-python3 misc/gen.py       # regenerate colors/, lua/shiki/palettes.lua and extras/
-python3 misc/preview.py   # regenerate misc/preview.html
-misc/screenshot.sh        # regenerate misc/preview.png (needs chromium and ImageMagick)
-(cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)
-```
-
-`lua/shiki/init.lua` (the highlight definitions) and `lua/lualine/themes/shiki.lua` are edited by hand. Change the parameters and run `gen.py`, and the files for every editor and terminal are rebuilt while still meeting the contrast requirements.
-
 ## Repository layout
 
 ```
@@ -197,7 +173,7 @@ lua/shiki/       the Neovim plugin (init.lua) and palettes (palettes.lua, genera
 lua/lualine/     lualine theme
 doc/             :help shiki (English: shiki.txt, Japanese: shiki.jax)
 extras/          themes for terminals, shells and VS Code (generated)
-misc/            palette design, generator scripts and preview
+assets/          preview image
 ```
 
 ## License

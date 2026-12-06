@@ -1,19 +1,19 @@
 # Shiki Aki Yoru — https://github.com/shishiousan/shiki
 palette = 0=#2A1C29
 palette = 1=#DE8B83
-palette = 2=#75C09F
+palette = 2=#71C1A4
 palette = 3=#CFCB86
 palette = 4=#85B1E6
 palette = 5=#9EA0E4
-palette = 6=#68C6C5
-palette = 7=#998F98
-palette = 8=#766875
+palette = 6=#6BC3D9
+palette = 7=#989098
+palette = 8=#766975
 palette = 9=#FA9E95
-palette = 10=#85D8B4
+palette = 10=#81D9B9
 palette = 11=#E7E296
 palette = 12=#99C7FF
 palette = 13=#B3B6FF
-palette = 14=#77DEDD
+palette = 14=#7ADBF3
 palette = 15=#DED4DD
 background = #190F18
 foreground = #DED4DD

@@ -1,32 +1,32 @@
 # Shiki Aki Hiru — https://github.com/shishiousan/shiki
 [colors.primary]
-background = "#FEF9F4"
+background = "#FFF9F5"
 foreground = "#261D17"
 
 [colors.cursor]
 cursor = "#A6331A"
-text = "#FEF9F4"
+text = "#FFF9F5"
 
 [colors.selection]
-background = "#EFCEC3"
+background = "#EFCEC4"
 text = "CellForeground"
 
 [colors.normal]
 black = "#261D17"
 red = "#A6331A"
-green = "#007D4C"
+green = "#007C55"
 yellow = "#836D00"
 blue = "#246AB4"
 magenta = "#5B53B2"
-cyan = "#007974"
+cyan = "#007688"
 white = "#D6CEC7"
 
 [colors.bright]
-black = "#9A8A7C"
+black = "#9B897C"
 red = "#921D00"
-green = "#00693F"
+green = "#006847"
 yellow = "#6F5C00"
 blue = "#0058A4"
 magenta = "#4B3EA4"
-cyan = "#006662"
+cyan = "#006373"
 white = "#FFFFFF"

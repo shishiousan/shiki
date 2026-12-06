@@ -5,7 +5,7 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color bg:#190F18 \
   --color bg+:#221621 \
   --color border:#433342 \
-  --color fg:#998F98 \
+  --color fg:#989098 \
   --color fg+:#DED4DD \
   --color gutter:#190F18 \
   --color header:#85B1E6 \
@@ -15,6 +15,6 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color marker:#DE8B83 \
   --color pointer:#DE8B83 \
   --color prompt:#85B1E6 \
-  --color spinner:#68C6C5 \
+  --color spinner:#6BC3D9 \
   --color query:#DED4DD \
 "

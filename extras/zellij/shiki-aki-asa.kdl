@@ -7,20 +7,20 @@ themes {
             base 64 53 46
             background 255 247 241
             emphasis_0 163 91 22
-            emphasis_1 0 123 118
-            emphasis_2 34 123 80
+            emphasis_1 0 120 138
+            emphasis_2 17 124 86
             emphasis_3 103 100 176
         }
         text_selected {
             base 64 53 46
-            background 234 202 190
+            background 234 201 190
             emphasis_0 163 91 22
-            emphasis_1 0 123 118
-            emphasis_2 34 123 80
+            emphasis_1 0 120 138
+            emphasis_2 17 124 86
             emphasis_3 103 100 176
         }
         ribbon_selected {
-            base 250 238 230
+            base 250 237 230
             background 167 77 57
             emphasis_0 167 77 57
             emphasis_1 163 91 22
@@ -28,8 +28,8 @@ themes {
             emphasis_3 60 111 170
         }
         ribbon_unselected {
-            base 100 89 81
-            background 231 215 205
+            base 100 88 80
+            background 231 215 206
             emphasis_0 167 77 57
             emphasis_1 64 53 46
             emphasis_2 60 111 170
@@ -37,87 +37,87 @@ themes {
         }
         table_title {
             base 167 77 57
-            background 250 238 230
+            background 250 237 230
             emphasis_0 163 91 22
-            emphasis_1 0 123 118
-            emphasis_2 34 123 80
+            emphasis_1 0 120 138
+            emphasis_2 17 124 86
             emphasis_3 103 100 176
         }
         table_cell_selected {
             base 64 53 46
-            background 234 202 190
+            background 234 201 190
             emphasis_0 163 91 22
-            emphasis_1 0 123 118
-            emphasis_2 34 123 80
+            emphasis_1 0 120 138
+            emphasis_2 17 124 86
             emphasis_3 103 100 176
         }
         table_cell_unselected {
             base 64 53 46
             background 255 247 241
             emphasis_0 163 91 22
-            emphasis_1 0 123 118
-            emphasis_2 34 123 80
+            emphasis_1 0 120 138
+            emphasis_2 17 124 86
             emphasis_3 103 100 176
         }
         list_selected {
             base 64 53 46
-            background 234 202 190
+            background 234 201 190
             emphasis_0 163 91 22
-            emphasis_1 0 123 118
-            emphasis_2 34 123 80
+            emphasis_1 0 120 138
+            emphasis_2 17 124 86
             emphasis_3 103 100 176
         }
         list_unselected {
             base 64 53 46
             background 255 247 241
             emphasis_0 163 91 22
-            emphasis_1 0 123 118
-            emphasis_2 34 123 80
+            emphasis_1 0 120 138
+            emphasis_2 17 124 86
             emphasis_3 103 100 176
         }
         frame_selected {
             base 167 77 57
-            background 250 238 230
+            background 250 237 230
             emphasis_0 163 91 22
-            emphasis_1 0 123 118
+            emphasis_1 0 120 138
             emphasis_2 103 100 176
-            emphasis_3 250 238 230
+            emphasis_3 250 237 230
         }
         frame_highlight {
             base 163 91 22
-            background 250 238 230
+            background 250 237 230
             emphasis_0 103 100 176
             emphasis_1 163 91 22
             emphasis_2 163 91 22
             emphasis_3 163 91 22
         }
         exit_code_success {
-            base 34 123 80
-            background 250 238 230
-            emphasis_0 0 123 118
-            emphasis_1 250 238 230
+            base 17 124 86
+            background 250 237 230
+            emphasis_0 0 120 138
+            emphasis_1 250 237 230
             emphasis_2 103 100 176
             emphasis_3 60 111 170
         }
         exit_code_error {
             base 167 77 57
-            background 250 238 230
-            emphasis_0 129 108 0
-            emphasis_1 250 238 230
-            emphasis_2 250 238 230
-            emphasis_3 250 238 230
+            background 250 237 230
+            emphasis_0 127 106 0
+            emphasis_1 250 237 230
+            emphasis_2 250 237 230
+            emphasis_3 250 237 230
         }
         multiplayer_user_colors {
             player_1 103 100 176
             player_2 60 111 170
-            player_3 0 123 118
-            player_4 129 108 0
-            player_5 34 123 80
+            player_3 0 120 138
+            player_4 127 106 0
+            player_5 17 124 86
             player_6 163 91 22
             player_7 167 77 57
             player_8 154 88 114
-            player_9 100 89 81
-            player_10 150 130 117
+            player_9 100 88 80
+            player_10 150 129 116
         }
     }
 }
