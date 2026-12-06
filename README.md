@@ -18,7 +18,9 @@ Each variant is named `shiki-<season>-<time>` (e.g. `shiki-aki-yuu`).
 - Color roles are the same in all 16 variants: purple = keywords, blue = functions, green = strings, orange = numbers and constants, teal = types, pink = decorators and specials, yellow = parameters, red = `self` and errors
 - Each season's signature color (spring = sakura, summer = ruri lapis, autumn = momiji maple, winter = kamenozoki pale blue) is used for the cursor, line numbers, mode indicator and selection
 
-Open `misc/preview.html` in a browser to compare all 16 variants.
+![All 16 Shiki variants](misc/preview.png)
+
+For an interactive version (hover to see color codes; today's variant is outlined), download `misc/preview.html` and open it in a browser.
 
 ---
 
@@ -102,6 +104,7 @@ Every color is generated from the design parameters in `misc/palette.py`:
 python3 misc/palette.py   # print contrast ratios and color differences (ΔE_OK)
 python3 misc/gen.py       # regenerate colors/, lua/shiki/palettes.lua and extras/
 python3 misc/preview.py   # regenerate misc/preview.html
+misc/screenshot.sh        # regenerate misc/preview.png (needs chromium and ImageMagick)
 (cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)
 ```
 

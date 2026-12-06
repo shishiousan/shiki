@@ -18,7 +18,9 @@
 - 色の役割は16種すべてで共通です：紫＝キーワード、青＝関数、緑＝文字列、橙＝数値・定数、青緑＝型、桃＝デコレータ・特殊、黄＝引数、赤＝self・エラー
 - 季節を象徴する色（春＝桜、夏＝瑠璃、秋＝紅葉、冬＝瓶覗）は、カーソル・行番号・モード表示・選択範囲に使っています
 
-`misc/preview.html` をブラウザで開くと16種を見比べられます。
+![Shiki の16種のバリエーション](misc/preview.png)
+
+カラーコードの表示や、いまの季節・時間帯の枠付きで見るには、`misc/preview.html` をダウンロードしてブラウザで開いてください。
 
 ---
 
@@ -102,6 +104,7 @@ code --install-extension extras/vscode/shiki-theme-0.1.0.vsix
 python3 misc/palette.py   # コントラスト比と色差 (ΔE_OK) の一覧を表示
 python3 misc/gen.py       # colors/, lua/shiki/palettes.lua, extras/ を生成し直す
 python3 misc/preview.py   # misc/preview.html を生成し直す
+misc/screenshot.sh        # misc/preview.png を生成し直す (chromium と ImageMagick が必要)
 (cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)
 ```
 
