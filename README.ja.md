@@ -96,6 +96,8 @@
 
 ![Shiki の16種のバリエーション](assets/preview.png)
 
+カラーコードの表示や、いまの季節・時間帯の枠付きで見るには、`assets/preview.html` をダウンロードしてブラウザで開いてください。
+
 ---
 
 ## Neovim
@@ -165,6 +167,28 @@ code --install-extension extras/vscode/shiki-theme-0.1.0.vsix
 
 `extras/shiki-now` は、現在の日時に対応するテーマ名を出力する小さなスクリプトです。kitty などを cron や launchd から切り替えるときに使えます（使用例はスクリプト内のコメントにあります）。
 
+---
+
+## 色を調整する（`assets/`）
+
+すべての色は `assets/palette.py` の設計パラメータから生成しています。
+
+- `TRADITIONAL`: 季節ごとのアクセントの元になる伝統色（名前、カラーコード、出典）。この色の OKLCH 色相を使います
+- `TINT_COLORS`、`TIME_COLORS`: 背景の色味と、時間帯の色温度（東雲色・茜色・冥色）の元になる伝統色
+- `SEASONS`: 季節ごとの彩度の倍率、背景の色味の強さ、象徴する色
+- `TIMES`: 時間帯ごとの背景の明度、彩度、色温度（色相を寄せる先）、ライト／ダーク
+- `ACCENT_MIN_CONTRAST`、`MIN_ACCENT_DELTA_E` など: 保証するコントラスト比と色の差。似すぎたアクセントは色相を離します。どれだけ動かしたかは `python3 assets/palette.py` で表示されます
+
+```sh
+python3 assets/palette.py   # コントラスト比と色差 (ΔE_OK) の一覧を表示
+python3 assets/gen.py       # colors/, lua/shiki/palettes.lua, extras/ を生成し直す
+python3 assets/preview.py   # assets/preview.html を生成し直す
+assets/screenshot.sh        # assets/preview.png を生成し直す (chromium と ImageMagick が必要)
+(cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)
+```
+
+`lua/shiki/init.lua`（ハイライトの定義）と `lua/lualine/themes/shiki.lua` は手で編集するファイルです。パラメータを変えて `gen.py` を実行すると、コントラスト比の条件を保ったまま、全エディタ・全ターミナル用のファイルが作り直されます。
+
 ## リポジトリの構成
 
 ```
@@ -173,5 +197,5 @@ lua/shiki/       Neovim プラグイン本体 (init.lua) とパレット (palett
 lua/lualine/     lualine 用テーマ
 doc/             :help shiki (英語: shiki.txt、日本語: shiki.jax)
 extras/          ターミナル・シェル・VS Code 用のテーマ (生成)
-assets/          プレビュー画像
+assets/          パレット設計と生成スクリプト、プレビュー
 ```

@@ -96,6 +96,8 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 ![All 16 Shiki variants](assets/preview.png)
 
+For an interactive version (hover to see color codes; today's variant is outlined), download `assets/preview.html` and open it in a browser.
+
 ---
 
 ## Neovim
@@ -165,6 +167,28 @@ After installing, choose "Shiki …" in "Preferences: Color Theme". To follow th
 
 `extras/shiki-now` is a small script that prints the variant name for the current date and time. Use it to switch kitty and other terminals from cron or launchd (examples are in the script's comments).
 
+---
+
+## Tuning the colors (`assets/`)
+
+Every color is generated from the design parameters in `assets/palette.py`:
+
+- `TRADITIONAL`: the traditional color behind each accent of each season (name, hex and source); accents use its OKLCH hue
+- `TINT_COLORS`, `TIME_COLORS`: traditional colors for each season's background tint and each time of day's color temperature (東雲色, 茜色, 冥色)
+- `SEASONS`: saturation multiplier, background tint strength and signature accent of each season
+- `TIMES`: each time of day's background lightness, saturation, color temperature (the hue it leans toward) and light/dark
+- `ACCENT_MIN_CONTRAST`, `MIN_ACCENT_DELTA_E` and friends: the contrast ratios and accent separation that are guaranteed. If two accents come out too similar, their hues are pushed apart; `python3 assets/palette.py` shows how far each one moved
+
+```sh
+python3 assets/palette.py   # print contrast ratios and color differences (ΔE_OK)
+python3 assets/gen.py       # regenerate colors/, lua/shiki/palettes.lua and extras/
+python3 assets/preview.py   # regenerate assets/preview.html
+assets/screenshot.sh        # regenerate assets/preview.png (needs chromium and ImageMagick)
+(cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)
+```
+
+`lua/shiki/init.lua` (the highlight definitions) and `lua/lualine/themes/shiki.lua` are edited by hand. Change the parameters and run `gen.py`, and the files for every editor and terminal are rebuilt while still meeting the contrast requirements.
+
 ## Repository layout
 
 ```
@@ -173,7 +197,7 @@ lua/shiki/       the Neovim plugin (init.lua) and palettes (palettes.lua, genera
 lua/lualine/     lualine theme
 doc/             :help shiki (English: shiki.txt, Japanese: shiki.jax)
 extras/          themes for terminals, shells and VS Code (generated)
-assets/          preview image
+assets/          palette design, generator scripts and preview
 ```
 
 ## License

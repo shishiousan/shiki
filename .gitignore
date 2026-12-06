@@ -4,4 +4,3 @@ __pycache__/
 .DS_Store
 extras/vscode/shiki-theme/node_modules/
 doc/tags-ja
-misc/
