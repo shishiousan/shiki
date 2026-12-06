@@ -2,6 +2,9 @@
 
 **English** | [日本語](README.ja.md)
 
+> [!NOTE]
+> Shiki is a personal hobby project, not a carefully engineered one. Much of it — the palette generator, the Neovim plugin, the terminal and editor themes, and this README — was made with a lot of help from [Claude](https://claude.ai), Anthropic's AI assistant. Expect rough edges; issues and suggestions are welcome.
+
 The season sets the **hue and saturation** (drawn from traditional Japanese colors); the time of day sets the **lightness and color temperature**.
 
 | Time of day | Hours | Appearance |
