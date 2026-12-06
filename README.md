@@ -49,7 +49,7 @@ This repository is itself a Neovim plugin (lazy.nvim example):
 - For lualine, use `options = { theme = "shiki" }`
 - Supports Treesitter, LSP (semantic tokens), diagnostics, gitsigns, telescope, nvim-tree, neo-tree, nvim-cmp, blink.cmp, which-key, indent-blankline, mini.statusline and vimtex
 - `:terminal` colors use the same palette
-- See `:help shiki` for details (the help file is in Japanese)
+- See `:help shiki` for details (Japanese: `:help shiki@ja`)
 
 ## VS Code (`extras/vscode/`)
 
@@ -113,7 +113,7 @@ python3 misc/preview.py   # regenerate misc/preview.html
 colors/          files loaded by :colorscheme (generated)
 lua/shiki/       the Neovim plugin (init.lua) and palettes (palettes.lua, generated)
 lua/lualine/     lualine theme
-doc/             :help shiki
+doc/             :help shiki (English: shiki.txt, Japanese: shiki.jax)
 extras/          themes for terminals, shells and VS Code (generated)
 misc/            palette design, generator scripts and preview
 ```

@@ -49,7 +49,7 @@
 - lualine は `options = { theme = "shiki" }` で使えます
 - Treesitter、LSP（semantic tokens）、診断、gitsigns、telescope、nvim-tree、neo-tree、nvim-cmp、blink.cmp、which-key、indent-blankline、mini.statusline、vimtex に対応しています
 - 端末内の色（`:terminal`）も同じパレットにそろえます
-- 詳しくは `:help shiki` を見てください
+- 詳しくは `:help shiki@ja` を見てください（`:set helplang=ja` にすると `:help shiki` で日本語版が開きます）
 
 ## VS Code（`extras/vscode/`）
 
@@ -113,7 +113,7 @@ python3 misc/preview.py   # misc/preview.html を生成し直す
 colors/          :colorscheme で読み込まれるファイル (生成)
 lua/shiki/       Neovim プラグイン本体 (init.lua) とパレット (palettes.lua, 生成)
 lua/lualine/     lualine 用テーマ
-doc/             :help shiki
+doc/             :help shiki (英語: shiki.txt、日本語: shiki.jax)
 extras/          ターミナル・シェル・VS Code 用のテーマ (生成)
 misc/            パレット設計と生成スクリプト、プレビュー
 ```

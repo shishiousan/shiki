@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .DS_Store
 extras/vscode/shiki-theme/node_modules/
+doc/tags-ja

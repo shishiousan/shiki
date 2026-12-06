@@ -1,40 +1,43 @@
-*shiki.txt*  四季 × 朝・昼・夕・夜 の16種カラースキーム
+*shiki.txt*  16 color schemes: four seasons × four times of day
 
 URL:      https://github.com/shishiousan/shiki
 License:  MIT
 
+日本語版: |shiki@ja| (or `:set helplang=ja`)
+
 ==============================================================================
 CONTENTS                                                      *shiki-contents*
 
-  1. はじめに .......................... |shiki-intro|
-  2. 使い方 ............................ |shiki-usage|
-  3. 設定 .............................. |shiki-config|
-  4. コマンド .......................... |shiki-commands|
+  1. Introduction ...................... |shiki-intro|
+  2. Usage ............................. |shiki-usage|
+  3. Configuration ..................... |shiki-config|
+  4. Commands .......................... |shiki-commands|
   5. Lua API ........................... |shiki-api|
   6. lualine ........................... |shiki-lualine|
-  7. extras ............................ |shiki-extras|
+  7. Extras ............................ |shiki-extras|
 
 ==============================================================================
-1. はじめに                                                      *shiki-intro*
+1. Introduction                                                  *shiki-intro*
 
-季節が色相と彩度（日本の伝統色）を、時間帯が明るさと色温度を決めます。
-朝・昼はライト、夕・夜はダークです。
+The season sets the hue and saturation (drawn from traditional Japanese
+colors); the time of day sets the lightness and color temperature. Morning
+and day variants are light; evening and night variants are dark.
 
-  季節   haru (3–5月)  natsu (6–8月)  aki (9–11月)  fuyu (12–2月)
-  時間帯 asa (5–10時)  hiru (10–16時) yuu (16–19時) yoru (19–5時)
+  Seasons  haru (Mar–May)  natsu (Jun–Aug)  aki (Sep–Nov)  fuyu (Dec–Feb)
+  Times    asa (5–10h)     hiru (10–16h)    yuu (16–19h)   yoru (19–5h)
 
-各バリエーションの名前は `shiki-<季節>-<時間帯>` です（例: `shiki-aki-yuu`）。
-true color が必要です（'termguicolors' は自動で有効になります）。
+Each variant is named `shiki-<season>-<time>` (e.g. `shiki-aki-yuu`).
+True color is required ('termguicolors' is enabled automatically).
 
 ==============================================================================
-2. 使い方                                                        *shiki-usage*
+2. Usage                                                         *shiki-usage*
 
                                                            *shiki-colorscheme*
 >vim
-    colorscheme shiki            " 日時に合わせて自動で選び、自動で切り替える
-    colorscheme shiki-aki-yuu    " 1つに固定する
+    colorscheme shiki            " pick by date and time, switch automatically
+    colorscheme shiki-aki-yuu    " pin one variant
 <
-lazy.nvim の例: >lua
+lazy.nvim example: >lua
     {
       "shishiousan/shiki",
       lazy = false,
@@ -46,10 +49,10 @@ lazy.nvim の例: >lua
     }
 <
 ==============================================================================
-3. 設定                                                         *shiki-config*
+3. Configuration                                                *shiki-config*
 
-`require("shiki").setup(opts)` を `:colorscheme` より前に呼びます。
-既定値: >lua
+Call `require("shiki").setup(opts)` before `:colorscheme`.
+Defaults: >lua
     require("shiki").setup({
       seasons = { haru = { 3, 4, 5 }, natsu = { 6, 7, 8 },
                   aki = { 9, 10, 11 }, fuyu = { 12, 1, 2 } },
@@ -62,50 +65,53 @@ lazy.nvim の例: >lua
     })
 <
                                                        *shiki-config-seasons*
-seasons         季節ごとの月のリスト。
+seasons         The list of months in each season.
 
                                                          *shiki-config-times*
-times           各時間帯の開始時刻（時）。yoru は翌朝の asa まで続きます。
+times           The hour at which each time of day starts. yoru lasts until
+                asa the next morning.
 
                                                    *shiki-config-auto_update*
-auto_update     `:colorscheme shiki` のとき、時間帯が変わったら自動で切り替えます。
+auto_update     With `:colorscheme shiki`, switch variants automatically when
+                the time of day changes.
 
                                                *shiki-config-update_interval*
-update_interval 自動切替を確認する間隔（分）。
+update_interval How often to check for a switch, in minutes.
 
                                                *shiki-config-italic_comments*
-italic_comments コメントを斜体にします。
+italic_comments Render comments in italics.
 
                                                    *shiki-config-transparent*
-transparent     背景を描かず、ターミナルの背景を使います。
+transparent     Don't draw a background; use the terminal's instead.
 
                                                      *shiki-config-overrides*
-overrides       パレット `p` を受け取り、上書きするハイライトの表を返す関数。 >lua
+overrides       A function that receives the palette `p` and returns a table
+                of highlight groups to override. >lua
                   overrides = function(p)
                     return { Comment = { fg = p.comment, italic = false } }
                   end
 <
 ==============================================================================
-4. コマンド                                                   *shiki-commands*
+4. Commands                                                   *shiki-commands*
 
                                                                       *:Shiki*
-:Shiki                  自動モードに戻します（`:colorscheme shiki` と同じ）。
-:Shiki {season} {time}  指定のバリエーションに固定します。補完が効きます。
+:Shiki                  Return to automatic mode (same as `:colorscheme shiki`).
+:Shiki {season} {time}  Pin the given variant. Arguments complete.
 
 ==============================================================================
 5. Lua API                                                         *shiki-api*
 
 require("shiki").current([{t}])                            *shiki.current()*
-    現在（または時刻 {t}）の季節と時間帯を返します。
+    Returns the season and time of day for now (or for time {t}).
 
 require("shiki").palette([{season}, {time}])               *shiki.palette()*
-    パレットの表を返します。省略時は現在の日時のものです。
-    キー: bg, bg_dim, bg_line, bg_alt, border, fg, fg_dim, comment, linenr,
+    Returns a palette table, for the current date and time if omitted.
+    Keys: bg, bg_dim, bg_line, bg_alt, border, fg, fg_dim, comment, linenr,
     sig, sel, search, diff_*, red, orange, yellow, green, cyan, blue, purple,
-    pink, ansi（16色）。
+    pink, ansi (16 colors).
 
 g:shiki_variant                                              *g:shiki_variant*
-    いま読み込まれているバリエーション（例: `"aki-yuu"`）。
+    The variant currently loaded (e.g. `"aki-yuu"`).
 
 ==============================================================================
 6. lualine                                                     *shiki-lualine*
@@ -114,10 +120,10 @@ g:shiki_variant                                              *g:shiki_variant*
     require("lualine").setup({ options = { theme = "shiki" } })
 <
 ==============================================================================
-7. extras                                                       *shiki-extras*
+7. Extras                                                       *shiki-extras*
 
-リポジトリの `extras/` に、ターミナル（WezTerm, kitty, Alacritty, Ghostty,
-Windows Terminal, iTerm2, Xresources）、シェルとツール（fish, fzf, tmux,
-Zellij）、VS Code 用のテーマがあります。詳しくは README.md を見てください。
+The repository's `extras/` directory has themes for terminals (WezTerm,
+kitty, Alacritty, Ghostty, Windows Terminal, iTerm2, Xresources), shells and
+tools (fish, fzf, tmux, Zellij) and VS Code. See README.md for setup.
 
  vim:tw=78:ts=8:ft=help:norl:
