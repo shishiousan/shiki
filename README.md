@@ -25,9 +25,11 @@ Each variant is named `shiki-<season>-<time>` (e.g. `shiki-aki-yuu`).
 <details>
 <summary>Traditional colors used, and how much each was adjusted</summary>
 
-Accents borrow only the **hue** of each traditional color; lightness and chroma are then set per time of day so every accent keeps 4.5:1 contrast. "Shift" is how far the hue was moved to keep the eight accents distinguishable (ΔE ≥ 5); ★ marks the season's signature color, which never moves. Day and Night show the resulting colors.
+Accents borrow only the **hue** of each traditional color; lightness and chroma are then set per time of day so every accent keeps 4.5:1 contrast. "Shift" is how far the hue was moved to keep the eight accents distinguishable (ΔE ≥ 5); ★ marks the season's signature color, which never moves. Day and Night show the resulting colors. In each wheel the angle is the hue (0° at the top, clockwise); the dotted ring holds the traditional colors (dashed arcs show hue shifts) and the inner bands are the morning, day, evening and night variants with their actual accent colors.
 
 **Spring (春)**
+
+<img src="assets/wheel-haru.svg" width="520" alt="Spring hue wheel">
 
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
@@ -42,6 +44,8 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 **Summer (夏)**
 
+<img src="assets/wheel-natsu.svg" width="520" alt="Summer hue wheel">
+
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
 | red | 紅色 Beni | `#C22047` | 15° | — | `#AF193E` | `#E48396` |
@@ -55,6 +59,8 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 **Autumn (秋)**
 
+<img src="assets/wheel-aki.svg" width="520" alt="Autumn hue wheel">
+
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
 | ★ red | 紅葉色 Momiji | `#E2421F` | 34° | — | `#A6331A` | `#DE8B83` |
@@ -67,6 +73,8 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 | pink | 萩色 Hagi | `#E24F93` | 355° | — | `#AB587A` | `#E8ADC8` |
 
 **Winter (冬)**
+
+<img src="assets/wheel-fuyu.svg" width="520" alt="Winter hue wheel">
 
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
@@ -181,7 +189,7 @@ Every color is generated from the design parameters in `assets/palette.py`:
 
 ```sh
 python3 assets/palette.py   # print contrast ratios and color differences (ΔE_OK)
-python3 assets/gen.py       # regenerate colors/, lua/shiki/palettes.lua and extras/
+python3 assets/gen.py       # regenerate colors/, lua/shiki/palettes.lua, extras/, the README tables and assets/wheel-*.svg
 python3 assets/preview.py   # regenerate assets/preview.html
 assets/screenshot.sh        # regenerate assets/preview.png (needs chromium and ImageMagick)
 (cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)

@@ -10,6 +10,8 @@ import os
 import pathlib
 import shutil
 
+import wheel
+
 from palette import (ACCENTS, SEASONS, TIME_COLORS, TIMES, TINT_COLORS, TRADITIONAL, all_palettes,
                      hex2oklch, hex2rgb, separated_hues)
 
@@ -446,7 +448,9 @@ README_TEXT = {
         intro='Accents borrow only the **hue** of each traditional color; lightness and chroma are then set per '
               'time of day so every accent keeps 4.5:1 contrast. "Shift" is how far the hue was moved to keep the '
               'eight accents distinguishable (ΔE ≥ 5); ★ marks the season\'s signature color, which never moves. '
-              'Day and Night show the resulting colors.',
+              'Day and Night show the resulting colors. In each wheel the angle is the hue (0° at the top, clockwise); '
+              'the dotted ring holds the traditional colors (dashed arcs show hue shifts) and the inner bands are '
+              'the morning, day, evening and night variants with their actual accent colors.',
         head='| Role | Traditional color | Hex | Hue | Shift | Day | Night |',
         bg_title='Background tint and time-of-day color temperature',
         bg_head='| Used for | Traditional color | Hex | Hue |',
@@ -459,7 +463,9 @@ README_TEXT = {
         summary='使用した伝統色と、実装時の調整量',
         intro='アクセントは伝統色の**色相だけ**を借り、明るさと鮮やかさは時間帯ごとに、どの色も背景とのコントラスト比 '
               '4.5:1 以上になるよう決めています。「ずらし量」は、8色の見分けがつくよう（ΔE 5 以上）色相を動かした量です。'
-              '★は季節を象徴する色で、動かしません。「昼」「夜」は実装後の色です。',
+              '★は季節を象徴する色で、動かしません。「昼」「夜」は実装後の色です。'
+              '相環の角度は色相（真上が 0°、時計回り）です。点線の輪が伝統色（点線の弧は色相をずらした量）、'
+              '内側の輪は外から朝・昼・夕・夜で、その時間帯の背景に実際の文字色を並べています。',
         head='| 役割 | 伝統色 | カラーコード | 色相 | ずらし量 | 昼 | 夜 |',
         bg_title='背景の色味と時間帯の色温度',
         bg_head='| 用途 | 伝統色 | カラーコード | 色相 |',
@@ -476,7 +482,9 @@ def readme_tables(lang):
     for s, S in SEASONS.items():
         hues, base = separated_hues(s), S['base_hues']
         day, night = PALS[f'{s}-hiru'], PALS[f'{s}-yoru']
-        out += [f'**{L["season"](S)}**', '', L['head'], '|' + '---|' * 7]
+        out += [f'**{L["season"](S)}**', '',
+                f'<img src="assets/wheel-{s}.svg" width="520" alt="{S["en"]} hue wheel">', '',
+                L['head'], '|' + '---|' * 7]
         for k in ACCENTS:
             romaji, name, hx, _ = TRADITIONAL[s][k]
             shift = ((hues[k] - base[k] + 180) % 360) - 180
@@ -529,4 +537,5 @@ def clean():
 if __name__ == '__main__':
     clean()
     gen_json(); gen_neovim(); gen_vscode(); gen_terminals(); gen_extras(); gen_readme()
+    wheel.main()
     print('generated ->', ROOT)

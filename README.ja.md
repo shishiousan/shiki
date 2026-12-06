@@ -25,9 +25,11 @@
 <details>
 <summary>使用した伝統色と、実装時の調整量</summary>
 
-アクセントは伝統色の**色相だけ**を借り、明るさと鮮やかさは時間帯ごとに、どの色も背景とのコントラスト比 4.5:1 以上になるよう決めています。「ずらし量」は、8色の見分けがつくよう（ΔE 5 以上）色相を動かした量です。★は季節を象徴する色で、動かしません。「昼」「夜」は実装後の色です。
+アクセントは伝統色の**色相だけ**を借り、明るさと鮮やかさは時間帯ごとに、どの色も背景とのコントラスト比 4.5:1 以上になるよう決めています。「ずらし量」は、8色の見分けがつくよう（ΔE 5 以上）色相を動かした量です。★は季節を象徴する色で、動かしません。「昼」「夜」は実装後の色です。相環の角度は色相（真上が 0°、時計回り）です。点線の輪が伝統色（点線の弧は色相をずらした量）、内側の輪は外から朝・昼・夕・夜で、その時間帯の背景に実際の文字色を並べています。
 
 **春 Spring**
+
+<img src="assets/wheel-haru.svg" width="520" alt="Spring hue wheel">
 
 | 役割 | 伝統色 | カラーコード | 色相 | ずらし量 | 昼 | 夜 |
 |---|---|---|---|---|---|---|
@@ -42,6 +44,8 @@
 
 **夏 Summer**
 
+<img src="assets/wheel-natsu.svg" width="520" alt="Summer hue wheel">
+
 | 役割 | 伝統色 | カラーコード | 色相 | ずらし量 | 昼 | 夜 |
 |---|---|---|---|---|---|---|
 | 赤 | 紅色 Beni | `#C22047` | 15° | — | `#AF193E` | `#E48396` |
@@ -55,6 +59,8 @@
 
 **秋 Autumn**
 
+<img src="assets/wheel-aki.svg" width="520" alt="Autumn hue wheel">
+
 | 役割 | 伝統色 | カラーコード | 色相 | ずらし量 | 昼 | 夜 |
 |---|---|---|---|---|---|---|
 | ★ 赤 | 紅葉色 Momiji | `#E2421F` | 34° | — | `#A6331A` | `#DE8B83` |
@@ -67,6 +73,8 @@
 | 桃 | 萩色 Hagi | `#E24F93` | 355° | — | `#AB587A` | `#E8ADC8` |
 
 **冬 Winter**
+
+<img src="assets/wheel-fuyu.svg" width="520" alt="Winter hue wheel">
 
 | 役割 | 伝統色 | カラーコード | 色相 | ずらし量 | 昼 | 夜 |
 |---|---|---|---|---|---|---|
@@ -181,7 +189,7 @@ code --install-extension extras/vscode/shiki-theme-0.1.0.vsix
 
 ```sh
 python3 assets/palette.py   # コントラスト比と色差 (ΔE_OK) の一覧を表示
-python3 assets/gen.py       # colors/, lua/shiki/palettes.lua, extras/ を生成し直す
+python3 assets/gen.py       # colors/, lua/shiki/palettes.lua, extras/, README の表, assets/wheel-*.svg を生成し直す
 python3 assets/preview.py   # assets/preview.html を生成し直す
 assets/screenshot.sh        # assets/preview.png を生成し直す (chromium と ImageMagick が必要)
 (cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)
