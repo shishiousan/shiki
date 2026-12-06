@@ -1,0 +1,123 @@
+// Shiki theme for Zellij: Shiki Natsu Asa (四季・夏・朝) — github.com/shishiousan/shiki
+// 使い方: ~/.config/zellij/themes/ に置き、config.kdl に theme "shiki-natsu-asa"
+
+themes {
+    shiki-natsu-asa {
+        text_unselected {
+            base 45 59 57
+            background 237 252 249
+            emphasis_0 165 91 0
+            emphasis_1 0 120 135
+            emphasis_2 0 126 85
+            emphasis_3 126 88 176
+        }
+        text_selected {
+            base 45 59 57
+            background 191 214 230
+            emphasis_0 165 91 0
+            emphasis_1 0 120 135
+            emphasis_2 0 126 85
+            emphasis_3 126 88 176
+        }
+        ribbon_selected {
+            base 230 244 241
+            background 61 110 183
+            emphasis_0 176 66 64
+            emphasis_1 165 91 0
+            emphasis_2 126 88 176
+            emphasis_3 61 110 183
+        }
+        ribbon_unselected {
+            base 79 94 91
+            background 205 223 220
+            emphasis_0 176 66 64
+            emphasis_1 45 59 57
+            emphasis_2 61 110 183
+            emphasis_3 126 88 176
+        }
+        table_title {
+            base 61 110 183
+            background 230 244 241
+            emphasis_0 165 91 0
+            emphasis_1 0 120 135
+            emphasis_2 0 126 85
+            emphasis_3 126 88 176
+        }
+        table_cell_selected {
+            base 45 59 57
+            background 191 214 230
+            emphasis_0 165 91 0
+            emphasis_1 0 120 135
+            emphasis_2 0 126 85
+            emphasis_3 126 88 176
+        }
+        table_cell_unselected {
+            base 45 59 57
+            background 237 252 249
+            emphasis_0 165 91 0
+            emphasis_1 0 120 135
+            emphasis_2 0 126 85
+            emphasis_3 126 88 176
+        }
+        list_selected {
+            base 45 59 57
+            background 191 214 230
+            emphasis_0 165 91 0
+            emphasis_1 0 120 135
+            emphasis_2 0 126 85
+            emphasis_3 126 88 176
+        }
+        list_unselected {
+            base 45 59 57
+            background 237 252 249
+            emphasis_0 165 91 0
+            emphasis_1 0 120 135
+            emphasis_2 0 126 85
+            emphasis_3 126 88 176
+        }
+        frame_selected {
+            base 61 110 183
+            background 230 244 241
+            emphasis_0 165 91 0
+            emphasis_1 0 120 135
+            emphasis_2 126 88 176
+            emphasis_3 230 244 241
+        }
+        frame_highlight {
+            base 165 91 0
+            background 230 244 241
+            emphasis_0 126 88 176
+            emphasis_1 165 91 0
+            emphasis_2 165 91 0
+            emphasis_3 165 91 0
+        }
+        exit_code_success {
+            base 0 126 85
+            background 230 244 241
+            emphasis_0 0 120 135
+            emphasis_1 230 244 241
+            emphasis_2 126 88 176
+            emphasis_3 61 110 183
+        }
+        exit_code_error {
+            base 176 66 64
+            background 230 244 241
+            emphasis_0 137 106 0
+            emphasis_1 230 244 241
+            emphasis_2 230 244 241
+            emphasis_3 230 244 241
+        }
+        multiplayer_user_colors {
+            player_1 126 88 176
+            player_2 61 110 183
+            player_3 0 120 135
+            player_4 137 106 0
+            player_5 0 126 85
+            player_6 165 91 0
+            player_7 176 66 64
+            player_8 155 87 131
+            player_9 79 94 91
+            player_10 113 140 135
+        }
+    }
+}

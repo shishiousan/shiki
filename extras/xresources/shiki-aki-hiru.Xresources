@@ -1,0 +1,22 @@
+! Shiki theme for Xresources: Shiki Aki Hiru (四季・秋・昼) — github.com/shishiousan/shiki
+
+*background: #FEF9F4
+*foreground: #261D17
+*cursorColor: #A63124
+
+*color0: #261D17
+*color1: #A63124
+*color2: #607200
+*color3: #886B00
+*color4: #006EAE
+*color5: #6B4DAC
+*color6: #007A70
+*color7: #D6CEC7
+*color8: #9A8A7C
+*color9: #960F05
+*color10: #506000
+*color11: #745A00
+*color12: #005C93
+*color13: #5C389E
+*color14: #00675E
+*color15: #FFFFFF

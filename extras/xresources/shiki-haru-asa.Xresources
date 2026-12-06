@@ -1,0 +1,22 @@
+! Shiki theme for Xresources: Shiki Haru Asa (四季・春・朝) — github.com/shishiousan/shiki
+
+*background: #FCECEA
+*foreground: #423433
+*cursorColor: #925C7B
+
+*color0: #423433
+*color1: #A25049
+*color2: #5A7535
+*color3: #7F6A16
+*color4: #3671A0
+*color5: #7860A2
+*color6: #007B71
+*color7: #D6C0BD
+*color8: #997F7D
+*color9: #923B35
+*color10: #48641C
+*color11: #6D5900
+*color12: #1B5F91
+*color13: #684D93
+*color14: #00685F
+*color15: #FFF6F5

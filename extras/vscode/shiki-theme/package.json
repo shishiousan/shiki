@@ -1,0 +1,102 @@
+{
+  "name": "shiki-theme",
+  "displayName": "Shiki 四季",
+  "description": "日本の伝統色をもとにした、四季 × 朝・昼・夕・夜の16種のカラーテーマ",
+  "version": "0.1.0",
+  "publisher": "shishiousan",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shishiousan/shiki"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Shiki Haru Asa (四季・春・朝)",
+        "uiTheme": "vs",
+        "path": "./themes/shiki-haru-asa.json"
+      },
+      {
+        "label": "Shiki Haru Hiru (四季・春・昼)",
+        "uiTheme": "vs",
+        "path": "./themes/shiki-haru-hiru.json"
+      },
+      {
+        "label": "Shiki Haru Yuu (四季・春・夕)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shiki-haru-yuu.json"
+      },
+      {
+        "label": "Shiki Haru Yoru (四季・春・夜)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shiki-haru-yoru.json"
+      },
+      {
+        "label": "Shiki Natsu Asa (四季・夏・朝)",
+        "uiTheme": "vs",
+        "path": "./themes/shiki-natsu-asa.json"
+      },
+      {
+        "label": "Shiki Natsu Hiru (四季・夏・昼)",
+        "uiTheme": "vs",
+        "path": "./themes/shiki-natsu-hiru.json"
+      },
+      {
+        "label": "Shiki Natsu Yuu (四季・夏・夕)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shiki-natsu-yuu.json"
+      },
+      {
+        "label": "Shiki Natsu Yoru (四季・夏・夜)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shiki-natsu-yoru.json"
+      },
+      {
+        "label": "Shiki Aki Asa (四季・秋・朝)",
+        "uiTheme": "vs",
+        "path": "./themes/shiki-aki-asa.json"
+      },
+      {
+        "label": "Shiki Aki Hiru (四季・秋・昼)",
+        "uiTheme": "vs",
+        "path": "./themes/shiki-aki-hiru.json"
+      },
+      {
+        "label": "Shiki Aki Yuu (四季・秋・夕)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shiki-aki-yuu.json"
+      },
+      {
+        "label": "Shiki Aki Yoru (四季・秋・夜)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shiki-aki-yoru.json"
+      },
+      {
+        "label": "Shiki Fuyu Asa (四季・冬・朝)",
+        "uiTheme": "vs",
+        "path": "./themes/shiki-fuyu-asa.json"
+      },
+      {
+        "label": "Shiki Fuyu Hiru (四季・冬・昼)",
+        "uiTheme": "vs",
+        "path": "./themes/shiki-fuyu-hiru.json"
+      },
+      {
+        "label": "Shiki Fuyu Yuu (四季・冬・夕)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shiki-fuyu-yuu.json"
+      },
+      {
+        "label": "Shiki Fuyu Yoru (四季・冬・夜)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shiki-fuyu-yoru.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+! Shiki theme for Xresources: Shiki Natsu Yoru (四季・夏・夜) — github.com/shishiousan/shiki
+
+*background: #0A141C
+*foreground: #CFD9E2
+*cursorColor: #84B0F0
+
+*color0: #16232E
+*color1: #E6848A
+*color2: #63C3A1
+*color3: #D9C876
+*color4: #84B0F0
+*color5: #B297E5
+*color6: #57C6DC
+*color7: #8A939C
+*color8: #616F7B
+*color9: #FF999F
+*color10: #72DBB6
+*color11: #F2DF85
+*color12: #A0C7FF
+*color13: #C9ACFF
+*color14: #64DEF6
+*color15: #CFD9E2

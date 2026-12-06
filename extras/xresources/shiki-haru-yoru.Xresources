@@ -1,0 +1,22 @@
+! Shiki theme for Xresources: Shiki Haru Yoru (四季・春・夜) — github.com/shishiousan/shiki
+
+*background: #160F1B
+*foreground: #DBD5DF
+*cursorColor: #E0B0CF
+
+*color0: #271D2D
+*color1: #D88D8E
+*color2: #97BA87
+*color3: #D0CA8D
+*color4: #84B3DE
+*color5: #AE9CD8
+*color6: #74C5BF
+*color7: #959099
+*color8: #726A79
+*color9: #F3A1A2
+*color10: #ABD199
+*color11: #E8E19E
+*color12: #96CAF9
+*color13: #C5B1F3
+*color14: #84DDD6
+*color15: #DBD5DF

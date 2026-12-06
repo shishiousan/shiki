@@ -1,0 +1,22 @@
+! Shiki theme for Xresources: Shiki Aki Yuu (四季・秋・夕) — github.com/shishiousan/shiki
+
+*background: #311E12
+*foreground: #EFD9CC
+*cursorColor: #EB8974
+
+*color0: #462C1C
+*color1: #EB8974
+*color2: #B2B864
+*color3: #EAC675
+*color4: #90B0F6
+*color5: #C196E2
+*color6: #68CEAC
+*color7: #B09C8F
+*color8: #91725F
+*color9: #FFA28D
+*color10: #C8CF72
+*color11: #FFDD93
+*color12: #ADC7FF
+*color13: #D9AAFE
+*color14: #77E7C1
+*color15: #EFD9CC
