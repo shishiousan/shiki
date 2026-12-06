@@ -1,0 +1,32 @@
+# Shiki Haru Asa (四季・春・朝)
+[colors.primary]
+background = "#FCECEA"
+foreground = "#423433"
+
+[colors.cursor]
+cursor = "#925C7B"
+text = "#FCECEA"
+
+[colors.selection]
+background = "#E5CBD1"
+text = "CellForeground"
+
+[colors.normal]
+black = "#423433"
+red = "#A25049"
+green = "#5A7535"
+yellow = "#7F6A16"
+blue = "#3671A0"
+magenta = "#7860A2"
+cyan = "#007B71"
+white = "#D6C0BD"
+
+[colors.bright]
+black = "#997F7D"
+red = "#923B35"
+green = "#48641C"
+yellow = "#6D5900"
+blue = "#1B5F91"
+magenta = "#684D93"
+cyan = "#00685F"
+white = "#FFF6F5"

@@ -1,0 +1,32 @@
+# Shiki Aki Yuu (四季・秋・夕)
+[colors.primary]
+background = "#311E12"
+foreground = "#EFD9CC"
+
+[colors.cursor]
+cursor = "#EB8974"
+text = "#311E12"
+
+[colors.selection]
+background = "#60392B"
+text = "CellForeground"
+
+[colors.normal]
+black = "#462C1C"
+red = "#EB8974"
+green = "#B2B864"
+yellow = "#EAC675"
+blue = "#90B0F6"
+magenta = "#C196E2"
+cyan = "#68CEAC"
+white = "#B09C8F"
+
+[colors.bright]
+black = "#91725F"
+red = "#FFA28D"
+green = "#C8CF72"
+yellow = "#FFDD93"
+blue = "#ADC7FF"
+magenta = "#D9AAFE"
+cyan = "#77E7C1"
+white = "#EFD9CC"

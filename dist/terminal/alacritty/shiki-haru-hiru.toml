@@ -1,0 +1,32 @@
+# Shiki Haru Hiru (四季・春・昼)
+[colors.primary]
+background = "#FFF8F9"
+foreground = "#271C1E"
+
+[colors.cursor]
+cursor = "#A05C84"
+text = "#FFF8F9"
+
+[colors.selection]
+background = "#EBD4DE"
+text = "CellForeground"
+
+[colors.normal]
+black = "#271C1E"
+red = "#A03934"
+green = "#55751D"
+yellow = "#846D00"
+blue = "#196EA9"
+magenta = "#6F4FA1"
+cyan = "#007A70"
+white = "#D7CCCE"
+
+[colors.bright]
+black = "#9E878B"
+red = "#901F1F"
+green = "#456300"
+yellow = "#705C00"
+blue = "#005C94"
+magenta = "#5F3B93"
+cyan = "#00675E"
+white = "#FFFFFF"

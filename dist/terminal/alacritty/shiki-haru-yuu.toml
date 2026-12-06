@@ -1,0 +1,32 @@
+# Shiki Haru Yuu (四季・春・夕)
+[colors.primary]
+background = "#331C19"
+foreground = "#F1D7D3"
+
+[colors.cursor]
+cursor = "#EFAFC8"
+text = "#331C19"
+
+[colors.selection]
+background = "#634144"
+text = "CellForeground"
+
+[colors.normal]
+black = "#492925"
+red = "#E58C7F"
+green = "#AABA73"
+yellow = "#E3C880"
+blue = "#94B0EF"
+magenta = "#C397D9"
+cyan = "#74CBAD"
+white = "#B29996"
+
+[colors.bright]
+black = "#956F6B"
+red = "#FFA193"
+green = "#C0D183"
+yellow = "#FCDF8F"
+blue = "#ADC7FF"
+magenta = "#DCABF4"
+cyan = "#84E3C2"
+white = "#F1D7D3"

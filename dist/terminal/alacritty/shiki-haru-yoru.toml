@@ -1,0 +1,32 @@
+# Shiki Haru Yoru (四季・春・夜)
+[colors.primary]
+background = "#160F1B"
+foreground = "#DBD5DF"
+
+[colors.cursor]
+cursor = "#E0B0CF"
+text = "#160F1B"
+
+[colors.selection]
+background = "#473647"
+text = "CellForeground"
+
+[colors.normal]
+black = "#271D2D"
+red = "#D88D8E"
+green = "#97BA87"
+yellow = "#D0CA8D"
+blue = "#84B3DE"
+magenta = "#AE9CD8"
+cyan = "#74C5BF"
+white = "#959099"
+
+[colors.bright]
+black = "#726A79"
+red = "#F3A1A2"
+green = "#ABD199"
+yellow = "#E8E19E"
+blue = "#96CAF9"
+magenta = "#C5B1F3"
+cyan = "#84DDD6"
+white = "#DBD5DF"

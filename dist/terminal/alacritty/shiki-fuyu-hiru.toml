@@ -1,0 +1,32 @@
+# Shiki Fuyu Hiru (四季・冬・昼)
+[colors.primary]
+background = "#F7FBFF"
+foreground = "#192028"
+
+[colors.cursor]
+cursor = "#00787D"
+text = "#F7FBFF"
+
+[colors.selection]
+background = "#C8DDE1"
+text = "CellForeground"
+
+[colors.normal]
+black = "#192028"
+red = "#A1363A"
+green = "#2B7B3D"
+yellow = "#806E00"
+blue = "#266CAC"
+magenta = "#784B9D"
+cyan = "#00787D"
+white = "#CAD0D6"
+
+[colors.bright]
+black = "#808E9E"
+red = "#911A26"
+green = "#016A27"
+yellow = "#6D5D00"
+blue = "#005A9D"
+magenta = "#68368E"
+cyan = "#006569"
+white = "#FFFFFF"

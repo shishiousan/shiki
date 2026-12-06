@@ -1,0 +1,32 @@
+# Shiki Natsu Yuu (四季・夏・夕)
+[colors.primary]
+background = "#311C1F"
+foreground = "#F1D6D9"
+
+[colors.cursor]
+cursor = "#9DA9FF"
+text = "#311C1F"
+
+[colors.selection]
+background = "#4E4057"
+text = "CellForeground"
+
+[colors.normal]
+black = "#462A2D"
+red = "#F58174"
+green = "#74C784"
+yellow = "#F1C363"
+blue = "#9DA9FF"
+magenta = "#CC8FE5"
+cyan = "#2ED1CB"
+white = "#B2989B"
+
+[colors.bright]
+black = "#946F72"
+red = "#FFA195"
+green = "#84E096"
+yellow = "#FFDC98"
+blue = "#B8C3FF"
+magenta = "#E4A4FF"
+cyan = "#38EAE3"
+white = "#F1D6D9"

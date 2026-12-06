@@ -1,0 +1,19 @@
+[colors]
+foreground = "#D1D8E2"
+background = "#0D131C"
+cursor_bg = "#70C4CC"
+cursor_fg = "#0D131C"
+cursor_border = "#70C4CC"
+selection_bg = "#263E48"
+selection_fg = "#D1D8E2"
+scrollbar_thumb = "#313A48"
+split = "#313A48"
+ansi = ["#1A222E", "#D98C92", "#84BE97", "#CCCC8D", "#87B2E1", "#B59AD5", "#70C4CC", "#8C929C"]
+brights = ["#646D7C", "#F59FA6", "#96D6AB", "#E3E39E", "#99C9FD", "#CCAFF0", "#7FDCE5", "#D1D8E2"]
+
+[colors.tab_bar]
+background = "#080D17"
+
+[metadata]
+name = "shiki-fuyu-yoru"
+origin_url = "shiki"

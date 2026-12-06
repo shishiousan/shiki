@@ -1,0 +1,19 @@
+[colors]
+foreground = "#EFD9CC"
+background = "#311E12"
+cursor_bg = "#EB8974"
+cursor_fg = "#311E12"
+cursor_border = "#EB8974"
+selection_bg = "#60392B"
+selection_fg = "#EFD9CC"
+scrollbar_thumb = "#624432"
+split = "#624432"
+ansi = ["#462C1C", "#EB8974", "#B2B864", "#EAC675", "#90B0F6", "#C196E2", "#68CEAC", "#B09C8F"]
+brights = ["#91725F", "#FFA28D", "#C8CF72", "#FFDD93", "#ADC7FF", "#D9AAFE", "#77E7C1", "#EFD9CC"]
+
+[colors.tab_bar]
+background = "#2B170A"
+
+[metadata]
+name = "shiki-aki-yuu"
+origin_url = "shiki"

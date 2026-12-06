@@ -1,0 +1,19 @@
+[colors]
+foreground = "#CFD9E2"
+background = "#0A141C"
+cursor_bg = "#84B0F0"
+cursor_fg = "#0A141C"
+cursor_border = "#84B0F0"
+selection_bg = "#283A50"
+selection_fg = "#CFD9E2"
+scrollbar_thumb = "#2C3B48"
+split = "#2C3B48"
+ansi = ["#16232E", "#E6848A", "#63C3A1", "#D9C876", "#84B0F0", "#B297E5", "#57C6DC", "#8A939C"]
+brights = ["#616F7B", "#FF999F", "#72DBB6", "#F2DF85", "#A0C7FF", "#C9ACFF", "#64DEF6", "#CFD9E2"]
+
+[colors.tab_bar]
+background = "#050E17"
+
+[metadata]
+name = "shiki-natsu-yoru"
+origin_url = "shiki"

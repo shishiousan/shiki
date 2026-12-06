@@ -1,0 +1,32 @@
+# Shiki Natsu Yoru (四季・夏・夜)
+[colors.primary]
+background = "#0A141C"
+foreground = "#CFD9E2"
+
+[colors.cursor]
+cursor = "#84B0F0"
+text = "#0A141C"
+
+[colors.selection]
+background = "#283A50"
+text = "CellForeground"
+
+[colors.normal]
+black = "#16232E"
+red = "#E6848A"
+green = "#63C3A1"
+yellow = "#D9C876"
+blue = "#84B0F0"
+magenta = "#B297E5"
+cyan = "#57C6DC"
+white = "#8A939C"
+
+[colors.bright]
+black = "#616F7B"
+red = "#FF999F"
+green = "#72DBB6"
+yellow = "#F2DF85"
+blue = "#A0C7FF"
+magenta = "#C9ACFF"
+cyan = "#64DEF6"
+white = "#CFD9E2"

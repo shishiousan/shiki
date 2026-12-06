@@ -1,0 +1,23 @@
+# Shiki Aki Asa (四季・秋・朝)
+palette = 0=#3F362D
+palette = 1=#A84C3E
+palette = 2=#647422
+palette = 3=#866900
+palette = 4=#2D72A7
+palette = 5=#745FAB
+palette = 6=#007B71
+palette = 7=#D1C3B5
+palette = 8=#948372
+palette = 9=#983629
+palette = 10=#536300
+palette = 11=#725900
+palette = 12=#086098
+palette = 13=#644C9C
+palette = 14=#00685F
+palette = 15=#FFF7EF
+background = #F8EEE5
+foreground = #3F362D
+cursor-color = #A84C3E
+cursor-text = #F8EEE5
+selection-background = #E9CABE
+selection-foreground = #3F362D

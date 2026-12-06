@@ -1,0 +1,32 @@
+# Shiki Aki Asa (四季・秋・朝)
+[colors.primary]
+background = "#F8EEE5"
+foreground = "#3F362D"
+
+[colors.cursor]
+cursor = "#A84C3E"
+text = "#F8EEE5"
+
+[colors.selection]
+background = "#E9CABE"
+text = "CellForeground"
+
+[colors.normal]
+black = "#3F362D"
+red = "#A84C3E"
+green = "#647422"
+yellow = "#866900"
+blue = "#2D72A7"
+magenta = "#745FAB"
+cyan = "#007B71"
+white = "#D1C3B5"
+
+[colors.bright]
+black = "#948372"
+red = "#983629"
+green = "#536300"
+yellow = "#725900"
+blue = "#086098"
+magenta = "#644C9C"
+cyan = "#00685F"
+white = "#FFF7EF"

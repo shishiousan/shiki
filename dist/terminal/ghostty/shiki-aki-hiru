@@ -1,0 +1,23 @@
+# Shiki Aki Hiru (四季・秋・昼)
+palette = 0=#261D17
+palette = 1=#A63124
+palette = 2=#607200
+palette = 3=#886B00
+palette = 4=#006EAE
+palette = 5=#6B4DAC
+palette = 6=#007A70
+palette = 7=#D6CEC7
+palette = 8=#9A8A7C
+palette = 9=#960F05
+palette = 10=#506000
+palette = 11=#745A00
+palette = 12=#005C93
+palette = 13=#5C389E
+palette = 14=#00675E
+palette = 15=#FFFFFF
+background = #FEF9F4
+foreground = #261D17
+cursor-color = #A63124
+cursor-text = #FEF9F4
+selection-background = #EFCEC4
+selection-foreground = #261D17

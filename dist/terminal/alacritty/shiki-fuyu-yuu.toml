@@ -1,0 +1,32 @@
+# Shiki Fuyu Yuu (四季・冬・夕)
+[colors.primary]
+background = "#2C1D29"
+foreground = "#EBD7E6"
+
+[colors.cursor]
+cursor = "#66CCBD"
+text = "#2C1D29"
+
+[colors.selection]
+background = "#42494F"
+text = "CellForeground"
+
+[colors.normal]
+black = "#3F2B3B"
+red = "#E68B82"
+green = "#94C081"
+yellow = "#E1C97E"
+blue = "#98AEF0"
+magenta = "#C994D4"
+cyan = "#66CCBD"
+white = "#AC99A7"
+
+[colors.bright]
+black = "#8C6F85"
+red = "#FFA097"
+green = "#A7D892"
+yellow = "#FAE08D"
+blue = "#B1C5FF"
+magenta = "#E2A8EE"
+cyan = "#74E5D4"
+white = "#EBD7E6"

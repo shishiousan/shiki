@@ -1,0 +1,23 @@
+# Shiki Fuyu Yoru (四季・冬・夜)
+palette = 0=#1A222E
+palette = 1=#D98C92
+palette = 2=#84BE97
+palette = 3=#CCCC8D
+palette = 4=#87B2E1
+palette = 5=#B59AD5
+palette = 6=#70C4CC
+palette = 7=#8C929C
+palette = 8=#646D7C
+palette = 9=#F59FA6
+palette = 10=#96D6AB
+palette = 11=#E3E39E
+palette = 12=#99C9FD
+palette = 13=#CCAFF0
+palette = 14=#7FDCE5
+palette = 15=#D1D8E2
+background = #0D131C
+foreground = #D1D8E2
+cursor-color = #70C4CC
+cursor-text = #0D131C
+selection-background = #263E48
+selection-foreground = #D1D8E2

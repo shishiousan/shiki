@@ -1,0 +1,19 @@
+[colors]
+foreground = "#271C1E"
+background = "#FFF8F9"
+cursor_bg = "#A05C84"
+cursor_fg = "#FFF8F9"
+cursor_border = "#A05C84"
+selection_bg = "#EBD4DE"
+selection_fg = "#271C1E"
+scrollbar_thumb = "#CDC3C4"
+split = "#CDC3C4"
+ansi = ["#271C1E", "#A03934", "#55751D", "#846D00", "#196EA9", "#6F4FA1", "#007A70", "#D7CCCE"]
+brights = ["#9E878B", "#901F1F", "#456300", "#705C00", "#005C94", "#5F3B93", "#00675E", "#FFFFFF"]
+
+[colors.tab_bar]
+background = "#FFFFFF"
+
+[metadata]
+name = "shiki-haru-hiru"
+origin_url = "shiki"

@@ -1,0 +1,23 @@
+# Shiki Aki Yuu (四季・秋・夕)
+palette = 0=#462C1C
+palette = 1=#EB8974
+palette = 2=#B2B864
+palette = 3=#EAC675
+palette = 4=#90B0F6
+palette = 5=#C196E2
+palette = 6=#68CEAC
+palette = 7=#B09C8F
+palette = 8=#91725F
+palette = 9=#FFA28D
+palette = 10=#C8CF72
+palette = 11=#FFDD93
+palette = 12=#ADC7FF
+palette = 13=#D9AAFE
+palette = 14=#77E7C1
+palette = 15=#EFD9CC
+background = #311E12
+foreground = #EFD9CC
+cursor-color = #EB8974
+cursor-text = #311E12
+selection-background = #60392B
+selection-foreground = #EFD9CC

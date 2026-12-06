@@ -1,0 +1,32 @@
+# Shiki Fuyu Asa (四季・冬・朝)
+[colors.primary]
+background = "#E6F3F5"
+foreground = "#2C3B3D"
+
+[colors.cursor]
+cursor = "#00797F"
+text = "#E6F3F5"
+
+[colors.selection]
+background = "#BBD7DA"
+text = "CellForeground"
+
+[colors.normal]
+black = "#2C3B3D"
+red = "#A34E4D"
+green = "#3E7A49"
+yellow = "#7D6D15"
+blue = "#3D71A4"
+magenta = "#805D9E"
+cyan = "#00797F"
+white = "#B7CACD"
+
+[colors.bright]
+black = "#708B90"
+red = "#93393A"
+green = "#266935"
+yellow = "#6B5C00"
+blue = "#255F95"
+magenta = "#704A8F"
+cyan = "#00666B"
+white = "#EDFCFE"

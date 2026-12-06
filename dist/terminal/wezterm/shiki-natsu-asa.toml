@@ -1,0 +1,19 @@
+[colors]
+foreground = "#2D3B39"
+background = "#E6F4F1"
+cursor_bg = "#3D6EB7"
+cursor_fg = "#E6F4F1"
+cursor_border = "#3D6EB7"
+selection_bg = "#BFD6E6"
+selection_fg = "#2D3B39"
+scrollbar_thumb = "#AEC1BD"
+split = "#AEC1BD"
+ansi = ["#2D3B39", "#B04240", "#007E55", "#896A00", "#3D6EB7", "#7E58B0", "#007887", "#B6CBC7"]
+brights = ["#718C87", "#A0282B", "#006A47", "#745A00", "#265BA9", "#6E44A2", "#006572", "#EDFCF9"]
+
+[colors.tab_bar]
+background = "#EDFCF9"
+
+[metadata]
+name = "shiki-natsu-asa"
+origin_url = "shiki"

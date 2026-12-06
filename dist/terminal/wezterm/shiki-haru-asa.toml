@@ -1,0 +1,19 @@
+[colors]
+foreground = "#423433"
+background = "#FCECEA"
+cursor_bg = "#925C7B"
+cursor_fg = "#FCECEA"
+cursor_border = "#925C7B"
+selection_bg = "#E5CBD1"
+selection_fg = "#423433"
+scrollbar_thumb = "#CCB6B4"
+split = "#CCB6B4"
+ansi = ["#423433", "#A25049", "#5A7535", "#7F6A16", "#3671A0", "#7860A2", "#007B71", "#D6C0BD"]
+brights = ["#997F7D", "#923B35", "#48641C", "#6D5900", "#1B5F91", "#684D93", "#00685F", "#FFF6F5"]
+
+[colors.tab_bar]
+background = "#FFF6F5"
+
+[metadata]
+name = "shiki-haru-asa"
+origin_url = "shiki"

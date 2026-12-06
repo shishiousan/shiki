@@ -1,0 +1,23 @@
+# Shiki Fuyu Yuu (四季・冬・夕)
+palette = 0=#3F2B3B
+palette = 1=#E68B82
+palette = 2=#94C081
+palette = 3=#E1C97E
+palette = 4=#98AEF0
+palette = 5=#C994D4
+palette = 6=#66CCBD
+palette = 7=#AC99A7
+palette = 8=#8C6F85
+palette = 9=#FFA097
+palette = 10=#A7D892
+palette = 11=#FAE08D
+palette = 12=#B1C5FF
+palette = 13=#E2A8EE
+palette = 14=#74E5D4
+palette = 15=#EBD7E6
+background = #2C1D29
+foreground = #EBD7E6
+cursor-color = #66CCBD
+cursor-text = #2C1D29
+selection-background = #42494F
+selection-foreground = #EBD7E6

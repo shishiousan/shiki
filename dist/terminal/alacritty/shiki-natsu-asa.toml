@@ -1,0 +1,32 @@
+# Shiki Natsu Asa (四季・夏・朝)
+[colors.primary]
+background = "#E6F4F1"
+foreground = "#2D3B39"
+
+[colors.cursor]
+cursor = "#3D6EB7"
+text = "#E6F4F1"
+
+[colors.selection]
+background = "#BFD6E6"
+text = "CellForeground"
+
+[colors.normal]
+black = "#2D3B39"
+red = "#B04240"
+green = "#007E55"
+yellow = "#896A00"
+blue = "#3D6EB7"
+magenta = "#7E58B0"
+cyan = "#007887"
+white = "#B6CBC7"
+
+[colors.bright]
+black = "#718C87"
+red = "#A0282B"
+green = "#006A47"
+yellow = "#745A00"
+blue = "#265BA9"
+magenta = "#6E44A2"
+cyan = "#006572"
+white = "#EDFCF9"

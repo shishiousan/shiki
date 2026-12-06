@@ -1,0 +1,23 @@
+# Shiki Fuyu Hiru (四季・冬・昼)
+palette = 0=#192028
+palette = 1=#A1363A
+palette = 2=#2B7B3D
+palette = 3=#806E00
+palette = 4=#266CAC
+palette = 5=#784B9D
+palette = 6=#00787D
+palette = 7=#CAD0D6
+palette = 8=#808E9E
+palette = 9=#911A26
+palette = 10=#016A27
+palette = 11=#6D5D00
+palette = 12=#005A9D
+palette = 13=#68368E
+palette = 14=#006569
+palette = 15=#FFFFFF
+background = #F7FBFF
+foreground = #192028
+cursor-color = #00787D
+cursor-text = #F7FBFF
+selection-background = #C8DDE1
+selection-foreground = #192028

@@ -1,0 +1,32 @@
+# Shiki Natsu Hiru (四季・夏・昼)
+[colors.primary]
+background = "#F5FCFD"
+foreground = "#152225"
+
+[colors.cursor]
+cursor = "#2566C1"
+text = "#F5FCFD"
+
+[colors.selection]
+background = "#C7DBF2"
+text = "CellForeground"
+
+[colors.normal]
+black = "#152225"
+red = "#B01C28"
+green = "#007D54"
+yellow = "#896A00"
+blue = "#2566C1"
+magenta = "#7743B2"
+cyan = "#007785"
+white = "#C7D1D4"
+
+[colors.bright]
+black = "#799298"
+red = "#990019"
+green = "#006946"
+yellow = "#745A00"
+blue = "#0052B4"
+magenta = "#682AA4"
+cyan = "#006470"
+white = "#FFFFFF"

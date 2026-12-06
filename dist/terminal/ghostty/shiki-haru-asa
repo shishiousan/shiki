@@ -1,0 +1,23 @@
+# Shiki Haru Asa (四季・春・朝)
+palette = 0=#423433
+palette = 1=#A25049
+palette = 2=#5A7535
+palette = 3=#7F6A16
+palette = 4=#3671A0
+palette = 5=#7860A2
+palette = 6=#007B71
+palette = 7=#D6C0BD
+palette = 8=#997F7D
+palette = 9=#923B35
+palette = 10=#48641C
+palette = 11=#6D5900
+palette = 12=#1B5F91
+palette = 13=#684D93
+palette = 14=#00685F
+palette = 15=#FFF6F5
+background = #FCECEA
+foreground = #423433
+cursor-color = #925C7B
+cursor-text = #FCECEA
+selection-background = #E5CBD1
+selection-foreground = #423433

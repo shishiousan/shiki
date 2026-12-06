@@ -1,0 +1,23 @@
+# Shiki Natsu Asa (四季・夏・朝)
+palette = 0=#2D3B39
+palette = 1=#B04240
+palette = 2=#007E55
+palette = 3=#896A00
+palette = 4=#3D6EB7
+palette = 5=#7E58B0
+palette = 6=#007887
+palette = 7=#B6CBC7
+palette = 8=#718C87
+palette = 9=#A0282B
+palette = 10=#006A47
+palette = 11=#745A00
+palette = 12=#265BA9
+palette = 13=#6E44A2
+palette = 14=#006572
+palette = 15=#EDFCF9
+background = #E6F4F1
+foreground = #2D3B39
+cursor-color = #3D6EB7
+cursor-text = #E6F4F1
+selection-background = #BFD6E6
+selection-foreground = #2D3B39

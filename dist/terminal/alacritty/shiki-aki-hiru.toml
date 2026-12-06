@@ -1,0 +1,32 @@
+# Shiki Aki Hiru (四季・秋・昼)
+[colors.primary]
+background = "#FEF9F4"
+foreground = "#261D17"
+
+[colors.cursor]
+cursor = "#A63124"
+text = "#FEF9F4"
+
+[colors.selection]
+background = "#EFCEC4"
+text = "CellForeground"
+
+[colors.normal]
+black = "#261D17"
+red = "#A63124"
+green = "#607200"
+yellow = "#886B00"
+blue = "#006EAE"
+magenta = "#6B4DAC"
+cyan = "#007A70"
+white = "#D6CEC7"
+
+[colors.bright]
+black = "#9A8A7C"
+red = "#960F05"
+green = "#506000"
+yellow = "#745A00"
+blue = "#005C93"
+magenta = "#5C389E"
+cyan = "#00675E"
+white = "#FFFFFF"

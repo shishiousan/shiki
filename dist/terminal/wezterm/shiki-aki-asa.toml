@@ -1,0 +1,19 @@
+[colors]
+foreground = "#3F362D"
+background = "#F8EEE5"
+cursor_bg = "#A84C3E"
+cursor_fg = "#F8EEE5"
+cursor_border = "#A84C3E"
+selection_bg = "#E9CABE"
+selection_fg = "#3F362D"
+scrollbar_thumb = "#C7BAAD"
+split = "#C7BAAD"
+ansi = ["#3F362D", "#A84C3E", "#647422", "#866900", "#2D72A7", "#745FAB", "#007B71", "#D1C3B5"]
+brights = ["#948372", "#983629", "#536300", "#725900", "#086098", "#644C9C", "#00685F", "#FFF7EF"]
+
+[colors.tab_bar]
+background = "#FFF7EF"
+
+[metadata]
+name = "shiki-aki-asa"
+origin_url = "shiki"

@@ -1,0 +1,32 @@
+# Shiki Aki Yoru (四季・秋・夜)
+[colors.primary]
+background = "#1A0F17"
+foreground = "#DFD4DB"
+
+[colors.cursor]
+cursor = "#DE8A87"
+text = "#1A0F17"
+
+[colors.selection]
+background = "#4A2E34"
+text = "CellForeground"
+
+[colors.normal]
+black = "#2B1C27"
+red = "#DE8A87"
+green = "#9DB97B"
+yellow = "#D4C984"
+blue = "#7DB4E4"
+magenta = "#AA9CE0"
+cyan = "#69C7C0"
+white = "#9A8F96"
+
+[colors.bright]
+black = "#786973"
+red = "#FA9D9A"
+green = "#B1D08C"
+yellow = "#ECE094"
+blue = "#8FCBFF"
+magenta = "#C0B1FC"
+cyan = "#78DFD8"
+white = "#DFD4DB"

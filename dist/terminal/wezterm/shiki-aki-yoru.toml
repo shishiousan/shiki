@@ -1,0 +1,19 @@
+[colors]
+foreground = "#DFD4DB"
+background = "#1A0F17"
+cursor_bg = "#DE8A87"
+cursor_fg = "#1A0F17"
+cursor_border = "#DE8A87"
+selection_bg = "#4A2E34"
+selection_fg = "#DFD4DB"
+scrollbar_thumb = "#453340"
+split = "#453340"
+ansi = ["#2B1C27", "#DE8A87", "#9DB97B", "#D4C984", "#7DB4E4", "#AA9CE0", "#69C7C0", "#9A8F96"]
+brights = ["#786973", "#FA9D9A", "#B1D08C", "#ECE094", "#8FCBFF", "#C0B1FC", "#78DFD8", "#DFD4DB"]
+
+[colors.tab_bar]
+background = "#140911"
+
+[metadata]
+name = "shiki-aki-yoru"
+origin_url = "shiki"

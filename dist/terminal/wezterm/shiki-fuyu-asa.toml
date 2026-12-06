@@ -1,0 +1,19 @@
+[colors]
+foreground = "#2C3B3D"
+background = "#E6F3F5"
+cursor_bg = "#00797F"
+cursor_fg = "#E6F3F5"
+cursor_border = "#00797F"
+selection_bg = "#BBD7DA"
+selection_fg = "#2C3B3D"
+scrollbar_thumb = "#AEC0C3"
+split = "#AEC0C3"
+ansi = ["#2C3B3D", "#A34E4D", "#3E7A49", "#7D6D15", "#3D71A4", "#805D9E", "#00797F", "#B7CACD"]
+brights = ["#708B90", "#93393A", "#266935", "#6B5C00", "#255F95", "#704A8F", "#00666B", "#EDFCFE"]
+
+[colors.tab_bar]
+background = "#EDFCFE"
+
+[metadata]
+name = "shiki-fuyu-asa"
+origin_url = "shiki"

@@ -1,0 +1,23 @@
+# Shiki Natsu Yoru (四季・夏・夜)
+palette = 0=#16232E
+palette = 1=#E6848A
+palette = 2=#63C3A1
+palette = 3=#D9C876
+palette = 4=#84B0F0
+palette = 5=#B297E5
+palette = 6=#57C6DC
+palette = 7=#8A939C
+palette = 8=#616F7B
+palette = 9=#FF999F
+palette = 10=#72DBB6
+palette = 11=#F2DF85
+palette = 12=#A0C7FF
+palette = 13=#C9ACFF
+palette = 14=#64DEF6
+palette = 15=#CFD9E2
+background = #0A141C
+foreground = #CFD9E2
+cursor-color = #84B0F0
+cursor-text = #0A141C
+selection-background = #283A50
+selection-foreground = #CFD9E2

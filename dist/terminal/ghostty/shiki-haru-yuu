@@ -1,0 +1,23 @@
+# Shiki Haru Yuu (四季・春・夕)
+palette = 0=#492925
+palette = 1=#E58C7F
+palette = 2=#AABA73
+palette = 3=#E3C880
+palette = 4=#94B0EF
+palette = 5=#C397D9
+palette = 6=#74CBAD
+palette = 7=#B29996
+palette = 8=#956F6B
+palette = 9=#FFA193
+palette = 10=#C0D183
+palette = 11=#FCDF8F
+palette = 12=#ADC7FF
+palette = 13=#DCABF4
+palette = 14=#84E3C2
+palette = 15=#F1D7D3
+background = #331C19
+foreground = #F1D7D3
+cursor-color = #EFAFC8
+cursor-text = #331C19
+selection-background = #634144
+selection-foreground = #F1D7D3

@@ -1,0 +1,23 @@
+# Shiki Haru Hiru (四季・春・昼)
+palette = 0=#271C1E
+palette = 1=#A03934
+palette = 2=#55751D
+palette = 3=#846D00
+palette = 4=#196EA9
+palette = 5=#6F4FA1
+palette = 6=#007A70
+palette = 7=#D7CCCE
+palette = 8=#9E878B
+palette = 9=#901F1F
+palette = 10=#456300
+palette = 11=#705C00
+palette = 12=#005C94
+palette = 13=#5F3B93
+palette = 14=#00675E
+palette = 15=#FFFFFF
+background = #FFF8F9
+foreground = #271C1E
+cursor-color = #A05C84
+cursor-text = #FFF8F9
+selection-background = #EBD4DE
+selection-foreground = #271C1E

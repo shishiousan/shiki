@@ -1,0 +1,23 @@
+# Shiki Fuyu Asa (四季・冬・朝)
+palette = 0=#2C3B3D
+palette = 1=#A34E4D
+palette = 2=#3E7A49
+palette = 3=#7D6D15
+palette = 4=#3D71A4
+palette = 5=#805D9E
+palette = 6=#00797F
+palette = 7=#B7CACD
+palette = 8=#708B90
+palette = 9=#93393A
+palette = 10=#266935
+palette = 11=#6B5C00
+palette = 12=#255F95
+palette = 13=#704A8F
+palette = 14=#00666B
+palette = 15=#EDFCFE
+background = #E6F3F5
+foreground = #2C3B3D
+cursor-color = #00797F
+cursor-text = #E6F3F5
+selection-background = #BBD7DA
+selection-foreground = #2C3B3D

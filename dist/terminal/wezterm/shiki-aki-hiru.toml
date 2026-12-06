@@ -1,0 +1,19 @@
+[colors]
+foreground = "#261D17"
+background = "#FEF9F4"
+cursor_bg = "#A63124"
+cursor_fg = "#FEF9F4"
+cursor_border = "#A63124"
+selection_bg = "#EFCEC4"
+selection_fg = "#261D17"
+scrollbar_thumb = "#CCC4BE"
+split = "#CCC4BE"
+ansi = ["#261D17", "#A63124", "#607200", "#886B00", "#006EAE", "#6B4DAC", "#007A70", "#D6CEC7"]
+brights = ["#9A8A7C", "#960F05", "#506000", "#745A00", "#005C93", "#5C389E", "#00675E", "#FFFFFF"]
+
+[colors.tab_bar]
+background = "#FFFFFF"
+
+[metadata]
+name = "shiki-aki-hiru"
+origin_url = "shiki"
