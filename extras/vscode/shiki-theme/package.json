@@ -1,7 +1,7 @@
 {
   "name": "shiki-theme",
   "displayName": "Shiki 四季",
-  "description": "日本の伝統色をもとにした、四季 × 朝・昼・夕・夜の16種のカラーテーマ",
+  "description": "16 color themes, four seasons × four times of day, based on traditional Japanese colors",
   "version": "0.1.0",
   "publisher": "shishiousan",
   "license": "MIT",

@@ -1,4 +1,4 @@
--- lualine 用テーマ: require('lualine').setup({ options = { theme = 'shiki' } })
+-- lualine theme: require('lualine').setup({ options = { theme = 'shiki' } })
 local p = require("shiki").palette(unpack(vim.split(vim.g.shiki_variant or "", "-", { trimempty = true })))
 local function mode(c)
   return {

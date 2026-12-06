@@ -1,5 +1,5 @@
-# Shiki theme for the Fish shell: Shiki Haru Hiru (四季・春・昼) — github.com/shishiousan/shiki
-# 使い方: source このファイル (config.fish)
+# Shiki theme for the Fish shell: Shiki Haru Hiru — github.com/shishiousan/shiki
+# Usage: source this file from config.fish
 
 set -g fish_color_normal 271C1E
 set -g fish_color_command 196EA9

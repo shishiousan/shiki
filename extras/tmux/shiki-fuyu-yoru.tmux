@@ -1,5 +1,5 @@
-# Shiki theme for tmux: Shiki Fuyu Yoru (四季・冬・夜) — github.com/shishiousan/shiki
-# 使い方: tmux.conf に source-file ~/path/to/このファイル
+# Shiki theme for tmux: Shiki Fuyu Yoru — github.com/shishiousan/shiki
+# Usage: add source-file ~/path/to/this/file to tmux.conf
 
 set -g status-style "bg=#080D17,fg=#8C929C"
 set -g message-style "bg=#1A222E,fg=#D1D8E2"

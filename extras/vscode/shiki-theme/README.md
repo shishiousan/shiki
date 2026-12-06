@@ -1,3 +1,5 @@
 # Shiki 四季
 
-四季 × 朝・昼・夕・夜の16種のカラーテーマ。
+16 color themes: four seasons × four times of day, based on traditional Japanese colors.
+
+https://github.com/shishiousan/shiki

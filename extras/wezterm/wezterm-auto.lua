@@ -1,5 +1,5 @@
--- WezTerm: 日時に合わせて Shiki のバリエーションを自動で切り替える
--- shiki-*.toml を ~/.config/wezterm/colors/ に置き、wezterm.lua に以下を追加する。
+-- WezTerm: switch the Shiki variant automatically by date and time.
+-- Put shiki-*.toml in ~/.config/wezterm/colors/ and add the following to wezterm.lua.
 local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 
@@ -14,7 +14,7 @@ end
 
 config.color_scheme = shiki_now()
 
--- 時間帯の変わり目に追従させる (ステータス更新は既定で1秒ごと)
+-- Follow changes in the time of day (the status updates every second by default)
 wezterm.on("update-status", function(window, _)
   local want = shiki_now()
   local o = window:get_config_overrides() or {}

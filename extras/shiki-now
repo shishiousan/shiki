@@ -1,7 +1,7 @@
 #!/bin/sh
-# 現在の日時に対応する Shiki のバリエーション名を出力する (例: shiki-fuyu-asa)
-# 月: 3-5 haru / 6-8 natsu / 9-11 aki / 12-2 fuyu
-# 時: 5- asa / 10- hiru / 16- yuu / 19- yoru
+# Print the Shiki variant name for the current date and time (e.g. shiki-fuyu-asa)
+# Months: 3-5 haru / 6-8 natsu / 9-11 aki / 12-2 fuyu
+# Hours:  5- asa / 10- hiru / 16- yuu / 19- yoru
 m=$(date +%-m); h=$(date +%-H)
 case $m in 3|4|5) s=haru;; 6|7|8) s=natsu;; 9|10|11) s=aki;; *) s=fuyu;; esac
 if   [ "$h" -ge 19 ] || [ "$h" -lt 5 ]; then t=yoru
@@ -10,7 +10,7 @@ elif [ "$h" -ge 10 ]; then t=hiru
 else t=asa; fi
 echo "shiki-$s-$t"
 
-# 使用例:
+# Examples:
 #   kitty:  kitty @ set-colors --all --configured ~/.config/kitty/themes/$(shiki-now).conf
-#           (kitty.conf に allow_remote_control yes が必要。cron や launchd で定期実行)
-#   Ghostty: ~/.config/ghostty/config の theme 行を書き換えて設定を再読込
+#           (needs allow_remote_control yes in kitty.conf; run periodically from cron or launchd)
+#   Ghostty: rewrite the theme line in ~/.config/ghostty/config and reload the config

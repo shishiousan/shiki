@@ -1,5 +1,5 @@
-# Shiki theme for the Fish shell: Shiki Aki Yoru (四季・秋・夜) — github.com/shishiousan/shiki
-# 使い方: source このファイル (config.fish)
+# Shiki theme for the Fish shell: Shiki Aki Yoru — github.com/shishiousan/shiki
+# Usage: source this file from config.fish
 
 set -g fish_color_normal DFD4DB
 set -g fish_color_command 7DB4E4

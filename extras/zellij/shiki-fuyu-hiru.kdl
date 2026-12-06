@@ -1,5 +1,5 @@
-// Shiki theme for Zellij: Shiki Fuyu Hiru (四季・冬・昼) — github.com/shishiousan/shiki
-// 使い方: ~/.config/zellij/themes/ に置き、config.kdl に theme "shiki-fuyu-hiru"
+// Shiki theme for Zellij: Shiki Fuyu Hiru — github.com/shishiousan/shiki
+// Usage: put this file in ~/.config/zellij/themes/ and set theme "shiki-fuyu-hiru" in config.kdl
 
 themes {
     shiki-fuyu-hiru {

@@ -1,5 +1,5 @@
-# Shiki theme for fzf: Shiki Aki Asa (四季・秋・朝) — github.com/shishiousan/shiki
-# 使い方: source このファイル (.bashrc / .zshrc)
+# Shiki theme for fzf: Shiki Aki Asa — github.com/shishiousan/shiki
+# Usage: source this file from .bashrc / .zshrc
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color bg:#F8EEE5 \

@@ -1,5 +1,5 @@
-// Shiki theme for Zellij: Shiki Aki Yoru (四季・秋・夜) — github.com/shishiousan/shiki
-// 使い方: ~/.config/zellij/themes/ に置き、config.kdl に theme "shiki-aki-yoru"
+// Shiki theme for Zellij: Shiki Aki Yoru — github.com/shishiousan/shiki
+// Usage: put this file in ~/.config/zellij/themes/ and set theme "shiki-aki-yoru" in config.kdl
 
 themes {
     shiki-aki-yoru {

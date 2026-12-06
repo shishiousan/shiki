@@ -1,5 +1,5 @@
-# Shiki theme for fzf: Shiki Fuyu Hiru (四季・冬・昼) — github.com/shishiousan/shiki
-# 使い方: source このファイル (.bashrc / .zshrc)
+# Shiki theme for fzf: Shiki Fuyu Hiru — github.com/shishiousan/shiki
+# Usage: source this file from .bashrc / .zshrc
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --color bg:#F7FBFF \

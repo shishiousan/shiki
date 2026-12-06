@@ -1,5 +1,5 @@
-// Shiki theme for Zellij: Shiki Natsu Asa (四季・夏・朝) — github.com/shishiousan/shiki
-// 使い方: ~/.config/zellij/themes/ に置き、config.kdl に theme "shiki-natsu-asa"
+// Shiki theme for Zellij: Shiki Natsu Asa — github.com/shishiousan/shiki
+// Usage: put this file in ~/.config/zellij/themes/ and set theme "shiki-natsu-asa" in config.kdl
 
 themes {
     shiki-natsu-asa {

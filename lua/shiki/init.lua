@@ -1,18 +1,18 @@
--- shiki.nvim — 四季 × 朝・昼・夕・夜 の16種カラースキーム
+-- shiki — 16 color schemes: four seasons × four times of day
 local M = {}
 
 local SEASONS = { "haru", "natsu", "aki", "fuyu" }
 local TIMES = { "asa", "hiru", "yuu", "yoru" }
 
 M.config = {
-  -- 月 -> 季節
+  -- month -> season
   seasons = { haru = { 3, 4, 5 }, natsu = { 6, 7, 8 }, aki = { 9, 10, 11 }, fuyu = { 12, 1, 2 } },
-  -- 各時間帯の開始時刻 (時)。yoru は翌朝 asa まで続く
+  -- start hour of each time of day; yoru lasts until asa the next morning
   times = { asa = 5, hiru = 10, yuu = 16, yoru = 19 },
-  auto_update = true,      -- :colorscheme shiki のとき、時間帯の変化に合わせて自動で切り替える
-  update_interval = 10,    -- 分
+  auto_update = true,      -- with :colorscheme shiki, switch automatically as the time of day changes
+  update_interval = 10,    -- minutes
   italic_comments = true,
-  transparent = false,     -- 背景を透過 (ターミナルの背景を使う)
+  transparent = false,     -- transparent background (use the terminal's)
   overrides = nil,         -- function(p) return { GroupName = { fg = p.red } } end
 }
 
@@ -20,7 +20,7 @@ function M.setup(opts)
   M.config = vim.tbl_deep_extend("force", M.config, opts or {})
 end
 
---- 現在 (または指定時刻 t) の季節・時間帯を返す
+--- Return the season and time of day for now (or for time t)
 function M.current(t)
   local d = os.date("*t", t)
   local season = "haru"
@@ -97,7 +97,7 @@ local function highlights(p, cfg)
     diffFile = { fg = p.blue, bold = true }, diffLine = { fg = p.comment },
     healthError = { fg = p.red }, healthSuccess = { fg = p.green }, healthWarning = { fg = p.yellow },
 
-    -- syntax (共通の役割: 紫=キーワード 青=関数 緑=文字列 橙=定数 青緑=型 桃=特殊 黄=引数)
+    -- syntax (shared roles: purple=keyword blue=function green=string orange=constant teal=type pink=special yellow=parameter)
     Comment = { fg = p.comment, italic = it },
     Constant = { fg = p.orange }, String = { fg = p.green }, Character = { fg = p.green },
     Number = { fg = p.orange }, Boolean = { fg = p.orange }, Float = { fg = p.orange },
@@ -237,7 +237,7 @@ end
 
 local timer
 
---- カラースキームを読み込む。引数なしなら現在の日時から自動選択。
+--- Load a color scheme. With no arguments, pick one from the current date and time.
 function M.load(season, time)
   local auto = season == nil
   if auto then season, time = M.current() end
@@ -248,7 +248,7 @@ function M.load(season, time)
     return
   end
 
-  vim.g.colors_name = nil   -- 'background' 変更時の再読込ループを防ぐ
+  vim.g.colors_name = nil   -- avoid a reload loop when 'background' changes
   if vim.o.background ~= p.appearance then vim.o.background = p.appearance end
   vim.cmd("highlight clear")
   if vim.fn.exists("syntax_on") == 1 then vim.cmd("syntax reset") end
@@ -279,8 +279,8 @@ function M._start_timer(auto)
   end))
 end
 
--- :Shiki               現在の日時に合わせる (自動切替モード)
--- :Shiki aki yuu       指定のバリエーションに固定
+-- :Shiki               follow the current date and time (automatic mode)
+-- :Shiki aki yuu       pin the given variant
 vim.api.nvim_create_user_command("Shiki", function(o)
   local a = o.fargs
   if #a == 0 then vim.cmd.colorscheme("shiki")

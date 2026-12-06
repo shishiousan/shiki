@@ -1,5 +1,5 @@
-# Shiki theme for the Fish shell: Shiki Natsu Asa (四季・夏・朝) — github.com/shishiousan/shiki
-# 使い方: source このファイル (config.fish)
+# Shiki theme for the Fish shell: Shiki Natsu Asa — github.com/shishiousan/shiki
+# Usage: source this file from config.fish
 
 set -g fish_color_normal 2D3B39
 set -g fish_color_command 3D6EB7
