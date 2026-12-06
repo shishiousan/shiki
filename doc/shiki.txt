@@ -87,7 +87,18 @@ update_interval The longest time between checks, in minutes. A safety net
 italic_comments Render comments in italics.
 
                                                    *shiki-config-transparent*
-transparent     Don't draw a background; use the terminal's instead.
+transparent     Leave backgrounds unset so the terminal's background (for
+                example a translucent window) shows through. `true` covers
+                every area; a table turns off single areas:
+                  editor      editor windows, sign/fold columns, winbar
+                  floats      floating windows, telescope, which-key
+                  sidebars    nvim-tree, neo-tree
+                  statusline  statusline, tabline, middle of the lualine
+                              theme
+                The completion menu always keeps its background. >lua
+                  transparent = { floats = false }  -- all but floats
+<                Toggle it at runtime with |:Shiki| transparent. The terminal
+                itself must be translucent for this to show; see the README.
 
                                                      *shiki-config-overrides*
 overrides       A function that receives the palette `p` and returns a table
@@ -102,6 +113,10 @@ overrides       A function that receives the palette `p` and returns a table
                                                                       *:Shiki*
 :Shiki                  Return to automatic mode (same as `:colorscheme shiki`).
 :Shiki {season} {time}  Pin the given variant. Arguments complete.
+:Shiki transparent [on|off|toggle]
+                        Turn |shiki-config-transparent| on or off (default:
+                        toggle) and reload, keeping automatic or pinned mode.
+                        Turning it back on restores a custom table.
 
 ==============================================================================
 5. Lua API                                                         *shiki-api*

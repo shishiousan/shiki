@@ -17,13 +17,19 @@ local M = {}
 ---@field ansi string[] @ the 16 terminal colors
 ---@field [string] string
 
+---@class shiki.Transparency areas to make transparent; with a table, unlisted areas are transparent too
+---@field editor? boolean editor windows, sign/fold columns, winbar, inlay hints
+---@field floats? boolean floating windows, telescope, which-key (the completion menu stays opaque)
+---@field sidebars? boolean nvim-tree, neo-tree
+---@field statusline? boolean statusline, tabline, the middle of the lualine theme
+
 ---@class shiki.Config
 ---@field seasons table<shiki.Season, integer[]> months (1–12) belonging to each season
 ---@field times table<shiki.Time, number> hour each time of day starts; must satisfy asa < hiru < yuu < yoru
 ---@field auto_update boolean with `:colorscheme shiki`, switch variants when the season or time of day changes
 ---@field update_interval number maximum minutes between checks (a safety net after sleep or clock changes)
 ---@field italic_comments boolean
----@field transparent boolean leave the background unset so the terminal's shows through
+---@field transparent boolean|shiki.Transparency leave backgrounds unset so the terminal's shows through
 ---@field overrides? fun(p: shiki.Palette): table<string, vim.api.keyset.highlight>
 
 local SEASONS = { "haru", "natsu", "aki", "fuyu" }
@@ -39,6 +45,25 @@ M.config = {
   transparent = false,
   overrides = nil,
 }
+
+local AREAS = { "editor", "floats", "sidebars", "statusline" }
+
+--- Which areas are transparent, from `cfg.transparent` (default: the current config).
+--- `true` means all of them; a table means all except those set to `false`.
+---@param cfg? shiki.Config
+---@return table<string, boolean>
+function M.transparency(cfg)
+  local t = (cfg or M.config).transparent
+  local out = {}
+  for _, area in ipairs(AREAS) do
+    if type(t) == "table" then
+      out[area] = t[area] ~= false
+    else
+      out[area] = t == true
+    end
+  end
+  return out
+end
 
 --- Merge `opts` into the configuration. If a Shiki variant is already loaded, it is
 --- reloaded so the new options take effect immediately.
@@ -95,7 +120,8 @@ end
 ---@param cfg shiki.Config
 ---@return table<string, vim.api.keyset.highlight>
 local function highlights(p, cfg)
-  local bg = cfg.transparent and "NONE" or p.bg
+  local tr = M.transparency(cfg)
+  local bg = tr.editor and "NONE" or p.bg
   local it = cfg.italic_comments
   local h = {
     -- editor UI
@@ -277,9 +303,18 @@ local function highlights(p, cfg)
     texMathZone = { fg = p.orange }, texMathCmd = { fg = p.blue }, texPartArgTitle = { fg = p.sig, bold = true },
     texRefArg = { fg = p.pink }, texFileArg = { fg = p.green },
   }
-  if cfg.transparent then
-    for _, g in ipairs({ "NormalFloat", "FloatBorder", "SignColumn", "StatusLineNC", "TabLineFill" }) do
-      h[g].bg = "NONE"
+  -- groups whose background is removed for each transparent area
+  local clear = {
+    editor = { "LspInlayHint" }, -- Normal, NormalNC, SignColumn, FoldColumn, WinBar use `bg` above
+    floats = { "NormalFloat", "FloatBorder", "FloatTitle", "TelescopeNormal", "TelescopeBorder", "WhichKeyNormal" },
+    sidebars = { "NvimTreeNormal", "NeoTreeNormal", "NeoTreeNormalNC" },
+    statusline = { "StatusLine", "StatusLineNC", "TabLine", "TabLineSel", "TabLineFill" },
+  }
+  for area, groups in pairs(clear) do
+    if tr[area] then
+      for _, g in ipairs(groups) do
+        h[g].bg = "NONE"
+      end
     end
   end
   if type(cfg.overrides) == "function" then
@@ -403,31 +438,63 @@ local function starting_with(list, lead)
   end, list)
 end
 
--- :Shiki               follow the current date and time (automatic mode)
--- :Shiki aki yuu       pin the given variant
+local last_transparent ---@type boolean|shiki.Transparency|nil
+
+--- Turn transparency on, off or toggle it, and reload the current Shiki variant (keeping
+--- automatic or pinned mode).
+---@param action "on"|"off"|"toggle"
+function M.set_transparent(action)
+  local on = vim.tbl_contains(vim.tbl_values(M.transparency()), true)
+  if action == "toggle" then
+    action = on and "off" or "on"
+  end
+  if action == "off" then
+    if on then
+      last_transparent = M.config.transparent
+    end
+    M.config.transparent = false
+  elseif not on then
+    M.config.transparent = last_transparent or true -- restore a custom table if there was one
+  end
+  local name = vim.g.colors_name
+  if name == "shiki" or (type(name) == "string" and name:find("^shiki%-")) then
+    vim.cmd.colorscheme(name)
+  end
+  vim.notify("shiki: transparent " .. action)
+end
+
+local USAGE = ("shiki: usage: :Shiki [{%s} {%s}] | :Shiki transparent [on|off|toggle]"):format(
+  table.concat(SEASONS, "|"),
+  table.concat(TIMES, "|")
+)
+local TRANSPARENT_ACTIONS = { "on", "off", "toggle" }
+
+-- :Shiki                      follow the current date and time (automatic mode)
+-- :Shiki aki yuu              pin the given variant
+-- :Shiki transparent [on|off] toggle (or set) transparent backgrounds
 vim.api.nvim_create_user_command("Shiki", function(o)
   local a = o.fargs
-  if #a == 0 then
+  if a[1] == "transparent" and #a <= 2 and (a[2] == nil or vim.tbl_contains(TRANSPARENT_ACTIONS, a[2])) then
+    return M.set_transparent(a[2] or "toggle")
+  elseif #a == 0 then
     vim.cmd.colorscheme("shiki")
   elseif #a == 2 and vim.tbl_contains(SEASONS, a[1]) and vim.tbl_contains(TIMES, a[2]) then
     vim.cmd.colorscheme("shiki-" .. a[1] .. "-" .. a[2])
   else
-    vim.notify(
-      ("shiki: usage: :Shiki [{%s} {%s}]"):format(table.concat(SEASONS, "|"), table.concat(TIMES, "|")),
-      vim.log.levels.WARN
-    )
+    vim.notify(USAGE, vim.log.levels.WARN)
     return
   end
   vim.notify("shiki: " .. vim.g.shiki_variant .. (vim.g.colors_name == "shiki" and " (auto)" or ""))
 end, {
   nargs = "*",
-  desc = "Shiki: follow the date and time, or pin a variant",
+  desc = "Shiki: follow the date and time, pin a variant, or toggle transparency",
   complete = function(lead, line)
-    local n = #vim.split(line, "%s+") - 1 -- index of the argument being completed
+    local args = vim.split(line, "%s+")
+    local n = #args - 1 -- index of the argument being completed
     if n == 1 then
-      return starting_with(SEASONS, lead)
+      return starting_with(vim.list_extend(vim.deepcopy(SEASONS), { "transparent" }), lead)
     elseif n == 2 then
-      return starting_with(TIMES, lead)
+      return starting_with(args[2] == "transparent" and TRANSPARENT_ACTIONS or TIMES, lead)
     end
     return {}
   end,

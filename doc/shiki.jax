@@ -85,7 +85,17 @@ update_interval 確認と確認の間の最長の間隔（分）。スリープ�
 italic_comments コメントを斜体にします。
 
                                                    *shiki-config-transparent*
-transparent     背景を描かず、ターミナルの背景を使います。
+transparent     背景を塗らず、ターミナルの背景（半透明のウィンドウなど）を透かし
+                ます。`true` ですべての範囲を透明にします。表を渡すと、範囲ごと
+                にオフにできます:
+                  editor      エディタのウィンドウ、サイン列・折り畳み列、winbar
+                  floats      フロートウィンドウ、telescope、which-key
+                  sidebars    nvim-tree、neo-tree
+                  statusline  ステータスライン、タブライン、lualine の中央部分
+                補完メニューは常に背景を残します。 >lua
+                  transparent = { floats = false }  -- フロート以外を透明に
+<                実行中は |:Shiki| transparent で切り替えられます。効果を見るには
+                ターミナル自体が半透明である必要があります（README を参照）。
 
                                                      *shiki-config-overrides*
 overrides       パレット `p` を受け取り、上書きするハイライトの表を返す関数。 >lua
@@ -99,6 +109,10 @@ overrides       パレット `p` を受け取り、上書きするハイライ�
                                                                       *:Shiki*
 :Shiki                  自動モードに戻します（`:colorscheme shiki` と同じ）。
 :Shiki {season} {time}  指定のバリエーションに固定します。補完が効きます。
+:Shiki transparent [on|off|toggle]
+                        |shiki-config-transparent| をオン・オフし（省略時は切り
+                        替え）、自動モードや固定中のテーマを保ったまま読み込み直
+                        します。オンに戻すと、表で指定した設定も復元されます。
 
 ==============================================================================
 5. Lua API                                                         *shiki-api*

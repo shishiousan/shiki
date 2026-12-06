@@ -123,7 +123,8 @@ This repository is itself a Neovim plugin (lazy.nvim example):
       -- seasons = { haru = {3,4,5}, natsu = {6,7,8}, aki = {9,10,11}, fuyu = {12,1,2} },
       -- auto_update = true,      -- switch exactly when the season or time of day changes
       -- update_interval = 10,    -- max minutes between checks (safety net after sleep)
-      -- transparent = false, italic_comments = true,
+      -- transparent = false,     -- true, or e.g. { floats = false }
+      -- italic_comments = true,
       -- overrides = function(p) return { Comment = { fg = p.comment } } end,
     })
     vim.cmd.colorscheme("shiki")          -- pick by date and time, switch automatically
@@ -133,6 +134,7 @@ This repository is itself a Neovim plugin (lazy.nvim example):
 ```
 
 - `:Shiki` returns to automatic mode; `:Shiki fuyu yoru` pins a variant (with completion)
+- `transparent = true` leaves the backgrounds of the editor, floats, sidebars and statusline unset; `transparent = { floats = false }` keeps some of them, and `:Shiki transparent` toggles it at runtime
 - For lualine, use `options = { theme = "shiki" }`
 - Supports Treesitter, LSP (semantic tokens), diagnostics, gitsigns, telescope, nvim-tree, neo-tree, nvim-cmp, blink.cmp, which-key, indent-blankline, mini.statusline and vimtex
 - `:terminal` colors use the same palette
@@ -174,6 +176,19 @@ After installing, choose "Shiki …" in "Preferences: Color Theme". To follow th
 | **Zellij** | Put `zellij/*.kdl` in `~/.config/zellij/themes/` → `theme "shiki-aki-yuu"` in config.kdl |
 
 `extras/shiki-now` is a small script that prints the variant name for the current date and time. Use it to switch kitty and other terminals from cron or launchd (examples are in the script's comments).
+
+### Transparent background
+
+To see your wallpaper through the editor, make the terminal translucent and set `transparent = true` in Neovim (or run `:Shiki transparent`):
+
+| Terminal | Setting |
+|---|---|
+| **WezTerm** | `config.window_background_opacity = 0.9` |
+| **kitty** | `background_opacity 0.9` in kitty.conf |
+| **Alacritty** | `[window]` → `opacity = 0.9` |
+| **Ghostty** | `background-opacity = 0.9` |
+| **Windows Terminal** | in the profile: `"opacity": 90` (add `"useAcrylic": true` for blur) |
+| **iTerm2** | Settings → Profiles → Window → Transparency |
 
 ---
 

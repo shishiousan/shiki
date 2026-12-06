@@ -123,7 +123,8 @@
       -- seasons = { haru = {3,4,5}, natsu = {6,7,8}, aki = {9,10,11}, fuyu = {12,1,2} },
       -- auto_update = true,      -- 季節や時間帯の境目ちょうどに切り替える
       -- update_interval = 10,    -- 確認の最長間隔（分）。スリープ後などへの備え
-      -- transparent = false, italic_comments = true,
+      -- transparent = false,     -- true、または { floats = false } など
+      -- italic_comments = true,
       -- overrides = function(p) return { Comment = { fg = p.comment } } end,
     })
     vim.cmd.colorscheme("shiki")          -- 日時に合わせて自動選択・自動切替
@@ -133,6 +134,7 @@
 ```
 
 - `:Shiki` で自動モードに戻り、`:Shiki fuyu yoru` で指定のテーマに固定します（補完が効きます）
+- `transparent = true` で、エディタ・フロート・サイドバー・ステータスラインの背景を透明にします。`transparent = { floats = false }` のように一部だけ残すこともでき、`:Shiki transparent` で実行中に切り替えられます
 - lualine は `options = { theme = "shiki" }` で使えます
 - Treesitter、LSP（semantic tokens）、診断、gitsigns、telescope、nvim-tree、neo-tree、nvim-cmp、blink.cmp、which-key、indent-blankline、mini.statusline、vimtex に対応しています
 - 端末内の色（`:terminal`）も同じパレットにそろえます
@@ -174,6 +176,19 @@ code --install-extension extras/vscode/shiki-theme-0.1.0.vsix
 | **Zellij** | `zellij/*.kdl` を `~/.config/zellij/themes/` に置く → config.kdl に `theme "shiki-aki-yuu"` |
 
 `extras/shiki-now` は、現在の日時に対応するテーマ名を出力する小さなスクリプトです。kitty などを cron や launchd から切り替えるときに使えます（使用例はスクリプト内のコメントにあります）。
+
+### 背景を透過する
+
+エディタ越しに壁紙を見せたい場合は、ターミナルを半透明にし、Neovim で `transparent = true` を設定します（または `:Shiki transparent` を実行します）。
+
+| ターミナル | 設定 |
+|---|---|
+| **WezTerm** | `config.window_background_opacity = 0.9` |
+| **kitty** | kitty.conf に `background_opacity 0.9` |
+| **Alacritty** | `[window]` に `opacity = 0.9` |
+| **Ghostty** | `background-opacity = 0.9` |
+| **Windows Terminal** | プロファイルに `"opacity": 90`（ぼかしは `"useAcrylic": true`） |
+| **iTerm2** | Settings → Profiles → Window → Transparency |
 
 ---
 
