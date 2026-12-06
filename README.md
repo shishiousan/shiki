@@ -4,12 +4,14 @@
 
 The season sets the **hue and saturation** (drawn from traditional Japanese colors); the time of day sets the **lightness and color temperature**.
 
-|        | Morning asa (5–10h) | Day hiru (10–16h) | Evening yuu (16–19h) | Night yoru (19–5h) |
-|--------|----------------|------------------|-----------------|-----------------|
-| Spring haru (Mar–May) | Light · slightly deeper | Light · brightest | Dark · softer | Dark · deepest |
-| Summer natsu (Jun–Aug) | Light · slightly deeper | Light · brightest | Dark · softer | Dark · deepest |
-| Autumn aki (Sep–Nov) | Light · slightly deeper | Light · brightest | Dark · softer | Dark · deepest |
-| Winter fuyu (Dec–Feb) | Light · slightly deeper | Light · brightest | Dark · softer | Dark · deepest |
+| Time of day | Hours | Appearance |
+|---|---|---|
+| Morning `asa` | 5–10h | Light · slightly deeper |
+| Day `hiru` | 10–16h | Light · brightest |
+| Evening `yuu` | 16–19h | Dark · softer |
+| Night `yoru` | 19–5h | Dark · deepest |
+
+The season — spring `haru` (Mar–May), summer `natsu` (Jun–Aug), autumn `aki` (Sep–Nov) or winter `fuyu` (Dec–Feb) — sets the hues: the accents and the background tint come from that season's traditional colors.
 
 Each variant is named `shiki-<season>-<time>` (e.g. `shiki-aki-yuu`).
 
