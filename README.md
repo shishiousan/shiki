@@ -6,10 +6,10 @@ The season sets the **hue and saturation** (drawn from traditional Japanese colo
 
 |        | Morning asa (5–10h) | Day hiru (10–16h) | Evening yuu (16–19h) | Night yoru (19–5h) |
 |--------|----------------|------------------|-----------------|-----------------|
-| Spring haru (Mar–May) | Light · cherry-blossom haze | Light | Dark · evening cherry blossoms | Dark · hazy moonlit night |
-| Summer natsu (Jun–Aug) | Light · cool morning | Light | Dark · madder-red sky | Dark · summer night |
-| Autumn aki (Sep–Nov) | Light · morning mist | Light | Dark · autumn leaves at dusk | Dark · long autumn night |
-| Winter fuyu (Dec–Feb) | Light · frost | Light | Dark · winter dusk | Dark · snowy night |
+| Spring haru (Mar–May) | Light · cherry-blossom haze | Light · cherry blossoms in full bloom | Dark · evening cherry blossoms | Dark · hazy moonlit night |
+| Summer natsu (Jun–Aug) | Light · cool morning | Light · clear summer sky | Dark · madder-red sky | Dark · summer night |
+| Autumn aki (Sep–Nov) | Light · morning mist | Light · clear autumn day | Dark · autumn leaves at dusk | Dark · long autumn night |
+| Winter fuyu (Dec–Feb) | Light · frost | Light · crisp winter sunshine | Dark · winter dusk | Dark · snowy night |
 
 Each variant is named `shiki-<season>-<time>` (e.g. `shiki-aki-yuu`).
 
