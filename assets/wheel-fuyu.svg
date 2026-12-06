@@ -252,11 +252,11 @@
 <circle cx="356.8" cy="498.3" r="8" fill="#54B7FF" stroke="#0B141B" stroke-width="1.5"/>
 <circle cx="377.5" cy="374.1" r="8" fill="#BB97D0" stroke="#0B141B" stroke-width="1.5"/>
 <circle cx="466.8" cy="346.4" r="8" fill="#F0AABC" stroke="#0B141B" stroke-width="1.5"/>
-<text x="213.3" y="414.6" font-size="12" font-weight="600" fill="#575B67" text-anchor="middle">朝</text>
-<text x="257.6" y="422.0" font-size="12" font-weight="600" fill="#566369" text-anchor="middle">昼</text>
-<text x="302.0" y="429.4" font-size="12" font-weight="600" fill="#A69CAF" text-anchor="middle">夕</text>
-<text x="346.4" y="436.8" font-size="12" font-weight="600" fill="#8A949B" text-anchor="middle">夜</text>
-<text x="154.1" y="404.7" font-size="11" fill="#6B6964" text-anchor="middle">伝統色</text>
+<text x="213.3" y="410.6" font-size="12" font-weight="600" fill="#575B67" text-anchor="middle" dominant-baseline="central" transform="rotate(0.0 213.3 410.6)">朝</text>
+<text x="257.6" y="418.0" font-size="12" font-weight="600" fill="#566369" text-anchor="middle" dominant-baseline="central" transform="rotate(0.0 257.6 418.0)">昼</text>
+<text x="302.0" y="425.4" font-size="12" font-weight="600" fill="#A69CAF" text-anchor="middle" dominant-baseline="central" transform="rotate(0.0 302.0 425.4)">夕</text>
+<text x="346.4" y="432.8" font-size="12" font-weight="600" fill="#8A949B" text-anchor="middle" dominant-baseline="central" transform="rotate(0.0 346.4 432.8)">夜</text>
+<text x="154.1" y="400.7" font-size="11" font-weight="400" fill="#6B6964" text-anchor="middle" dominant-baseline="central" transform="rotate(0.0 154.1 400.7)">伝統色</text>
 <text x="450.0" y="444.0" font-size="30" font-weight="600" fill="#2A2A2A" text-anchor="middle">冬</text>
 <text x="450.0" y="468.0" font-size="12" fill="#6B6964" text-anchor="middle">Winter · fuyu</text>
 </svg>

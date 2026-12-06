@@ -29,7 +29,7 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 **Spring (春)**
 
-<img src="assets/wheel-haru.svg" width="520" alt="Spring hue wheel">
+<img src="assets/wheel-haru-en.svg" width="520" alt="Spring hue wheel">
 
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 **Summer (夏)**
 
-<img src="assets/wheel-natsu.svg" width="520" alt="Summer hue wheel">
+<img src="assets/wheel-natsu-en.svg" width="520" alt="Summer hue wheel">
 
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 **Autumn (秋)**
 
-<img src="assets/wheel-aki.svg" width="520" alt="Autumn hue wheel">
+<img src="assets/wheel-aki-en.svg" width="520" alt="Autumn hue wheel">
 
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|
@@ -74,7 +74,7 @@ Accents borrow only the **hue** of each traditional color; lightness and chroma 
 
 **Winter (冬)**
 
-<img src="assets/wheel-fuyu.svg" width="520" alt="Winter hue wheel">
+<img src="assets/wheel-fuyu-en.svg" width="520" alt="Winter hue wheel">
 
 | Role | Traditional color | Hex | Hue | Shift | Day | Night |
 |---|---|---|---|---|---|---|

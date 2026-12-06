@@ -483,7 +483,7 @@ def readme_tables(lang):
         hues, base = separated_hues(s), S['base_hues']
         day, night = PALS[f'{s}-hiru'], PALS[f'{s}-yoru']
         out += [f'**{L["season"](S)}**', '',
-                f'<img src="assets/wheel-{s}.svg" width="520" alt="{S["en"]} hue wheel">', '',
+                f'<img src="assets/wheel-{s}{"-en" if lang == "en" else ""}.svg" width="520" alt="{S["en"]} hue wheel">', '',
                 L['head'], '|' + '---|' * 7]
         for k in ACCENTS:
             romaji, name, hx, _ = TRADITIONAL[s][k]
