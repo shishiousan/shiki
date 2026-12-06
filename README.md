@@ -1,61 +1,63 @@
-# 四季 Shiki — 四季 × 朝・昼・夕・夜 の16種カラースキーム
+# 四季 Shiki — 16 color schemes: four seasons × four times of day
 
-季節が**色相と彩度**（日本の伝統色）を、時間帯が**明るさと色温度**を決めます。
+**English** | [日本語](README.ja.md)
 
-|        | 朝 asa (5–10時) | 昼 hiru (10–16時) | 夕 yuu (16–19時) | 夜 yoru (19–5時) |
+The season sets the **hue and saturation** (drawn from traditional Japanese colors); the time of day sets the **lightness and color temperature**.
+
+|        | Morning asa (5–10h) | Day hiru (10–16h) | Evening yuu (16–19h) | Night yoru (19–5h) |
 |--------|----------------|------------------|-----------------|-----------------|
-| 春 haru (3–5月)  | ライト・桜霞 | ライト | ダーク・夕桜 | ダーク・朧夜 |
-| 夏 natsu (6–8月) | ライト・朝涼 | ライト | ダーク・茜空 | ダーク・夏の夜 |
-| 秋 aki (9–11月)  | ライト・朝霧 | ライト | ダーク・夕紅葉 | ダーク・秋の夜長 |
-| 冬 fuyu (12–2月) | ライト・霜 | ライト | ダーク・冬の夕 | ダーク・雪夜 |
+| Spring haru (Mar–May) | Light · cherry-blossom haze | Light | Dark · evening cherry blossoms | Dark · hazy moonlit night |
+| Summer natsu (Jun–Aug) | Light · cool morning | Light | Dark · madder-red sky | Dark · summer night |
+| Autumn aki (Sep–Nov) | Light · morning mist | Light | Dark · autumn leaves at dusk | Dark · long autumn night |
+| Winter fuyu (Dec–Feb) | Light · frost | Light | Dark · winter dusk | Dark · snowy night |
 
-名前は `shiki-<季節>-<時間帯>` の形です（例: `shiki-aki-yuu`）。
+Each variant is named `shiki-<season>-<time>` (e.g. `shiki-aki-yuu`).
 
-- 文字色（アクセント8色）はすべて、背景とのコントラスト比 4.5:1 以上（WCAG AA）
-- コメントは控えめに 3.2:1（ライト）または 3.6:1（ダーク）
-- 色の役割は16種すべてで共通です：紫＝キーワード、青＝関数、緑＝文字列、橙＝数値・定数、青緑＝型、桃＝デコレータ・特殊、黄＝引数、赤＝self・エラー
-- 季節を象徴する色（春＝桜、夏＝瑠璃、秋＝紅葉、冬＝瓶覗）は、カーソル・行番号・モード表示・選択範囲に使っています
+- All eight accent (text) colors have at least 4.5:1 contrast against the background (WCAG AA)
+- Comments are deliberately subdued: 3.2:1 (light) or 3.6:1 (dark)
+- Color roles are the same in all 16 variants: purple = keywords, blue = functions, green = strings, orange = numbers and constants, teal = types, pink = decorators and specials, yellow = parameters, red = `self` and errors
+- Each season's signature color (spring = sakura, summer = ruri lapis, autumn = momiji maple, winter = kamenozoki pale blue) is used for the cursor, line numbers, mode indicator and selection
 
-`misc/preview.html` をブラウザで開くと16種を見比べられます。
+Open `misc/preview.html` in a browser to compare all 16 variants.
 
 ---
 
 ## Neovim
 
-このリポジトリ自体が Neovim プラグインです（lazy.nvim の例）。
+This repository is itself a Neovim plugin (lazy.nvim example):
 
 ```lua
 {
-  "shishiousan/shiki",            -- ローカルの場合は dir = "~/path/to/shiki"
+  "shishiousan/shiki",            -- or, for a local copy: dir = "~/path/to/shiki"
   lazy = false, priority = 1000,
   config = function()
     require("shiki").setup({
-      -- 省略時は既定値。季節の区切りや時刻は好みで変更可
+      -- Defaults shown; adjust season boundaries and times as you like
       -- times = { asa = 5, hiru = 10, yuu = 16, yoru = 19 },
       -- seasons = { haru = {3,4,5}, natsu = {6,7,8}, aki = {9,10,11}, fuyu = {12,1,2} },
-      -- auto_update = true, update_interval = 10,  -- 分
+      -- auto_update = true, update_interval = 10,  -- minutes
       -- transparent = false, italic_comments = true,
       -- overrides = function(p) return { Comment = { fg = p.comment } } end,
     })
-    vim.cmd.colorscheme("shiki")          -- 日時に合わせて自動選択・自動切替
-    -- vim.cmd.colorscheme("shiki-aki-yuu") -- 固定する場合
+    vim.cmd.colorscheme("shiki")          -- pick by date and time, switch automatically
+    -- vim.cmd.colorscheme("shiki-aki-yuu") -- or pin one variant
   end,
 }
 ```
 
-- `:Shiki` で自動モードに戻り、`:Shiki fuyu yoru` で指定のテーマに固定します（補完が効きます）
-- lualine は `options = { theme = "shiki" }` で使えます
-- Treesitter、LSP（semantic tokens）、診断、gitsigns、telescope、nvim-tree、neo-tree、nvim-cmp、blink.cmp、which-key、indent-blankline、mini.statusline、vimtex に対応しています
-- 端末内の色（`:terminal`）も同じパレットにそろえます
-- 詳しくは `:help shiki` を見てください
+- `:Shiki` returns to automatic mode; `:Shiki fuyu yoru` pins a variant (with completion)
+- For lualine, use `options = { theme = "shiki" }`
+- Supports Treesitter, LSP (semantic tokens), diagnostics, gitsigns, telescope, nvim-tree, neo-tree, nvim-cmp, blink.cmp, which-key, indent-blankline, mini.statusline and vimtex
+- `:terminal` colors use the same palette
+- See `:help shiki` for details (the help file is in Japanese)
 
-## VS Code（`extras/vscode/`）
+## VS Code (`extras/vscode/`)
 
 ```sh
 code --install-extension extras/vscode/shiki-theme-0.1.0.vsix
 ```
 
-インストール後、「Preferences: Color Theme」で「Shiki …」を選びます。OSのライト／ダークに合わせて自動で切り替える場合は、settings.json に次のように書きます。
+After installing, choose "Shiki …" in "Preferences: Color Theme". To follow the OS light/dark setting, add this to settings.json:
 
 ```json
 "window.autoDetectColorScheme": true,
@@ -63,55 +65,59 @@ code --install-extension extras/vscode/shiki-theme-0.1.0.vsix
 "workbench.preferredDarkColorTheme": "Shiki Fuyu Yoru (四季・冬・夜)"
 ```
 
-（VS Code には時刻で切り替える標準機能がありません。時刻で切り替えたい場合は、Auto Time Based Theme などの拡張機能でテーマ名を指定してください。）
+(VS Code can't switch themes by time of day on its own. For that, use an extension such as Auto Time Based Theme and give it the theme names.)
 
-## ターミナル・シェル（`extras/`）
+## Terminals and shells (`extras/`)
 
-| ターミナル | 置き場所と設定 |
+| Terminal | Where to put it and how to enable it |
 |---|---|
-| **WezTerm** | `wezterm/*.toml` を `~/.config/wezterm/colors/` に置く → `config.color_scheme = "shiki-aki-yuu"`。日時で自動的に切り替える設定例は `wezterm/wezterm-auto.lua` |
-| **kitty** | `kitty/*.conf` を `~/.config/kitty/themes/` に置く → kitty.conf に `include themes/shiki-aki-yuu.conf` |
-| **Alacritty** | `alacritty/*.toml` を置く → `[general] import = ["~/.config/alacritty/shiki-aki-yuu.toml"]` |
-| **Ghostty** | `ghostty/shiki-*` を `~/.config/ghostty/themes/` に置く → `theme = shiki-aki-yuu`（ライト／ダーク連動は `theme = light:shiki-fuyu-hiru,dark:shiki-fuyu-yoru`） |
-| **Windows Terminal** | `windows-terminal/shiki-schemes.json` の `schemes` の中身を settings.json の `"schemes"` に追記 → プロファイルの `colorScheme` に名前を指定 |
-| **iTerm2** | Settings → Profiles → Colors → Color Presets → Import で `iterm2/*.itermcolors` を読み込む |
-| **Xresources** | `xresources/*.Xresources` の中身を `~/.Xresources` に追記 → `xrdb -merge ~/.Xresources` |
+| **WezTerm** | Put `wezterm/*.toml` in `~/.config/wezterm/colors/` → `config.color_scheme = "shiki-aki-yuu"`. For automatic switching by date and time, see `wezterm/wezterm-auto.lua` |
+| **kitty** | Put `kitty/*.conf` in `~/.config/kitty/themes/` → add `include themes/shiki-aki-yuu.conf` to kitty.conf |
+| **Alacritty** | Put `alacritty/*.toml` somewhere → `[general] import = ["~/.config/alacritty/shiki-aki-yuu.toml"]` |
+| **Ghostty** | Put `ghostty/shiki-*` in `~/.config/ghostty/themes/` → `theme = shiki-aki-yuu` (follow OS light/dark with `theme = light:shiki-fuyu-hiru,dark:shiki-fuyu-yoru`) |
+| **Windows Terminal** | Add the entries under `schemes` in `windows-terminal/shiki-schemes.json` to `"schemes"` in settings.json → set the profile's `colorScheme` to a name |
+| **iTerm2** | Settings → Profiles → Colors → Color Presets → Import, and load `iterm2/*.itermcolors` |
+| **Xresources** | Append the contents of `xresources/*.Xresources` to `~/.Xresources` → `xrdb -merge ~/.Xresources` |
 
-| ツール | 置き場所と設定 |
+| Tool | How to enable it |
 |---|---|
-| **fish** | config.fish に `source ~/path/to/shiki/extras/fish/shiki-aki-yuu.fish` |
-| **fzf** | .bashrc / .zshrc に `source ~/path/to/shiki/extras/fzf/shiki-aki-yuu.sh` |
-| **tmux** | tmux.conf に `source-file ~/path/to/shiki/extras/tmux/shiki-aki-yuu.tmux` |
-| **Zellij** | `zellij/*.kdl` を `~/.config/zellij/themes/` に置く → config.kdl に `theme "shiki-aki-yuu"` |
+| **fish** | In config.fish: `source ~/path/to/shiki/extras/fish/shiki-aki-yuu.fish` |
+| **fzf** | In .bashrc / .zshrc: `source ~/path/to/shiki/extras/fzf/shiki-aki-yuu.sh` |
+| **tmux** | In tmux.conf: `source-file ~/path/to/shiki/extras/tmux/shiki-aki-yuu.tmux` |
+| **Zellij** | Put `zellij/*.kdl` in `~/.config/zellij/themes/` → `theme "shiki-aki-yuu"` in config.kdl |
 
-`extras/shiki-now` は、現在の日時に対応するテーマ名を出力する小さなスクリプトです。kitty などを cron や launchd から切り替えるときに使えます（使用例はスクリプト内のコメントにあります）。
+`extras/shiki-now` is a small script that prints the variant name for the current date and time. Use it to switch kitty and other terminals from cron or launchd (examples are in the script's comments).
 
 ---
 
-## 色を調整する（`misc/`）
+## Tuning the colors (`misc/`)
 
-すべての色は `misc/palette.py` の設計パラメータから生成しています。
+Every color is generated from the design parameters in `misc/palette.py`:
 
-- `SEASONS`: 季節ごとのアクセントの色相（OKLCH）、彩度の倍率、背景の色味、伝統色名
-- `TIMES`: 時間帯ごとの背景の明度、彩度、色温度（色相を寄せる先）、ライト／ダーク
-- `ACCENT_MIN_CONTRAST` など: 保証するコントラスト比
+- `SEASONS`: each season's accent hue (OKLCH), saturation multiplier, background tint and traditional color name
+- `TIMES`: each time of day's background lightness, saturation, color temperature (the hue it leans toward) and light/dark
+- `ACCENT_MIN_CONTRAST` and friends: the contrast ratios that are guaranteed
 
 ```sh
-python3 misc/palette.py   # コントラスト比と色差 (ΔE_OK) の一覧を表示
-python3 misc/gen.py       # colors/, lua/shiki/palettes.lua, extras/ を生成し直す
-python3 misc/preview.py   # misc/preview.html を生成し直す
+python3 misc/palette.py   # print contrast ratios and color differences (ΔE_OK)
+python3 misc/gen.py       # regenerate colors/, lua/shiki/palettes.lua and extras/
+python3 misc/preview.py   # regenerate misc/preview.html
 (cd extras/vscode/shiki-theme && npx @vscode/vsce package -o ../shiki-theme-0.1.0.vsix)
 ```
 
-`lua/shiki/init.lua`（ハイライトの定義）と `lua/lualine/themes/shiki.lua` は手で編集するファイルです。パラメータを変えて `gen.py` を実行すると、コントラスト比の条件を保ったまま、全エディタ・全ターミナル用のファイルが作り直されます。
+`lua/shiki/init.lua` (the highlight definitions) and `lua/lualine/themes/shiki.lua` are edited by hand. Change the parameters and run `gen.py`, and the files for every editor and terminal are rebuilt while still meeting the contrast requirements.
 
-## リポジトリの構成
+## Repository layout
 
 ```
-colors/          :colorscheme で読み込まれるファイル (生成)
-lua/shiki/       Neovim プラグイン本体 (init.lua) とパレット (palettes.lua, 生成)
-lua/lualine/     lualine 用テーマ
+colors/          files loaded by :colorscheme (generated)
+lua/shiki/       the Neovim plugin (init.lua) and palettes (palettes.lua, generated)
+lua/lualine/     lualine theme
 doc/             :help shiki
-extras/          ターミナル・シェル・VS Code 用のテーマ (生成)
-misc/            パレット設計と生成スクリプト、プレビュー
+extras/          themes for terminals, shells and VS Code (generated)
+misc/            palette design, generator scripts and preview
 ```
+
+## License
+
+MIT
